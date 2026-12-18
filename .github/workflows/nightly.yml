@@ -27,3 +27,7 @@ jobs:
           KITE_ACCESS_TOKEN: ${{ secrets.KITE_ACCESS_TOKEN }}
           SCREENER_USERNAME: ${{ secrets.SCREENER_USERNAME }}
           SCREENER_PASSWORD: ${{ secrets.SCREENER_PASSWORD }}
+      - if: always()
+        run: python -m jobs.report
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
