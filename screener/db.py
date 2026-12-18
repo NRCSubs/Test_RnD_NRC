@@ -136,7 +136,8 @@ def get_engine(url: str) -> Engine:
         path = url.removeprefix("sqlite:///")
         if path and path != ":memory:":
             os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-    engine = create_engine(url, future=True)
+    # Neon closes idle connections, and steps can spend many minutes scraping between writes.
+    engine = create_engine(url, future=True, pool_pre_ping=True, pool_recycle=240)
     metadata.create_all(engine)
     _add_missing_columns(engine)
     return engine
