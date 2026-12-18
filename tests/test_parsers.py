@@ -31,3 +31,14 @@ def test_company_page():
     kinds = [x["kind"] for x in d["documents"]]
     assert kinds.count("annual_report") == 3 and "transcript" in kinds and "ppt" in kinds
     assert d["documents"][0]["period"] == "FY2024"
+
+
+def test_live_public_page():
+    """A real Screener page as served without login (Dec 2026). Headline numbers are blank there."""
+    d = parse_company((FIX / "live_relaxo_public.html").read_text())
+    assert (d["nse_symbol"], d["bse_code"]) == ("RELAXO", "530517")
+    assert all(not p.endswith("(S)") for r in d["statements"]["profit-loss"] for p in [r["period"]])
+    assert len(d["statements"]["profit-loss"]) > 50 and len(d["statements"]["shareholding"]) > 10
+    ars = [x for x in d["documents"] if x["kind"] == "annual_report"]
+    assert ars[0]["period"].startswith("FY20")
+    assert any(x["kind"] == "transcript" for x in d["documents"])

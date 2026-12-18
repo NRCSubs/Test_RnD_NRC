@@ -78,7 +78,7 @@ def parse_company(html: str) -> dict:
         if m:
             out["nse_symbol"] = m.group(1)
 
-    market_links = [_clean(a.get_text()) for a in soup.select('#peers a[href^="/market/"]')]
+    market_links = [_clean(a.get_text()) for a in soup.select('a[href^="/market/"]')]
     if market_links:
         out["sector"] = market_links[0]
         out["industry"] = market_links[-1]
@@ -86,14 +86,16 @@ def parse_company(html: str) -> dict:
     for li in soup.select("#top-ratios li"):
         name = li.select_one(".name")
         num = li.select_one(".number")
-        if name and num:
-            out["top_ratios"][_clean(name.get_text())] = parse_number(num.get_text())
+        value = parse_number(num.get_text()) if num else None
+        if name and value is not None:
+            out["top_ratios"][_clean(name.get_text())] = value
 
     for section in STATEMENT_SECTIONS:
         table = soup.select_one(f"section#{section} table.data-table")
         if table is None:
             continue
-        periods = [_clean(th.get_text()) for th in table.select("thead th")][1:]
+        # "(S)" marks standalone figures shown inside the consolidated view; the period is the same.
+        periods = [re.sub(r"\s*\(S\)$", "", _clean(th.get_text())) for th in table.select("thead th")][1:]
         rows = []
         for tr in table.select("tbody tr"):
             tds = tr.find_all("td")
@@ -107,13 +109,13 @@ def parse_company(html: str) -> dict:
         out["statements"][section] = rows
 
     for a in soup.select("#documents .annual-reports a"):
-        m = re.search(r"(?:Financial Year|FY)\s*(\d{4})", a.get_text())
+        m = re.search(r"(?:Financial Year|FY|Annual Report)\s*(\d{4})", a.get_text())
         out["documents"].append({"kind": "annual_report", "period": f"FY{m.group(1)}" if m else _clean(a.get_text()),
                                  "url": urljoin(BASE, a["href"])})
     for li in soup.select("#documents .concalls li"):
         period_el = li.select_one("div")
         period = _clean(period_el.get_text()) if period_el else None
-        for a in li.select("a.concall-link[href]"):
+        for a in li.select("a[href]"):
             label = _clean(a.get_text()).lower()
             kind = {"transcript": "transcript", "ppt": "ppt", "rec": "recording", "notes": "notes"}.get(label, label)
             out["documents"].append({"kind": kind, "period": period, "url": urljoin(BASE, a["href"])})
