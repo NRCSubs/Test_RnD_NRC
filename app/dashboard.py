@@ -5,6 +5,7 @@ Secrets (Streamlit Cloud): DATABASE_URL, APP_PASSWORD, KITE_API_KEY, KITE_API_SE
 """
 from __future__ import annotations
 
+import io
 import json
 import os
 import sys
@@ -164,7 +165,7 @@ with st.sidebar:
         st.link_button("Connect Kite (daily)", f"https://kite.zerodha.com/connect/login?v=3&api_key={api_key}")
 
 # ------------------------------------------------------------------ results
-tab_results, tab_stock, tab_rejects = st.tabs(["Results", "Stock card", "Cleanup report"])
+tab_results, tab_stock, tab_bt, tab_rejects = st.tabs(["Results", "Stock card", "Backtests", "Cleanup report"])
 base = cleanup.clean(data, disabled=disabled) if use_cleanup else data
 cond = build_condition(new_cfg)
 try:
@@ -238,3 +239,30 @@ with tab_rejects:
     counts = pd.DataFrame({"rule": [r["label"] for r in cleanup.REJECT_RULES],
                            "rejected": [int(reasons[r["id"]].sum()) for r in cleanup.REJECT_RULES]})
     st.dataframe(counts, use_container_width=True, hide_index=True)
+
+# ------------------------------------------------------------------ backtests
+with tab_bt:
+    st.caption("Backtests run on GitHub (Actions → Backtest screens) using only data that was public on each date. "
+               "The universe excludes delisted stocks, so treat results as comparisons between screens.")
+    b = db.backtest_runs.c
+    with engine().connect() as conn:
+        runs = pd.DataFrame(conn.execute(select(b.id, b.created_at, b.screen, b.params, b.summary, b.skipped_fields)
+                                         .order_by(b.id.desc()).limit(50)).all(),
+                            columns=["id", "created_at", "screen", "params", "summary", "skipped"])
+    if runs.empty:
+        st.info("No backtests yet.")
+    else:
+        table = pd.concat([runs[["id", "screen"]], runs["params"].map(json.loads).apply(pd.Series),
+                           runs["summary"].map(json.loads).apply(pd.Series)], axis=1)
+        st.dataframe(table, use_container_width=True, hide_index=True)
+        pick = st.selectbox("Show run", runs["id"], format_func=lambda i: f"#{i} {runs.set_index('id').at[i, 'screen']}")
+        with engine().connect() as conn:
+            per = pd.read_json(io.StringIO(conn.execute(select(b.periods).where(b.id == int(pick))).scalar() or "[]"))
+        if not per.empty:
+            eq = pd.DataFrame({"date": per["date"], "Screen": (1 + per["portfolio_return"]).cumprod(),
+                               "Nifty 500": (1 + per["nifty500_return"]).cumprod()})
+            st.line_chart(eq.set_index("date"))
+            st.dataframe(per, use_container_width=True, hide_index=True)
+        skipped = json.loads(runs.set_index("id").at[pick, "skipped"] or "[]")
+        if skipped:
+            st.warning("Not tested (no history for these fields): " + ", ".join(skipped))

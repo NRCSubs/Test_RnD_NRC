@@ -87,6 +87,18 @@ screen_hits = Table(
     Column("symbol", String(32), primary_key=True),
 )
 
+# Saved backtest results, shown in the dashboard.
+backtest_runs = Table(
+    "backtest_runs", metadata,
+    Column("id", Integer, primary_key=True, autoincrement=True),
+    Column("created_at", DateTime(timezone=True)),
+    Column("screen", String(128)),
+    Column("params", Text),
+    Column("summary", Text),
+    Column("periods", Text),
+    Column("skipped_fields", Text),
+)
+
 # Annual reports, concall transcripts, presentations. Text is filled in by the document fetcher.
 documents = Table(
     "documents", metadata,
