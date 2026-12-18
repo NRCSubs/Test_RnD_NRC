@@ -1,0 +1,42 @@
+name: AI scoring hand-off
+on:
+  workflow_dispatch:
+    inputs:
+      count: { description: "Companies to export", default: "20" }
+  push:
+    branches: [ai-scoring]
+    paths: ["ai_results/**"]
+permissions:
+  contents: write
+jobs:
+  export:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python -m jobs.ai_queue export "${{ inputs.count }}"
+        env: { DATABASE_URL: "${{ secrets.DATABASE_URL }}" }
+      - name: Push queue to the ai-scoring branch
+        run: |
+          git config user.name "screener-bot"; git config user.email "screener-bot@users.noreply.github.com"
+          mv ai_queue /tmp/ai_queue
+          git fetch origin ai-scoring && git checkout ai-scoring || git checkout --orphan ai-scoring
+          git rm -rfq . 2>/dev/null || true
+          rm -rf ai_queue && mv /tmp/ai_queue ai_queue
+          git add ai_queue && git commit -qm "Queue companies for AI scoring" && git push origin ai-scoring
+  import:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, path: app }
+      - uses: actions/checkout@v4
+        with: { ref: ai-scoring, path: scoring }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r app/requirements.txt
+      - run: cp -r scoring/ai_results app/ && cd app && python -m jobs.ai_queue import
+        env: { DATABASE_URL: "${{ secrets.DATABASE_URL }}" }

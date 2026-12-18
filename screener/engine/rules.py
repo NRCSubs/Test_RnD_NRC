@@ -64,6 +64,8 @@ def evaluate(frame: pd.DataFrame, cond: dict, screens: dict | None = None) -> pd
         return mask
     if "not" in cond:
         return ~evaluate(frame, cond["not"], screens)
+    if "rank" in cond:
+        return _rank_mask(frame, cond)
     if "screen" in cond:
         name = cond["screen"]
         if name not in screens:
@@ -84,6 +86,22 @@ def evaluate(frame: pd.DataFrame, cond: dict, screens: dict | None = None) -> pd
         right = pd.to_numeric(frame[cond["ref"]], errors="coerce") * cond.get("multiplier", 1) + cond.get("offset", 0)
         return OPS[op](left, right).fillna(False) & left.notna() & right.notna()
     return OPS[op](left, cond["value"]).fillna(False) & left.notna()
+
+
+def _rank_mask(frame: pd.DataFrame, cond: dict) -> pd.Series:
+    """Combined-rank condition, e.g. Greenblatt's magic formula:
+    {"rank": [{"field": "earnings_yield"}, {"field": "return_on_capital_employed"}], "top": 30}
+    Each field is ranked (higher is better unless "higher_is_better": false); ranks are summed and the
+    best `top` stocks (or best `top_pct` percent) pass. Stocks missing any field are excluded."""
+    fields = cond["rank"]
+    if any(f["field"] not in frame for f in fields):
+        return pd.Series(False, index=frame.index)
+    sub = frame[[f["field"] for f in fields]].apply(pd.to_numeric, errors="coerce").dropna()
+    if "where" in cond:
+        sub = sub[evaluate(frame.loc[sub.index], cond["where"])]
+    total = sum(sub[f["field"]].rank(ascending=not f.get("higher_is_better", True)) for f in fields)
+    n = cond.get("top") or max(1, int(len(total) * cond.get("top_pct", 10) / 100))
+    return pd.Series(frame.index.isin(total.nsmallest(n).index), index=frame.index)
 
 
 def run(frame: pd.DataFrame, cond: dict, screens: dict | None = None, sort_by: str | list[str] | None = None,

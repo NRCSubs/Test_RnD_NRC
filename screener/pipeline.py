@@ -9,6 +9,7 @@ from sqlalchemy import func, select, update
 from . import db
 from .sources import kite as kite_src
 from .sources.documents import fetch_text
+from .ai.scoring import MAX_DOC_CHARS, extract_mdna
 from .sources.screener_in import ScreenerClient
 
 log = logging.getLogger(__name__)
@@ -135,15 +136,26 @@ def refresh_prices(kite: kite_src.KiteSource, engine, today: date | None = None)
     return written
 
 
-def fetch_documents(engine, limit: int = 300) -> int:
+def fetch_documents(engine, limit: int = 1500) -> int:
+    """Download pending documents, companies that pass the AI prefilter first."""
     d = db.documents.c
+    try:
+        from .engine import rules
+        from .engine.screens import SCREENS
+        priority = set(rules.run(rules.load_frame(engine), AI_PREFILTER, SCREENS).index)
+    except Exception:
+        log.exception("could not compute document priority")
+        priority = set()
     with engine.connect() as conn:
-        pending = conn.execute(select(d.symbol, d.url).where(d.fetched_at.is_(None))
-                               .where(d.kind.in_(list(DOCS_PER_COMPANY))).limit(limit)).all()
+        pending = conn.execute(select(d.symbol, d.url, d.kind).where(d.fetched_at.is_(None))
+                               .where(d.kind.in_(list(DOCS_PER_COMPANY)))).all()
+    pending = sorted(pending, key=lambda r: r[0] not in priority)[:limit]
     done = 0
-    for sym, url in pending:
+    for sym, url, kind in pending:
         try:
             text = fetch_text(url)
+            # Keep only what the AI step reads, so the database stays small.
+            text = extract_mdna(text) if kind == "annual_report" else text[:MAX_DOC_CHARS]
         except Exception as e:
             log.warning("document failed %s %s: %s", sym, url, e)
             text = None
@@ -192,3 +204,19 @@ def compute_metrics(engine, chunk: int = 400, lookback_days: int = 800) -> int:
         written += db.upsert(engine, db.metrics, rows)
     log.info("metrics: %d values for %d symbols", written, len(symbols))
     return written
+
+
+AI_PREFILTER = {"all": [{"screen": "roce_above_10"}, {"screen": "low_debt"}]}
+
+
+def run_ai(engine, client, limit: int) -> str:
+    """Collect finished AI batches, then submit the next companies that pass the hard-number prefilter."""
+    from .ai import scoring
+    from .engine import rules
+    from .engine.screens import SCREENS
+
+    stored = scoring.collect(engine, client)
+    frame = rules.load_frame(engine)
+    symbols = list(rules.run(frame, AI_PREFILTER, SCREENS).index)
+    submitted = scoring.submit(engine, client, symbols, limit) if limit > 0 else 0
+    return f"{stored} stored, {submitted} submitted ({len(symbols)} pass the prefilter)"

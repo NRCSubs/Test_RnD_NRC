@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import logging
+import os
 import sys
 import traceback
 
@@ -10,7 +11,7 @@ from screener import config, db, pipeline
 from screener.sources.kite import KiteSource
 from screener.sources.screener_in import ScreenerClient
 
-STEPS = ["universe", "fundamentals", "prices", "metrics", "documents"]
+STEPS = ["universe", "fundamentals", "prices", "metrics", "documents", "ai"]
 
 
 def main(argv=None) -> int:
@@ -41,6 +42,12 @@ def main(argv=None) -> int:
                 run["detail"] = f"{pipeline.refresh_prices(KiteSource(cfg.kite_api_key, token), engine)} bars"
             elif step == "metrics":
                 run["detail"] = f"{pipeline.compute_metrics(engine)} values"
+            elif step == "ai":
+                if not os.getenv("ANTHROPIC_API_KEY"):
+                    run["status"], run["detail"] = "skipped", "ANTHROPIC_API_KEY secret not set"
+                else:
+                    import anthropic
+                    run["detail"] = pipeline.run_ai(engine, anthropic.Anthropic(), int(os.getenv("AI_BATCH_LIMIT", "25")))
             elif step == "documents":
                 run["detail"] = f"{pipeline.fetch_documents(engine)} documents"
             else:

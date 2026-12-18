@@ -82,3 +82,9 @@ SCREENS: dict[str, dict] = {
                               {"any": [{"screen": "golden_cross_recent"}, {"screen": "weekly_volume_surge"}]}]},
     },
 }
+
+
+def all_screens() -> dict[str, dict]:
+    """Built-in screens plus book screens, usable together in any condition."""
+    from .books import BOOK_SCREENS
+    return {**SCREENS, **{k: {**v, "group": "book"} for k, v in BOOK_SCREENS.items()}}

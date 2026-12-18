@@ -67,6 +67,16 @@ metrics = Table(
     Column("as_of", DateTime(timezone=True)),
 )
 
+# AI judgement assessments: scores, evidence quotes and reasoning, one row per company and run.
+ai_assessments = Table(
+    "ai_assessments", metadata,
+    Column("symbol", String(32), primary_key=True),
+    Column("as_of", DateTime(timezone=True), primary_key=True),
+    Column("model", String(64)),
+    Column("documents", Text),      # which documents were read
+    Column("result", Text),         # JSON
+)
+
 # Annual reports, concall transcripts, presentations. Text is filled in by the document fetcher.
 documents = Table(
     "documents", metadata,
