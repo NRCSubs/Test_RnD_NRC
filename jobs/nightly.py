@@ -11,7 +11,7 @@ from screener import config, db, pipeline
 from screener.sources.kite import KiteSource
 from screener.sources.screener_in import ScreenerClient
 
-STEPS = ["universe", "fundamentals", "prices", "metrics", "cleanup", "documents"]
+STEPS = ["universe", "fundamentals", "prices", "metrics", "cleanup", "alerts", "documents"]
 
 
 def main(argv=None) -> int:
@@ -50,6 +50,12 @@ def main(argv=None) -> int:
                     run["detail"] = pipeline.run_ai(engine, anthropic.Anthropic(), int(os.getenv("AI_BATCH_LIMIT", "25")))
             elif step == "cleanup":
                 run["detail"] = pipeline.purge_rejected(engine, vacuum=True)
+            elif step == "alerts":
+                from screener.alerts import record_and_diff
+                report, changes = record_and_diff(engine)
+                with open("alerts.md", "w") as f:
+                    f.write(report)
+                run["detail"] = f"{changes} changes"
             elif step == "documents":
                 run["detail"] = f"{pipeline.fetch_documents(engine)} documents"
             else:

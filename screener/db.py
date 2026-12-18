@@ -79,6 +79,14 @@ ai_assessments = Table(
     Column("result", Text),         # JSON
 )
 
+# Nightly screen membership, used for alerts (who entered or left a screen) and history.
+screen_hits = Table(
+    "screen_hits", metadata,
+    Column("date", Date, primary_key=True),
+    Column("screen", String(64), primary_key=True),
+    Column("symbol", String(32), primary_key=True),
+)
+
 # Annual reports, concall transcripts, presentations. Text is filled in by the document fetcher.
 documents = Table(
     "documents", metadata,

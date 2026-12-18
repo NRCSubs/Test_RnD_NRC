@@ -123,3 +123,19 @@ def test_upsert_dedupes_keys_within_one_batch():
     db.upsert(e, db.prices_daily, rows)
     with e.connect() as c:
         assert c.execute(select(db.prices_daily.c.close)).all() == [(2.0,)]
+
+
+def test_alerts_report_new_and_dropped(monkeypatch):
+    from screener import alerts
+    e = engine()
+    db.upsert(e, db.companies, [{"symbol": s, "name": s, "in_universe": True, "mcap_cr": 500.0, "kite_token": 1} for s in "AB"])
+    db.upsert(e, db.top_ratios, [{"symbol": s, "key": k, "value": v} for s in "AB" for k, v in
+                                 {"Current Price": 100.0, "Volume 1month average": 1e5}.items()])
+    db.upsert(e, db.metrics, [{"symbol": "A", "key": "days_since_golden_cross", "value": 2.0}])
+    monkeypatch.setattr(alerts, "DEFAULT_WATCH", ["golden_cross_recent"])
+    report, n = alerts.record_and_diff(e, today=date(2026, 12, 17))
+    assert n == 0 and "First snapshot" in report
+    db.upsert(e, db.metrics, [{"symbol": "A", "key": "days_since_golden_cross", "value": 40.0},
+                              {"symbol": "B", "key": "days_since_golden_cross", "value": 1.0}])
+    report, n = alerts.record_and_diff(e, today=date(2026, 12, 18))
+    assert n == 2 and "**New:** B (B)" in report and "**Dropped out:** A (A)" in report
