@@ -1,0 +1,21 @@
+name: Save today's Kite token
+on:
+  workflow_dispatch:
+    inputs:
+      request_token:
+        description: "request_token from the Kite login redirect URL (valid for a few minutes)"
+        required: true
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python -m jobs.kite_login "$REQUEST_TOKEN"
+        env:
+          REQUEST_TOKEN: ${{ inputs.request_token }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          KITE_API_KEY: ${{ secrets.KITE_API_KEY }}
+          KITE_API_SECRET: ${{ secrets.KITE_API_SECRET }}
