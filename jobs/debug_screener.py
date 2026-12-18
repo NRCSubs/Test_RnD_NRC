@@ -1,4 +1,5 @@
 """Print what the logged-in Screener pages look like, to check the parsers. Prints markup only, never credentials."""
+import re
 import sys
 from urllib.parse import urlencode
 
@@ -6,6 +7,10 @@ from bs4 import BeautifulSoup
 
 from screener import config
 from screener.sources.screener_in import ScreenerClient, parse_company, parse_screen_results
+
+
+def flat(x) -> str:
+    return re.sub(r"\s+", " ", str(x))
 
 
 def main(symbol: str) -> None:
@@ -18,12 +23,16 @@ def main(symbol: str) -> None:
     print("DEBUG screen status", r.status_code, "table found:", t is not None)
     if t:
         for tr in t.select("tr")[:3]:
-            print("DEBUG screen row", str(tr)[:1500])
+            print("DEBUG screen row", flat(tr)[:1500])
     print("DEBUG parsed", parse_screen_results(r.text)[0][:3])
     r = c._get(f"/company/{symbol}/consolidated/")
     soup = BeautifulSoup(r.text, "lxml")
     print("DEBUG company status", r.status_code, "logged in:", "logout" in r.text.lower())
-    print("DEBUG top-ratios", str(soup.select_one("#top-ratios"))[:2500])
+    print("DEBUG top-ratios", flat(soup.select_one("#top-ratios"))[:2500])
+    for kw in ["Market Cap", "Industry", "Sector"]:
+        i = r.text.find(kw, r.text.find("</ul>", r.text.find('id="top-ratios"')))
+        print("DEBUG around", kw, flat(r.text[max(0, i - 300):i + 300]) if i > 0 else None)
+    print("DEBUG scripts", [flat(s)[:300] for s in soup.select("script") if "ratio" in str(s).lower() or "market" in str(s).lower()][:5])
     print("DEBUG peers", str(soup.select_one("#peers"))[:2500])
     print("DEBUG market links", [a.get("href") for a in soup.select('a[href*="/market/"]')][:10])
     print("DEBUG data attrs", [(k, v) for el in soup.select("[data-warehouse-id],[data-company-id]") for k, v in el.attrs.items() if k.startswith("data-")][:10])
