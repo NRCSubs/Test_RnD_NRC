@@ -11,3 +11,6 @@ jobs:
       - run: python -m jobs.report
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      - run: python -m jobs.screen_report
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}

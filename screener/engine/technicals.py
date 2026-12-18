@@ -76,6 +76,10 @@ def compute(daily: pd.DataFrame, bench_close: pd.Series) -> dict:
     out = {"close": float(close.iloc[-1]), "bars": float(len(daily))}
     for days, label in ((DAYS_3M, "3m"), (DAYS_6M, "6m"), (252, "1y")):
         out[f"return_{label}"] = float((close.iloc[-1] / close.iloc[-days - 1] - 1) * 100) if len(close) > days else None
+    recent = daily.iloc[-21:]
+    out["avg_traded_value_1m_lakh"] = float((recent["close"] * recent["volume"]).mean() / 1e5)
+    out["zero_volume_days_10"] = float((daily["volume"].iloc[-10:] <= 0).sum())
+    out["days_since_last_bar"] = float((pd.Timestamp.today().normalize() - daily.index[-1].normalize()).days)
     out["from_52w_high_pct"] = float((close.iloc[-1] / close.iloc[-252:].max() - 1) * 100)
     out.update(relative_strength(close, bench_close))
     out.update(ema_cross(close))

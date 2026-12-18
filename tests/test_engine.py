@@ -108,3 +108,16 @@ def test_compute_metrics_and_load_frame_end_to_end():
     assert f.loc["UP", "return_on_capital_employed"] == 21.0
     assert f.loc["UP", "rs_slope_6m"] > 0 and f.loc["UP", "ema50_above_200"] == 1.0
     assert rules.run(f, {"screen": "rs_uptrend_6m"}, SCREENS).index.tolist() == ["UP"]
+
+
+def test_cleanup_rejects_and_keeps_sme():
+    from screener.engine import cleanup
+    f = pd.DataFrame({
+        "bars": [300, 300, None, 300], "mcap_cr": [500, 50, 900, 800], "close": [120, 40, 200, 5],
+        "avg_traded_value_1m_lakh": [80, 80, None, 80], "is_sme": [1, 0, 0, 0],
+        "pledged_percentage": [0, 0, 0, 0], "promoter_holding": [60, 60, 60, 60],
+    }, index=["SMEOK", "TINY", "NOKITE", "PENNY"])
+    assert list(cleanup.clean(f).index) == ["SMEOK"]
+    r = cleanup.reject_reasons(f)
+    assert r.loc["TINY", "tiny_mcap"] and r.loc["NOKITE", "no_kite_listing"] and r.loc["PENNY", "penny_price"]
+    assert list(cleanup.clean(f, disabled={"no_kite_listing", "tiny_mcap", "penny_price"}).index) == ["SMEOK", "TINY", "NOKITE", "PENNY"]
