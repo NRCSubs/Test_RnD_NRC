@@ -16,6 +16,8 @@ def test_screen_results():
     rows, has_next = parse_screen_results((FIX / "screen_page.html").read_text())
     assert [r["symbol"] for r in rows] == ["ACMEPUMP", "543210"]
     assert rows[0]["mcap_cr"] == 4512.3
+    assert rows[0]["columns"] == {"Current Price": 612, "Market Capitalization": 4512.3, "Return on capital employed": 18}
+    assert rows[1]["columns"] == {"Current Price": 22, "Market Capitalization": 88.1}
     assert has_next
 
 

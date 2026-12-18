@@ -22,8 +22,13 @@ def refresh_universe(client: ScreenerClient, engine, max_mcap_cr: float) -> int:
         raise RuntimeError(f"Universe query returned only {len(rows)} companies; refusing to shrink the universe")
     stamp = db.now()
     db.upsert(engine, db.companies, [
-        {"symbol": r["symbol"], "name": r["name"], "mcap_cr": r["mcap_cr"], "in_universe": True, "updated_at": stamp}
+        {"symbol": r["symbol"], "name": r["name"], "in_universe": True, "updated_at": stamp,
+         **({"mcap_cr": r["mcap_cr"]} if r["mcap_cr"] is not None else {})}
         for r in rows])
+    # Every column in the user's Screener column set becomes a headline ratio for all companies at once.
+    db.upsert(engine, db.top_ratios, [
+        {"symbol": r["symbol"], "key": k, "value": v, "as_of": stamp}
+        for r in rows for k, v in r.get("columns", {}).items()])
     keep = {r["symbol"] for r in rows}
     with engine.begin() as conn:
         current = {s for (s,) in conn.execute(select(db.companies.c.symbol).where(db.companies.c.in_universe))}

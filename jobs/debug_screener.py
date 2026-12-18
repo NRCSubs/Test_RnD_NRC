@@ -24,7 +24,7 @@ def main(symbol: str) -> None:
     if t:
         for tr in t.select("tr")[:3]:
             print("DEBUG screen row", flat(tr)[:1500])
-    print("DEBUG parsed", parse_screen_results(r.text)[0][:3])
+    print("DEBUG parsed", parse_screen_results(r.text)[0][:2])
     r = c._get(f"/company/{symbol}/consolidated/")
     soup = BeautifulSoup(r.text, "lxml")
     print("DEBUG company status", r.status_code, "logged in:", "logout" in r.text.lower())
@@ -36,6 +36,13 @@ def main(symbol: str) -> None:
     print("DEBUG peers", str(soup.select_one("#peers"))[:2500])
     print("DEBUG market links", [a.get("href") for a in soup.select('a[href*="/market/"]')][:10])
     print("DEBUG data attrs", [(k, v) for el in soup.select("[data-warehouse-id],[data-company-id]") for k, v in el.attrs.items() if k.startswith("data-")][:10])
+    cid = soup.select_one("[data-company-id]")
+    if cid:
+        for path in (f"/api/company/{cid['data-company-id']}/peers/",):
+            pr = c._get(path)
+            ps = BeautifulSoup(pr.text, "lxml")
+            print("DEBUG peers api", path, pr.status_code, [(a.get("href"), a.get_text(strip=True)) for a in ps.select("a")][:6],
+                  flat(pr.text)[:600])
     d = parse_company(r.text)
     print("DEBUG parsed ratios", d["top_ratios"], d["sector"], d["industry"])
 

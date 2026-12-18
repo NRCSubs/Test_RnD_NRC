@@ -37,26 +37,34 @@ def _clean(text: str) -> str:
 # ---------------------------------------------------------------- pure parsers
 
 def parse_screen_results(html: str) -> tuple[list[dict], bool]:
-    """Parse one page of a /screen/raw/ query. Returns (rows, has_next_page)."""
+    """Parse one page of a /screen/raw/ query. Returns (rows, has_next_page).
+
+    Each row carries every column shown in the user's Screener column set, keyed by the column's
+    full name (its tooltip, e.g. "Market Capitalization", "Return on capital employed").
+    """
     soup = BeautifulSoup(html, "lxml")
     table = soup.select_one("table.data-table")
     if table is None:
         return [], False
-    headers = [_clean(th.get_text(" ")) for th in table.select("tr th")]
-    mcap_idx = next((i for i, h in enumerate(headers) if h.lower().startswith("mar cap")), None)
+    header = table.select_one("tr")
+    names = [th.get("data-tooltip") or _clean(th.get_text(" ")) for th in header.find_all("th")] if header else []
     rows = []
     for tr in table.select("tr"):
         link = tr.select_one('a[href^="/company/"]')
         if link is None:
             continue
-        tds = tr.find_all("td")
         m = re.match(r"/company/([^/]+)/", link["href"])
-        rows.append({
-            "symbol": m.group(1) if m else None,
-            "name": _clean(link.get_text()),
-            "mcap_cr": parse_number(tds[mcap_idx].get_text()) if mcap_idx is not None and mcap_idx < len(tds) else None,
-        })
-    has_next = any(_clean(a.get_text()).lower().startswith("next") for a in soup.select(".pagination a, a.pagination-link, a"))
+        values = {}
+        for name, td in zip(names, tr.find_all("td")):
+            if name in ("S.No.", "Company", "Name") or td.select_one("a"):
+                continue
+            v = parse_number(td.get_text())
+            if v is not None:
+                values[name] = v
+        mcap = next((v for k, v in values.items() if k.lower().startswith("market cap") or k.lower().startswith("mar cap")), None)
+        rows.append({"symbol": m.group(1) if m else None, "name": _clean(link.get_text()),
+                     "mcap_cr": mcap, "columns": values})
+    has_next = any(_clean(a.get_text()).lower().startswith("next") for a in soup.select("a"))
     return [r for r in rows if r["symbol"]], has_next
 
 
