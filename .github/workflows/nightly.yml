@@ -6,7 +6,7 @@ on:
     inputs:
       steps:
         description: "Steps to run"
-        default: "universe,fundamentals,prices,documents"
+        default: "universe,fundamentals,prices,metrics,documents"
       batch:
         description: "Fundamentals batch size (use 5000 for the first full backfill)"
         default: ""
@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
-      - run: python -m jobs.nightly --steps "${{ inputs.steps || 'universe,fundamentals,prices,documents' }}" ${{ inputs.batch && format('--batch {0}', inputs.batch) || '' }}
+      - run: python -m jobs.nightly --steps "${{ inputs.steps || 'universe,fundamentals,prices,metrics,documents' }}" ${{ inputs.batch && format('--batch {0}', inputs.batch) || '' }}
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           KITE_API_KEY: ${{ secrets.KITE_API_KEY }}

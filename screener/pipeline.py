@@ -154,3 +154,41 @@ def fetch_documents(engine, limit: int = 300) -> int:
             log.exception("saving document failed %s %s", sym, url)
     log.info("documents: %d/%d fetched", done, len(pending))
     return done
+
+
+def compute_metrics(engine, chunk: int = 400, lookback_days: int = 800) -> int:
+    """Compute technical metrics for every priced stock and store them in `metrics`."""
+    import pandas as pd
+
+    from .engine import technicals
+
+    p = db.prices_daily.c
+    since = date.today() - timedelta(days=lookback_days)
+    with engine.connect() as conn:
+        bench = pd.DataFrame(conn.execute(select(p.date, p.close).where(p.symbol == db.BENCHMARK_SYMBOL, p.date >= since)).all(),
+                             columns=["date", "close"])
+        symbols = [s for (s,) in conn.execute(select(p.symbol).distinct()) if s != db.BENCHMARK_SYMBOL]
+    if bench.empty:
+        raise RuntimeError("No Nifty 500 prices; run the prices step first")
+    bench_close = bench.assign(date=pd.to_datetime(bench["date"])).set_index("date")["close"]
+    stamp, written = db.now(), 0
+    for i in range(0, len(symbols), chunk):
+        part = symbols[i:i + chunk]
+        with engine.connect() as conn:
+            df = pd.DataFrame(conn.execute(select(p.symbol, p.date, p.open, p.high, p.low, p.close, p.volume)
+                                           .where(p.symbol.in_(part), p.date >= since)).all(),
+                              columns=["symbol", "date", "open", "high", "low", "close", "volume"])
+        df["date"] = pd.to_datetime(df["date"])
+        rows = []
+        for sym, g in df.groupby("symbol"):
+            if len(g) < 30:
+                continue
+            try:
+                m = technicals.compute(g.set_index("date").drop(columns="symbol"), bench_close)
+            except Exception:
+                log.exception("metrics failed for %s", sym)
+                continue
+            rows += [{"symbol": sym, "key": k, "value": v, "as_of": stamp} for k, v in m.items() if v is not None]
+        written += db.upsert(engine, db.metrics, rows)
+    log.info("metrics: %d values for %d symbols", written, len(symbols))
+    return written

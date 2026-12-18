@@ -10,7 +10,7 @@ from screener import config, db, pipeline
 from screener.sources.kite import KiteSource
 from screener.sources.screener_in import ScreenerClient
 
-STEPS = ["universe", "fundamentals", "prices", "documents"]
+STEPS = ["universe", "fundamentals", "prices", "metrics", "documents"]
 
 
 def main(argv=None) -> int:
@@ -39,6 +39,8 @@ def main(argv=None) -> int:
             elif step == "prices":
                 token = pipeline.get_kite_token(engine, cfg.kite_access_token)
                 run["detail"] = f"{pipeline.refresh_prices(KiteSource(cfg.kite_api_key, token), engine)} bars"
+            elif step == "metrics":
+                run["detail"] = f"{pipeline.compute_metrics(engine)} values"
             elif step == "documents":
                 run["detail"] = f"{pipeline.fetch_documents(engine)} documents"
             else:

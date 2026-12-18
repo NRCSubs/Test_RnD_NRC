@@ -58,6 +58,15 @@ financials = Table(
     Column("value", Float),
 )
 
+# Computed metrics (technicals now, AI scores later), one row per symbol and metric.
+metrics = Table(
+    "metrics", metadata,
+    Column("symbol", String(32), primary_key=True),
+    Column("key", String(64), primary_key=True),
+    Column("value", Float),
+    Column("as_of", DateTime(timezone=True)),
+)
+
 # Annual reports, concall transcripts, presentations. Text is filled in by the document fetcher.
 documents = Table(
     "documents", metadata,
@@ -114,9 +123,12 @@ def upsert(engine: Engine, table: Table, rows: Iterable[dict], chunk: int = 1000
     else:
         from sqlalchemy.dialects.sqlite import insert
     pk = [c.name for c in table.primary_key.columns]
+    # A multi-row INSERT needs every row to have the same columns, so group rows by their key sets.
+    groups: dict[tuple, list[dict]] = {}
+    for r in rows:
+        groups.setdefault(tuple(sorted(r)), []).append(r)
     with engine.begin() as conn:
-        for i in range(0, len(rows), chunk):
-            part = rows[i:i + chunk]
+        for i, part in ((i, g[i:i + chunk]) for g in groups.values() for i in range(0, len(g), chunk)):
             stmt = insert(table).values(part)
             cols = [k for k in part[0] if k not in pk]
             if cols:
