@@ -35,3 +35,13 @@ cp .env.example .env   # fill in, then export the variables
 python -m jobs.nightly --steps universe,fundamentals --batch 20
 python -m pytest
 ```
+
+## Dashboard (step 4)
+`app/dashboard.py` is a Streamlit app: pick technical, fundamental and book screens, combine them with
+AND/OR, add custom conditions, toggle cleanup rules, sort, save screens, and open a stock card (price
+vs 50/200 EMA and relative strength, every screen it passes, AI judgement with quotes).
+
+Deploy on Streamlit Community Cloud: New app → this repo, branch `main`, file `app/dashboard.py`,
+Python 3.12. Add secrets `DATABASE_URL`, `APP_PASSWORD`, `KITE_API_KEY`, `KITE_API_SECRET`, and set
+the app to private. Then set the Kite app's redirect URL to the dashboard URL so "Connect Kite" saves
+each day's token automatically.

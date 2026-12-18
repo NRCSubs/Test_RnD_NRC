@@ -8,3 +8,5 @@ lxml>=5.0
 pytest>=8.0
 pypdf>=5.0
 anthropic>=1.0
+streamlit>=1.40
+plotly>=5.0
