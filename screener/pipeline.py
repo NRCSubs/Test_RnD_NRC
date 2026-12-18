@@ -126,7 +126,10 @@ def fetch_documents(engine, limit: int = 300) -> int:
         except Exception as e:
             log.warning("document failed %s %s: %s", sym, url, e)
             text = None
-        db.upsert(engine, db.documents, [{"symbol": sym, "url": url, "text": text, "fetched_at": db.now()}])
-        done += text is not None
+        try:
+            db.upsert(engine, db.documents, [{"symbol": sym, "url": url, "text": text, "fetched_at": db.now()}])
+            done += text is not None
+        except Exception:
+            log.exception("saving document failed %s %s", sym, url)
     log.info("documents: %d/%d fetched", done, len(pending))
     return done

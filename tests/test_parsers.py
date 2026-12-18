@@ -42,3 +42,8 @@ def test_live_public_page():
     ars = [x for x in d["documents"] if x["kind"] == "annual_report"]
     assert ars[0]["period"].startswith("FY20")
     assert any(x["kind"] == "transcript" for x in d["documents"])
+
+
+def test_clean_text_strips_nul():
+    from screener.sources.documents import clean_text
+    assert clean_text("a\x00b") == "ab"
