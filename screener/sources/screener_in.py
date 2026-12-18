@@ -166,6 +166,44 @@ class ScreenerClient:
         if "sessionid" not in self.s.cookies:
             raise ScreenerError("Screener login failed: check SCREENER_USERNAME / SCREENER_PASSWORD")
 
+    MAX_COLUMNS = 15  # Screener saves at most 15 result columns on this account
+
+    def _columns_form(self) -> tuple[str, list[str]]:
+        soup = BeautifulSoup(self._get("/user/columns/").text, "lxml")
+        form = next((f for f in soup.select("form") if (f.get("action") or "").startswith("/user/columns")), None)
+        if form is None:
+            raise ScreenerError("Column settings form not found")
+        value = form.select_one('input[name="data"]')["value"]
+        return form.select_one('input[name="csrfmiddlewaretoken"]')["value"], [x for x in value.split(",") if x]
+
+    def get_columns(self) -> list[str]:
+        return self._columns_form()[1]
+
+    def set_columns(self, columns: list[str]) -> list[str]:
+        """Save the result columns and return what Screener actually kept."""
+        token, _ = self._columns_form()
+        self.s.post(urljoin(BASE, "/user/columns/"), timeout=30,
+                    data={"csrfmiddlewaretoken": token, "data": ",".join(columns[:self.MAX_COLUMNS])},
+                    headers={"Referer": urljoin(BASE, "/user/columns/")})
+        self._last = time.monotonic()
+        return self.get_columns()
+
+    def run_query_all_columns(self, query: str, columns: list[str]) -> list[dict]:
+        """Run the query once per group of 15 columns and merge the results, then put the user's columns back."""
+        original = self.get_columns()
+        merged: dict[str, dict] = {}
+        try:
+            for i in range(0, len(columns), self.MAX_COLUMNS):
+                self.set_columns(columns[i:i + self.MAX_COLUMNS])
+                for row in self.run_query(query):
+                    m = merged.setdefault(row["symbol"], {**row, "columns": {}})
+                    m["columns"].update(row["columns"])
+                    if row["mcap_cr"] is not None:
+                        m["mcap_cr"] = row["mcap_cr"]
+        finally:
+            self.set_columns(original)
+        return list(merged.values())
+
     def run_query(self, query: str, max_pages: int = 500) -> list[dict]:
         """Run a Screener query (e.g. 'Market Capitalization < 25000') and return every matching company."""
         out, seen = [], set()

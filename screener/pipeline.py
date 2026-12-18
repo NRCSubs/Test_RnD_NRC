@@ -13,11 +13,27 @@ from .sources.screener_in import ScreenerClient
 
 log = logging.getLogger(__name__)
 HISTORY_YEARS = 10
+
+# Captured for every company each night from Screener's query results (15 per pass).
+SCREEN_COLUMNS = [
+    "Market Capitalization", "Number of equity shares", "Face value", "Is SME",
+    "Return on capital employed", "Average return on capital employed 5Years", "Return on equity",
+    "Average return on equity 5Years", "Debt to equity", "Interest Coverage Ratio", "Current ratio",
+    "Free cash flow 3years", "Cash Conversion Cycle", "Altman Z Score", "Sales growth 3Years",
+    "Sales growth 5Years", "Profit growth 3Years", "Profit growth 5Years", "YOY Quarterly sales growth",
+    "YOY Quarterly profit growth", "OPM", "OPM 5Year", "OPM last year", "Price to Earning",
+    "Price to book value", "EVEBITDA", "PEG Ratio", "Industry PE", "Earnings yield",
+    "Price to Free Cash Flow", "Dividend yield", "Promoter holding", "Change in promoter holding 3Years",
+    "Pledged percentage", "FII holding", "Change in FII holding", "DII holding", "Change in DII holding",
+    "Number of Shareholders", "Number of Shareholders 1year back", "Return over 3months",
+    "Return over 6months", "Return over 1year", "Relative Strength", "Down from 52w high",
+    "Delivery percentage 1month", "Volume 1month average",
+]
 DOCS_PER_COMPANY = {"annual_report": 2, "transcript": 4}
 
 
 def refresh_universe(client: ScreenerClient, engine, max_mcap_cr: float) -> int:
-    rows = client.run_query(f"Market Capitalization < {max_mcap_cr:g}")
+    rows = client.run_query_all_columns(f"Market Capitalization < {max_mcap_cr:g}", SCREEN_COLUMNS)
     if len(rows) < 500:
         raise RuntimeError(f"Universe query returned only {len(rows)} companies; refusing to shrink the universe")
     stamp = db.now()

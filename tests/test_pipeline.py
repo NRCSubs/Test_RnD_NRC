@@ -81,3 +81,36 @@ def test_refresh_prices_incremental(monkeypatch):
     fk.calls.clear()
     pipeline.refresh_prices(src, e, today=date(2026, 12, 18))
     assert all(a == date(2026, 12, 18) for _, a, _ in fk.calls) and len(fk.calls) == 2 < first
+
+
+class FakeScreener:
+    """Mimics Screener's 15-column limit and per-column-set query results."""
+    MAX_COLUMNS = 15
+
+    def __init__(self):
+        self.cols = ["Original"]
+
+    def get_columns(self):
+        return self.cols
+
+    def set_columns(self, cols):
+        self.cols = cols[:15]
+        return self.cols
+
+    def run_query(self, q):
+        return [{"symbol": f"S{i}", "name": f"Co {i}",
+                 "mcap_cr": 100.0 if "Market Capitalization" in self.cols else None,
+                 "columns": {c: 1.0 for c in self.cols}} for i in range(600)]
+
+
+def test_query_all_columns_merges_groups_and_restores():
+    from screener.sources.screener_in import ScreenerClient
+    fs = FakeScreener()
+    fs.run_query_all_columns = ScreenerClient.run_query_all_columns.__get__(fs)
+    e = engine()
+    assert pipeline.refresh_universe(fs, e, 25000) == 600
+    assert fs.cols == ["Original"]
+    with e.connect() as c:
+        keys = {k for (k,) in c.execute(select(db.top_ratios.c.key).where(db.top_ratios.c.symbol == "S1"))}
+        assert keys == set(pipeline.SCREEN_COLUMNS)
+        assert c.execute(select(db.companies.c.mcap_cr).where(db.companies.c.symbol == "S1")).scalar() == 100.0
