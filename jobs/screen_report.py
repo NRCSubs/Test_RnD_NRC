@@ -12,7 +12,8 @@ def main() -> None:
         only = (reasons[r["id"]] & (reasons.sum(axis=1) == 1)).sum()
         print(f"SCREEN reject {r['id']}: {int(reasons[r['id']].sum())} hit, {int(only)} only by this rule")
     kept = frame[~reasons.any(axis=1)]
-    print(f"SCREEN after cleanup: {len(kept)}  (SME kept: {int((kept.get('is_sme', 0) > 0).sum())})")
+    sme = int((kept["is_sme"] > 0).sum()) if "is_sme" in kept else 0
+    print(f"SCREEN after cleanup: {len(kept)}  (SME kept: {sme})")
     screens = all_screens()
     for name, s in screens.items():
         try:
