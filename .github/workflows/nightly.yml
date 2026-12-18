@@ -10,6 +10,9 @@ on:
       batch:
         description: "Fundamentals batch size (use 5000 for the first full backfill)"
         default: ""
+concurrency:
+  group: data-refresh
+  cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
