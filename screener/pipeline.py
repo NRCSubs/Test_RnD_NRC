@@ -90,7 +90,7 @@ def refresh_fundamentals(client: ScreenerClient, engine, batch: int) -> int:
     c = db.companies.c
     with engine.connect() as conn:
         symbols = [s for (s,) in conn.execute(
-            select(c.symbol).where(c.in_universe)
+            select(c.symbol).where(c.in_universe, c.excluded.is_not(True))
             .order_by(c.fundamentals_updated_at.is_not(None), c.fundamentals_updated_at).limit(batch))]
     done = 0
     for sym in symbols:
@@ -115,13 +115,15 @@ def refresh_prices(kite: kite_src.KiteSource, engine, today: date | None = None)
     c = db.companies.c
     with engine.connect() as conn:
         comps = [dict(r._mapping) for r in conn.execute(
-            select(c.symbol, c.nse_symbol, c.bse_code).where(c.in_universe))]
+            select(c.symbol, c.nse_symbol, c.bse_code, c.excluded).where(c.in_universe))]
         last = dict(conn.execute(select(db.prices_daily.c.symbol, func.max(db.prices_daily.c.date))
                                  .group_by(db.prices_daily.c.symbol)).all())
     mapping = kite_src.map_instruments(comps, nse, bse)
     db.upsert(engine, db.companies, [
         {"symbol": s, "kite_exchange": ex, "kite_token": tok} for s, (ex, tok) in mapping.items()])
-    targets = [(db.BENCHMARK_SYMBOL, kite_src.benchmark_token(nse))] + [(s, tok) for s, (_, tok) in mapping.items()]
+    excluded = {x["symbol"] for x in comps if x.get("excluded")}
+    targets = [(db.BENCHMARK_SYMBOL, kite_src.benchmark_token(nse))] + [
+        (s, tok) for s, (_, tok) in mapping.items() if s not in excluded]
     written = 0
     for sym, tok in targets:
         start = (last[sym] + timedelta(days=1)) if sym in last else today - timedelta(days=365 * HISTORY_YEARS)
@@ -148,8 +150,9 @@ def fetch_documents(engine, limit: int = 1500) -> int:
         log.exception("could not compute document priority")
         priority = set()
     with engine.connect() as conn:
-        pending = conn.execute(select(d.symbol, d.url, d.kind).where(d.fetched_at.is_(None))
-                               .where(d.kind.in_(list(DOCS_PER_COMPANY)))).all()
+        skip = {x for (x,) in conn.execute(select(db.companies.c.symbol).where(db.companies.c.excluded.is_(True)))}
+        pending = [r for r in conn.execute(select(d.symbol, d.url, d.kind).where(d.fetched_at.is_(None))
+                                           .where(d.kind.in_(list(DOCS_PER_COMPANY)))).all() if r[0] not in skip]
     pending = sorted(pending, key=lambda r: r[0] not in priority)[:limit]
     done = 0
     for sym, url, kind in pending:
@@ -221,3 +224,38 @@ def run_ai(engine, client, limit: int) -> str:
     symbols = list(rules.run(frame, AI_PREFILTER, SCREENS).index)
     submitted = scoring.submit(engine, client, symbols, limit) if limit > 0 else 0
     return f"{stored} stored, {submitted} submitted ({len(symbols)} pass the prefilter)"
+
+
+def purge_rejected(engine, vacuum: bool = False) -> str:
+    """Apply the cleanup filter: mark rejected companies excluded and delete their heavy data
+    (prices, statements, documents, computed metrics). Screener's headline columns are kept so the
+    company is re-checked every night; one that passes again is un-excluded and reloaded by the
+    normal rotation."""
+    from sqlalchemy import delete, text
+
+    from .engine import cleanup, rules
+
+    frame = rules.load_frame(engine)
+    reasons = cleanup.reject_reasons(frame)
+    hit = reasons.any(axis=1)
+    labels = {r["id"]: r["label"] for r in cleanup.REJECT_RULES}
+    rejected = {s: "; ".join(labels[k] for k in reasons.columns if reasons.at[s, k]) for s in frame.index[hit]}
+    was = set(frame.index[frame["excluded"].fillna(False).astype(bool)])
+    readmit = was - set(rejected)
+    c = db.companies.c
+    db.upsert(engine, db.companies, [{"symbol": s, "excluded": True, "exclude_reason": r[:256]} for s, r in rejected.items()])
+    db.upsert(engine, db.companies, [{"symbol": s, "excluded": False, "exclude_reason": None,
+                                      "fundamentals_updated_at": None} for s in readmit])
+    syms = list(rejected)
+    for i in range(0, len(syms), 500):
+        part = syms[i:i + 500]
+        with engine.begin() as conn:
+            for table in (db.prices_daily, db.financials, db.documents, db.metrics):
+                conn.execute(delete(table).where(table.c.symbol.in_(part)))
+    if vacuum and engine.dialect.name == "postgresql":
+        with engine.connect().execution_options(isolation_level="AUTOCOMMIT") as conn:
+            for t in ("prices_daily", "financials", "documents", "metrics"):
+                conn.execute(text(f"VACUUM (ANALYZE) {t}"))
+    log.info("cleanup: %d excluded (%d newly), %d readmitted, %d kept",
+             len(rejected), len(set(rejected) - was), len(readmit), len(frame) - len(rejected))
+    return f"{len(rejected)} excluded, {len(readmit)} readmitted, {len(frame) - len(rejected)} kept"

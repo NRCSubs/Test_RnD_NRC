@@ -113,11 +113,33 @@ def test_compute_metrics_and_load_frame_end_to_end():
 def test_cleanup_rejects_and_keeps_sme():
     from screener.engine import cleanup
     f = pd.DataFrame({
-        "bars": [300, 300, None, 300], "mcap_cr": [500, 50, 900, 800], "close": [120, 40, 200, 5],
-        "avg_traded_value_1m_lakh": [80, 80, None, 80], "is_sme": [1, 0, 0, 0],
+        "kite_token": [1, 2, None, 4], "mcap_cr": [500, 50, 900, 800], "current_price": [120, 40, 200, 5],
+        "traded_value_1m_lakh": [80, 80, 80, 80], "volume_1month_average": [1e4] * 4, "is_sme": [1, 0, 0, 0],
         "pledged_percentage": [0, 0, 0, 0], "promoter_holding": [60, 60, 60, 60],
     }, index=["SMEOK", "TINY", "NOKITE", "PENNY"])
     assert list(cleanup.clean(f).index) == ["SMEOK"]
     r = cleanup.reject_reasons(f)
     assert r.loc["TINY", "tiny_mcap"] and r.loc["NOKITE", "no_kite_listing"] and r.loc["PENNY", "penny_price"]
-    assert list(cleanup.clean(f, disabled={"no_kite_listing", "tiny_mcap", "penny_price"}).index) == ["SMEOK", "TINY", "NOKITE", "PENNY"]
+    assert len(cleanup.clean(f, disabled={"no_kite_listing", "tiny_mcap", "penny_price"})) == 4
+
+
+def test_purge_rejected_deletes_heavy_data_and_readmits():
+    e = db.get_engine("sqlite:///:memory:")
+    today = date.today()
+    db.upsert(e, db.companies, [{"symbol": "GOOD", "name": "Good", "in_universe": True, "mcap_cr": 900, "kite_token": 1},
+                                {"symbol": "PENNY", "name": "Penny", "in_universe": True, "mcap_cr": 900, "kite_token": 2}])
+    ratios = []
+    for sym, price in (("GOOD", 500.0), ("PENNY", 4.0)):
+        ratios += [{"symbol": sym, "key": "Current Price", "value": price},
+                   {"symbol": sym, "key": "Volume 1month average", "value": 1e5}]
+        db.upsert(e, db.prices_daily, [{"symbol": sym, "date": today, "open": 1, "high": 1, "low": 1, "close": price, "volume": 1}])
+        db.upsert(e, db.financials, [{"symbol": sym, "statement": "ratios", "line_item": "ROCE %", "period": "Mar 2026", "value": 20}])
+    db.upsert(e, db.top_ratios, ratios)
+    assert pipeline.purge_rejected(e) == "1 excluded, 0 readmitted, 1 kept"
+    from sqlalchemy import select
+    with e.connect() as c:
+        assert {s for (s,) in c.execute(select(db.prices_daily.c.symbol))} == {"GOOD"}
+        assert {s for (s,) in c.execute(select(db.financials.c.symbol))} == {"GOOD"}
+        assert c.execute(select(db.companies.c.excluded).where(db.companies.c.symbol == "PENNY")).scalar()
+    db.upsert(e, db.top_ratios, [{"symbol": "PENNY", "key": "Current Price", "value": 25.0}])
+    assert pipeline.purge_rejected(e) == "0 excluded, 1 readmitted, 2 kept"

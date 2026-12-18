@@ -26,6 +26,8 @@ companies = Table(
     Column("in_universe", Boolean, default=True),
     Column("kite_exchange", String(8)),
     Column("kite_token", Integer),
+    Column("excluded", Boolean, default=False),   # removed by the cleanup filter; heavy data purged
+    Column("exclude_reason", String(256)),
     Column("fundamentals_updated_at", DateTime(timezone=True)),
     Column("updated_at", DateTime(timezone=True)),
 )
@@ -116,7 +118,23 @@ def get_engine(url: str) -> Engine:
             os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     engine = create_engine(url, future=True)
     metadata.create_all(engine)
+    _add_missing_columns(engine)
     return engine
+
+
+def _add_missing_columns(engine: Engine) -> None:
+    """create_all() does not add columns to existing tables, so add any new ones here."""
+    from sqlalchemy import inspect, text
+    insp = inspect(engine)
+    with engine.begin() as conn:
+        for table in metadata.sorted_tables:
+            if not insp.has_table(table.name):
+                continue
+            have = {c["name"] for c in insp.get_columns(table.name)}
+            for col in table.columns:
+                if col.name not in have:
+                    ddl = col.type.compile(dialect=engine.dialect)
+                    conn.execute(text(f'ALTER TABLE {table.name} ADD COLUMN {col.name} {ddl}'))
 
 
 def now() -> datetime:

@@ -36,8 +36,10 @@ def load_frame(engine) -> pd.DataFrame:
     with engine.connect() as conn:
         comp = pd.DataFrame(conn.execute(
             select(db.companies.c.symbol, db.companies.c.name, db.companies.c.nse_symbol, db.companies.c.sector,
-                   db.companies.c.industry, db.companies.c.mcap_cr).where(db.companies.c.in_universe)).all(),
-            columns=["symbol", "name", "nse_symbol", "sector", "industry", "mcap_cr"]).set_index("symbol")
+                   db.companies.c.industry, db.companies.c.mcap_cr, db.companies.c.kite_token, db.companies.c.excluded,
+                   db.companies.c.exclude_reason).where(db.companies.c.in_universe)).all(),
+            columns=["symbol", "name", "nse_symbol", "sector", "industry", "mcap_cr", "kite_token", "excluded",
+                     "exclude_reason"]).set_index("symbol")
         parts = [comp]
         for table in (db.top_ratios, db.metrics):
             long = pd.DataFrame(conn.execute(select(table.c.symbol, table.c.key, table.c.value)).all(),
@@ -46,7 +48,10 @@ def load_frame(engine) -> pd.DataFrame:
                 long["key"] = long["key"].map(field_name)
                 parts.append(long.pivot_table(index="symbol", columns="key", values="value", aggfunc="last"))
     frame = pd.concat(parts, axis=1, join="outer")
-    return frame.loc[frame.index.isin(comp.index)]
+    frame = frame.loc[frame.index.isin(comp.index)].copy()
+    if {"volume_1month_average", "current_price"} <= set(frame.columns):
+        frame["traded_value_1m_lakh"] = frame["volume_1month_average"] * frame["current_price"] / 1e5
+    return frame
 
 
 def evaluate(frame: pd.DataFrame, cond: dict, screens: dict | None = None) -> pd.Series:
