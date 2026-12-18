@@ -78,6 +78,8 @@ def store_company(engine, symbol: str, data: dict) -> None:
     docs, counts = [], {}
     for d in data["documents"]:
         counts[d["kind"]] = counts.get(d["kind"], 0) + 1
+        if d["url"].lower().split("?")[0].endswith(".zip"):
+            continue  # SME IPO prospectus bundles, not annual reports
         if counts[d["kind"]] <= DOCS_PER_COMPANY.get(d["kind"], 0):
             docs.append({"symbol": symbol, "url": d["url"], "kind": d["kind"], "period": d["period"]})
     db.upsert(engine, db.documents, docs)
@@ -127,10 +129,9 @@ def refresh_prices(kite: kite_src.KiteSource, engine, today: date | None = None)
             continue
         try:
             bars = kite.history(tok, start, today)
+            written += db.upsert(engine, db.prices_daily, [{"symbol": sym, **b} for b in bars])
         except Exception:
             log.exception("prices failed for %s", sym)
-            continue
-        written += db.upsert(engine, db.prices_daily, [{"symbol": sym, **b} for b in bars])
     log.info("prices: %d instruments, %d bars written, %d companies unmapped",
              len(targets), written, len(comps) - len(mapping))
     return written

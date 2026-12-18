@@ -114,3 +114,12 @@ def test_query_all_columns_merges_groups_and_restores():
         keys = {k for (k,) in c.execute(select(db.top_ratios.c.key).where(db.top_ratios.c.symbol == "S1"))}
         assert keys == set(pipeline.SCREEN_COLUMNS)
         assert c.execute(select(db.companies.c.mcap_cr).where(db.companies.c.symbol == "S1")).scalar() == 100.0
+
+
+def test_upsert_dedupes_keys_within_one_batch():
+    e = engine()
+    rows = [{"symbol": "A", "date": date(2026, 12, 17), "open": 1, "high": 1, "low": 1, "close": 1, "volume": 1},
+            {"symbol": "A", "date": date(2026, 12, 17), "open": 2, "high": 2, "low": 2, "close": 2, "volume": 2}]
+    db.upsert(e, db.prices_daily, rows)
+    with e.connect() as c:
+        assert c.execute(select(db.prices_daily.c.close)).all() == [(2.0,)]

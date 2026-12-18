@@ -133,6 +133,8 @@ def upsert(engine: Engine, table: Table, rows: Iterable[dict], chunk: int = 1000
     else:
         from sqlalchemy.dialects.sqlite import insert
     pk = [c.name for c in table.primary_key.columns]
+    # Postgres rejects one statement touching the same key twice, so keep the last row per key.
+    rows = list({tuple(r[k] for k in pk): r for r in rows}.values())
     # A multi-row INSERT needs every row to have the same columns, so group rows by their key sets.
     groups: dict[tuple, list[dict]] = {}
     for r in rows:
