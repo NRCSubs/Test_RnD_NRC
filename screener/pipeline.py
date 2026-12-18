@@ -1,0 +1,132 @@
+"""Refresh steps. Each one is safe to re-run and only writes what changed."""
+from __future__ import annotations
+
+import logging
+from datetime import date, timedelta
+
+from sqlalchemy import func, select, update
+
+from . import db
+from .sources import kite as kite_src
+from .sources.documents import fetch_text
+from .sources.screener_in import ScreenerClient
+
+log = logging.getLogger(__name__)
+HISTORY_YEARS = 10
+DOCS_PER_COMPANY = {"annual_report": 2, "transcript": 4}
+
+
+def refresh_universe(client: ScreenerClient, engine, max_mcap_cr: float) -> int:
+    rows = client.run_query(f"Market Capitalization < {max_mcap_cr:g}")
+    if len(rows) < 500:
+        raise RuntimeError(f"Universe query returned only {len(rows)} companies; refusing to shrink the universe")
+    stamp = db.now()
+    db.upsert(engine, db.companies, [
+        {"symbol": r["symbol"], "name": r["name"], "mcap_cr": r["mcap_cr"], "in_universe": True, "updated_at": stamp}
+        for r in rows])
+    keep = {r["symbol"] for r in rows}
+    with engine.begin() as conn:
+        current = {s for (s,) in conn.execute(select(db.companies.c.symbol).where(db.companies.c.in_universe))}
+        dropped = current - keep
+        if dropped:
+            conn.execute(update(db.companies).where(db.companies.c.symbol.in_(dropped)).values(in_universe=False))
+    log.info("universe: %d companies, %d dropped", len(rows), len(dropped))
+    return len(rows)
+
+
+def store_company(engine, symbol: str, data: dict) -> None:
+    stamp = db.now()
+    db.upsert(engine, db.companies, [{
+        "symbol": symbol, "name": data.get("name"), "nse_symbol": data.get("nse_symbol"),
+        "bse_code": data.get("bse_code"), "sector": data.get("sector"), "industry": data.get("industry"),
+        "fundamentals_updated_at": stamp,
+        **({"mcap_cr": data["top_ratios"]["Market Cap"]} if data["top_ratios"].get("Market Cap") else {}),
+    }])
+    db.upsert(engine, db.top_ratios, [
+        {"symbol": symbol, "key": k, "value": v, "as_of": stamp} for k, v in data["top_ratios"].items()])
+    rows = [{"symbol": symbol, "statement": st, **r} for st, rs in data["statements"].items() for r in rs]
+    # Screener sometimes repeats a line item name within a table; keep the first occurrence.
+    seen, unique = set(), []
+    for r in rows:
+        key = (r["statement"], r["line_item"], r["period"])
+        if key not in seen:
+            seen.add(key)
+            unique.append(r)
+    db.upsert(engine, db.financials, unique)
+    docs, counts = [], {}
+    for d in data["documents"]:
+        counts[d["kind"]] = counts.get(d["kind"], 0) + 1
+        if counts[d["kind"]] <= DOCS_PER_COMPANY.get(d["kind"], 0):
+            docs.append({"symbol": symbol, "url": d["url"], "kind": d["kind"], "period": d["period"]})
+    db.upsert(engine, db.documents, docs)
+
+
+def refresh_fundamentals(client: ScreenerClient, engine, batch: int) -> int:
+    """Refresh the `batch` companies with the oldest fundamentals, so the whole universe rotates through."""
+    c = db.companies.c
+    with engine.connect() as conn:
+        symbols = [s for (s,) in conn.execute(
+            select(c.symbol).where(c.in_universe)
+            .order_by(c.fundamentals_updated_at.is_not(None), c.fundamentals_updated_at).limit(batch))]
+    done = 0
+    for sym in symbols:
+        try:
+            store_company(engine, sym, client.company(sym))
+            done += 1
+        except Exception:
+            log.exception("fundamentals failed for %s", sym)
+    log.info("fundamentals: %d/%d refreshed", done, len(symbols))
+    return done
+
+
+def get_kite_token(engine, env_token: str) -> str:
+    with engine.connect() as conn:
+        row = conn.execute(select(db.settings.c.value).where(db.settings.c.key == "kite_access_token")).first()
+    return row[0] if row else env_token
+
+
+def refresh_prices(kite: kite_src.KiteSource, engine, today: date | None = None) -> int:
+    today = today or date.today()
+    nse, bse = kite.instruments("NSE"), kite.instruments("BSE")
+    c = db.companies.c
+    with engine.connect() as conn:
+        comps = [dict(r._mapping) for r in conn.execute(
+            select(c.symbol, c.nse_symbol, c.bse_code).where(c.in_universe))]
+        last = dict(conn.execute(select(db.prices_daily.c.symbol, func.max(db.prices_daily.c.date))
+                                 .group_by(db.prices_daily.c.symbol)).all())
+    mapping = kite_src.map_instruments(comps, nse, bse)
+    db.upsert(engine, db.companies, [
+        {"symbol": s, "kite_exchange": ex, "kite_token": tok} for s, (ex, tok) in mapping.items()])
+    targets = [(db.BENCHMARK_SYMBOL, kite_src.benchmark_token(nse))] + [(s, tok) for s, (_, tok) in mapping.items()]
+    written = 0
+    for sym, tok in targets:
+        start = (last[sym] + timedelta(days=1)) if sym in last else today - timedelta(days=365 * HISTORY_YEARS)
+        if start > today:
+            continue
+        try:
+            bars = kite.history(tok, start, today)
+        except Exception:
+            log.exception("prices failed for %s", sym)
+            continue
+        written += db.upsert(engine, db.prices_daily, [{"symbol": sym, **b} for b in bars])
+    log.info("prices: %d instruments, %d bars written, %d companies unmapped",
+             len(targets), written, len(comps) - len(mapping))
+    return written
+
+
+def fetch_documents(engine, limit: int = 300) -> int:
+    d = db.documents.c
+    with engine.connect() as conn:
+        pending = conn.execute(select(d.symbol, d.url).where(d.fetched_at.is_(None))
+                               .where(d.kind.in_(list(DOCS_PER_COMPANY))).limit(limit)).all()
+    done = 0
+    for sym, url in pending:
+        try:
+            text = fetch_text(url)
+        except Exception as e:
+            log.warning("document failed %s %s: %s", sym, url, e)
+            text = None
+        db.upsert(engine, db.documents, [{"symbol": sym, "url": url, "text": text, "fetched_at": db.now()}])
+        done += text is not None
+    log.info("documents: %d/%d fetched", done, len(pending))
+    return done

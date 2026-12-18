@@ -1,0 +1,128 @@
+"""Database schema and upsert helpers. Works on Postgres (hosted) and SQLite (local/tests)."""
+from __future__ import annotations
+
+import os
+from datetime import datetime, timezone
+from typing import Iterable
+
+from sqlalchemy import (
+    Boolean, Column, Date, DateTime, Float, Integer, MetaData, String, Table, Text,
+    create_engine,
+)
+from sqlalchemy.engine import Engine
+
+metadata = MetaData()
+
+# One row per listed company. `symbol` is Screener's slug: NSE symbol, or BSE code for BSE-only stocks.
+companies = Table(
+    "companies", metadata,
+    Column("symbol", String(32), primary_key=True),
+    Column("name", String(256)),
+    Column("nse_symbol", String(32)),
+    Column("bse_code", String(16)),
+    Column("sector", String(128)),
+    Column("industry", String(128)),
+    Column("mcap_cr", Float),
+    Column("in_universe", Boolean, default=True),
+    Column("kite_exchange", String(8)),
+    Column("kite_token", Integer),
+    Column("fundamentals_updated_at", DateTime(timezone=True)),
+    Column("updated_at", DateTime(timezone=True)),
+)
+
+# Daily OHLCV. The benchmark is stored under symbol BENCHMARK_SYMBOL. Weekly bars are derived from these.
+prices_daily = Table(
+    "prices_daily", metadata,
+    Column("symbol", String(32), primary_key=True),
+    Column("date", Date, primary_key=True),
+    Column("open", Float), Column("high", Float), Column("low", Float), Column("close", Float),
+    Column("volume", Float),
+)
+
+# Headline numbers from the top of the Screener company page (Market Cap, ROCE, ROE, P/E, ...).
+top_ratios = Table(
+    "top_ratios", metadata,
+    Column("symbol", String(32), primary_key=True),
+    Column("key", String(64), primary_key=True),
+    Column("value", Float),
+    Column("as_of", DateTime(timezone=True)),
+)
+
+# Long-format statements: quarters, profit-loss, balance-sheet, cash-flow, ratios, shareholding.
+financials = Table(
+    "financials", metadata,
+    Column("symbol", String(32), primary_key=True),
+    Column("statement", String(32), primary_key=True),
+    Column("line_item", String(128), primary_key=True),
+    Column("period", String(32), primary_key=True),
+    Column("value", Float),
+)
+
+# Annual reports, concall transcripts, presentations. Text is filled in by the document fetcher.
+documents = Table(
+    "documents", metadata,
+    Column("symbol", String(32), primary_key=True),
+    Column("url", String(512), primary_key=True),
+    Column("kind", String(32)),          # annual_report | transcript | ppt | recording | notes
+    Column("period", String(64)),
+    Column("text", Text),
+    Column("fetched_at", DateTime(timezone=True)),
+)
+
+job_runs = Table(
+    "job_runs", metadata,
+    Column("id", Integer, primary_key=True, autoincrement=True),
+    Column("job", String(64)),
+    Column("started_at", DateTime(timezone=True)),
+    Column("finished_at", DateTime(timezone=True)),
+    Column("status", String(16)),
+    Column("detail", Text),
+)
+
+# Small key/value store, e.g. today's Kite access token saved by the login callback.
+settings = Table(
+    "settings", metadata,
+    Column("key", String(64), primary_key=True),
+    Column("value", Text),
+    Column("updated_at", DateTime(timezone=True)),
+)
+
+BENCHMARK_SYMBOL = "^NIFTY500"
+
+
+def get_engine(url: str) -> Engine:
+    if url.startswith("sqlite:///"):
+        path = url.removeprefix("sqlite:///")
+        if path and path != ":memory:":
+            os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    engine = create_engine(url, future=True)
+    metadata.create_all(engine)
+    return engine
+
+
+def now() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+def upsert(engine: Engine, table: Table, rows: Iterable[dict], chunk: int = 1000) -> int:
+    """Insert rows, updating non-key columns on primary-key conflict."""
+    rows = list(rows)
+    if not rows:
+        return 0
+    if engine.dialect.name == "postgresql":
+        from sqlalchemy.dialects.postgresql import insert
+    else:
+        from sqlalchemy.dialects.sqlite import insert
+    pk = [c.name for c in table.primary_key.columns]
+    with engine.begin() as conn:
+        for i in range(0, len(rows), chunk):
+            part = rows[i:i + chunk]
+            stmt = insert(table).values(part)
+            cols = [k for k in part[0] if k not in pk]
+            if cols:
+                stmt = stmt.on_conflict_do_update(
+                    index_elements=pk, set_={c: stmt.excluded[c] for c in cols})
+            else:
+                stmt = stmt.on_conflict_do_nothing(index_elements=pk)
+            conn.execute(stmt)
+    return len(rows)
