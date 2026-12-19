@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "The EBIDTA for FY 2025-26 stood at `25,633.73 lakhs as against `25,278.60 lakhs for FY",
+   "During the year under review, the net operational revenue (on standalone basis) amounted to `1,27,600.40 lakhs as against",
+   "The limitation arises out of deliberate decision on the part of domestic manufacturers to keep low inventories of",
+   "The ABS business in India is exposed to the risk of foreign exchange fluctuations, as the key raw materials viz. ‘Styrene’ and"
+  ],
+  "reasoning": "EBITDA has held at roughly Rs253-256cr for three years while revenue swung with monomer prices (FY26 revenue -9%), implying EBITDA margin around 20% in FY26 versus about 18% in FY25, so spreads have been defended. But ABS is a commodity-linked engineering plastic with >85% imported raw material and import-parity pricing, and the MD&A offers no evidence of price-setting ability."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "The implementation of capacity expansion from existing 75000 TPA to 1,00,000 TPA is",
+   "commissioning of enhanced capacity is expected to be completed by end of",
+   "Expansion: Details to be inserted subsequently.",
+   "Sales volume for the year stood at 71,501.12 TPA as compared to 74,381 in"
+  ],
+  "reasoning": "Plants run near full capacity and profit has been steady, and a 33% brownfield expansion was targeted for September 2026, but there is no record in the documents of whether it was delivered on time or budget. The FY25 MD&A left a placeholder ('Details to be inserted subsequently') and volumes slipped in FY26, with no concalls to assess guidance versus delivery."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "the fact that the consumption of ABS in India is voluminously larger as compared to the combined output of the domestic",
+   "India’s automobile industry recorded its highest-ever annual sales of approximately 2.83 crore vehicles in FY 2025-26,",
+   "ABS resins continue to find extensive applications in appliance housings, interior",
+   "‘Acrylonitrile’ are import dependent, as there is no indigenous producer for these monomers. The only raw material which is"
+  ],
+  "reasoning": "Demand from autos and appliances is growing and India is a net importer of ABS, giving an import-substitution runway. Offsets are full dependence on imported monomers, currency risk and crude-linked volatility; the MD&A text is largely generic macro commentary."
+ },
+ "market_share_gain": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "Sales volume for the year stood at 71,501.12 TPA as compared to 74,381 in",
+   "During the financial year 2025-26, the Company achieved a production volume of 71,601.50",
+   "Sales volume for the year stood at 74,381 TPA as compared to 75,143 in FY 2023-24."
+  ],
+  "reasoning": "Sales volumes have declined two years running (75,143 to 74,381 to 71,501 TPA) while the industry grew, so the company is capacity-capped and likely ceding incremental share to imports and peers until the expansion is commissioned. No share figures or client wins are disclosed."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Mr. Jayesh B. Bhansali Member – Joint Managing Director cum CFO",
+   "No Gujarat Ahmedabad 750.00 Yes – –",
+   "In FY 2022-23 the Company had spent an amount of `2,432.49 lakhs on CSR activities as against the requirement of",
+   "The Company has an effective internal control system considering the size of its operations. It maintains its accounting records"
+  ],
+  "reasoning": "No auditor qualifications or dilution are visible in the MD&A, but the documents do not cover related-party transactions or pledging. Concerns: the promoter's son combines Joint MD and CFO roles, and CSR spending far exceeds requirements and is concentrated in religious trusts (Rs750 lakh to one trust with no CSR registration number listed), which warrants scrutiny for possible promoter links."
+ },
+ "summary": "Bhansali Engineering Polymers is a single-segment maker of ABS and SAN engineering plastics for autos and appliances, running its 75,000 TPA plants near full utilisation. FY26 revenue fell 9% to about Rs1,276cr on lower prices and volumes, but EBITDA was steady at about Rs256cr and PAT at Rs180cr, consistent with three flat years. Growth hinges on the 75,000 to 1,00,000 TPA expansion targeted for September 2026 and on import substitution, while earnings remain exposed to imported monomer prices and the rupee.",
+ "red_flags": [
+  "Profits flat for three years (PAT about Rs180cr in FY24, FY25 and FY26) with sales volumes declining, indicating capacity-constrained growth",
+  "More than 85% of raw materials (styrene, acrylonitrile) are imported with no domestic producer, exposing margins to crude, currency and supply shocks",
+  "Joint Managing Director (promoter family) also acts as CFO, weakening separation of finance oversight",
+  "Large discretionary CSR spending (Rs942 lakh in FY26 against a net obligation of Rs35 lakh; Rs2,432 lakh in FY22-23) directed largely to religious trusts, some without CSR registration numbers",
+  "FY25 MD&A left an unfilled placeholder for the expansion update, suggesting weak disclosure quality",
+  "No concall transcripts available; evidence is limited to largely boilerplate MD&A"
+ ]
+}

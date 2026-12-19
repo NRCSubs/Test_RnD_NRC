@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "So I mean, as far as our offerings are concerned, we demand, we command, let's say, 15% to",
+   "20% higher prices than Chinese currently.",
+   "give you an example, this year in February and in July, we have revised our price list. So, any",
+   "on to the customers immediately."
+  ],
+  "reasoning": "Lohia commands a 15-20% premium over Chinese machinery, revised list prices twice in 2026, and EBITDA margin has recovered from 8.4% in FY24 to ~20%. Fixed-price orders with 6-9 month delivery mean commodity spikes are absorbed in the short term (Q2 margin dipped to 19.4%), and it discounts to win export orders against Starlinger and Chinese rivals."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "registering growth of 50% over INR734 crores of last H1.",
+   "should look at somewhere in the range of 19% to 21%. I mean, I'm not giving an exact number",
+   "So, next year we are looking at a 10% to 15% growth from this year's growth, '27, because '27",
+   "order book to get executed and then the new orders fill in that space."
+  ],
+  "reasoning": "Since listing, results have been strong (H1 FY27 revenue +50%, PAT +108%) and margins have held near the stated ~20% internal target, with order book doubling to ~Rs2,000cr and net cash maintained. The listed track record is only two quarters, so delivery against guidance cannot yet be judged, and capacity (~Rs2,500cr revenue) will soon need expansion."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "seeing a heavy traction after two, three years of low investment in this segment. We are seeing",
+   "With the shift from pillow bag to block bottom bag, as well as we are",
+   "good growth, especially because of the government impetus, and self-awareness as well.",
+   "But, of course, as capacities are added in the industry, we foresee a little slowdown in"
+  ],
+  "reasoning": "A domestic capex upcycle in woven-sack and technical-textile capacity, the shift to block-bottom cement bags, replacement demand and plastic-recycling policy support are lifting orders. However, this is a cyclical capital-goods market; management already expects order-book growth to slow as processor conversion spreads cool and industry capacity is added."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Moving to our operating performance, domestic revenue grew by 83% year-on-year to INR375",
+   "tape line loom winder, other than those three pre-fabric machines, our market share would have",
+   "In converting machines, sir, you can take our market share as around 25% to 35%, depending",
+   "We also secured our first order from South Korea, making an important milestone in our "
+  ],
+  "reasoning": "Domestic revenue grew 83% in Q2 FY27, management believes it gained share in conversion equipment (25-35% share) and new segments like block-bottom bags, and it is entering recycling, monofilament and new geographies. Evidence is mostly management estimates since peers are unlisted, and export revenue grew only ~2% YoY, so gains are concentrated in India."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "The Auditors’ Report does not contain any qualification, ",
+   "All contracts/arrangements/ transactions entered by the ",
+   "(“IPO”) through an Offer for Sale by the existing shareholders. "
+  ],
+  "reasoning": "Auditors' report carries no qualifications, related-party transactions are stated to be at arm's length in the ordinary course, and the balance sheet is net cash. The IPO was a pure offer for sale (no fresh capital), the board and management are promoter-family led, and detail on related-party values, pledging and promoter selling is not available in the documents."
+ },
+ "summary": "Lohia Corp is a leading Indian maker of machinery for woven plastic fabric and technical textiles (tape extrusion lines, circular looms, coating, printing and bag-conversion lines), exporting to about 100 countries and recently listed via an offer for sale. Driven by a domestic capex upcycle, H1 FY27 revenue rose 50% to Rs1,097cr with ~20% EBITDA margins and a record ~Rs2,000cr order book. Management guides FY28 growth slowing to 10-15% as the cycle cools, with recycling, monofilament and spares as new growth avenues and capacity expansion needed beyond ~Rs2,500cr revenue.",
+ "red_flags": [
+  "Cyclical capital-goods demand: management already expects order growth to slow as industry capacity is added and processor margins cool",
+  "Fixed-price orders with 6-9 month deliveries expose margins to commodity price spikes (Q2 FY27 EBITDA margin dipped to 19.4%)",
+  "Net working capital cycle rising (92 days vs 84 days at FY26 end) and large customer-advance liabilities",
+  "IPO was entirely an offer for sale by existing shareholders; limited listed track record (two quarters of calls)",
+  "Export revenue stagnant (+2% YoY in Q2) with competition from Starlinger and Chinese makers requiring discounts"
+ ]
+}

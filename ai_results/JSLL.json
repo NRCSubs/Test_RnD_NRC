@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Gross margin was 88% in line with our structure level of around 89%. EBITDA was INR72 ",
+   "growth. EBITDA margin in FY26 reached 44%, up from 30% in FY25, an improvement of ",
+   "vacant for their training, rates were reduced for Ayushman trial. Focus was increased on lifestyle ",
+   "A word-of-margin. EBITDA margin for Q2 was 31% compared with 48% Q2 for last year and "
+  ],
+  "reasoning": "Very high gross margins (~88-89%) and FY26 EBITDA of 44% point to a strong founder-led brand in Ayurvedic Panchakarma care and products. But in Q2 FY27 the company cut rates, shortened stays and leaned on lower-margin e-commerce to fill beds, so ticket size fell and EBITDA margin dropped to 31%. Government and insurer tariffs (CGHS/Ayushman) cap pricing on a growing share of patients."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   " Sir, minimum INR300 crores PAT is my minimum that I have to achieve. How much more it ",
+   "EBITDA is INR164 crores with a 36% margin. And PAT is INR102 crores. In quarter 2 FY27, ",
+   "Currently, we have about 2,300 operational beds, which we will increase to 3,000 operational ",
+   "But in this quarter, only one was successful. We got learnings from five. We will definitely show "
+  ],
+  "reasoning": "FY26 was excellent (revenue +71% to Rs.801 crore, ahead of the ~Rs.750 crore indication), but FY27 commitments look badly off track: a 'minimum Rs.300 crore PAT' against H1 PAT of Rs.102 crore, 3,000 operational beds promised within 3-4 months against ~2,424 five months later, and repeated wrong calls on Ayushman scheme timing. The MD is candid about mistakes, but strategy shifts each quarter ('5-6 experiments'), an acquisition was abandoned, and guidance is loosely framed."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "According to an ICMR study, one in five people are suffering from hypertension and crores of ",
+   "need lifelong management and this Panchakarma Ayurveda and prevention-first approach is ",
+   "And in 2026, we came to 4%. Because payment was not coming. Payment was stuck. Which is "
+  ],
+  "reasoning": "Rising lifestyle disease, mainstream acceptance of Ayurveda, AYUSH policy support and insurers now covering Ayurvedic day-care give a durable demand tailwind. But much of the expected upside depends on government schemes (Ayushman inclusion, CGHS/ECHS payments) that have been repeatedly delayed or slow to pay."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "is the category leader in Organized Ayurvedic Healthcare. Our model is a flywheel. The patient ",
+   " If we look at H1 FY27, revenue for over patient is INR460 crores, 26% year-on-year growth. ",
+   "centers. Approximately 2424 operational beds and are present in 23 states. "
+  ],
+  "reasoning": "As the largest organised Ayurvedic hospital chain, with 62 hospitals across 23 states, revenue growth of 71% in FY26 and 26% in H1 FY27 implies share gains in a fragmented, largely unorganised market. Growth is slowing, IPD volumes fell quarter-on-quarter, and hospital-services revenue was described by an investor as stagnating, with no third-party share data."
+ },
+ "governance": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "of M/s. KRA & Co., Chartered Accountants, (Firm ",
+   "adjustments. As part of this review, certain additional provisions were booked for lease-related ",
+   "Manish Grover: Sir, the other income is not under my control. It is impacted by Chandan Healthcare's share rate. "
+  ],
+  "reasoning": "The statutory auditor (KRA & Co.) resigned and was replaced by Walker Chandiok, whose review led to lease-accounting provisions. The company holds a non-core equity stake in partner Chandan Healthcare that produced mark-to-market losses, and has taken recurring ECL provisions on stuck government receivables. It is a promoter-personality-driven company with ad hoc disclosures and an ESOP scheme; the excerpts show no pledging or related-party detail."
+ },
+ "summary": "Jeena Sikho Lifecare runs India's largest organised chain of Ayurvedic Panchakarma hospitals, clinics and day-care centres (about 2,400 operational beds in 23 states) and sells Ayurvedic products online, built around its founder's large media following. FY26 was very strong (revenue +71% to Rs.801 crore, EBITDA margin 44%), but H1 FY27 growth slowed to 26% and Q2 EBITDA margin fell to 31% after price cuts, heavy advertising and a shift toward lower-margin e-commerce. The outlook depends on restoring margins, on Ayushman/CGHS policy and payment timelines, and on filling new beds, while management's FY27 profit target looks out of reach.",
+ "red_flags": [
+  "Statutory auditor KRA & Co. resigned; new auditor's review triggered ~Rs.9 crore lease-related provisions in Q4 FY26",
+  "FY27 guidance of 'minimum Rs.300 crore PAT' vs H1 FY27 PAT of Rs.102 crore; bed-addition and Ayushman timing promises repeatedly missed",
+  "EBITDA margin fell from 48% (Q2 FY26) to 31% (Q2 FY27) on rate cuts, higher advertising and e-commerce mix",
+  "Government (CGHS/ECHS/CAPF) receivables got stuck, leading to ECL provisions of ~Rs.20 crore in a year",
+  "Treasury/strategic equity investment in Chandan Healthcare caused mark-to-market losses that turned other income negative",
+  "Frequent strategy 'experiments', an abandoned acquisition and a key-person dependence on the founder-MD",
+  "Large one-off provisions (labour code, ESOP, bonuses, ECL, leases) in Q4 FY26 reduce earnings quality"
+ ]
+}

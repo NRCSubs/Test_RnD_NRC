@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Pricing will go up to the extent of the as per the price variation formulas that we have based on raw materials,",
+   "drastically. We are renegotiating all our prices with all our customers, and we will ensure that",
+   "Nikhil Kumar: We have,  it's difficult for us to get better pricing than what we currently have, Aditya. We have",
+   "See, our gross contribution margin on a consol basis has been hovering between 33% and 34%"
+  ],
+  "reasoning": "Price-variation clauses, copper hedges and re-negotiations have kept gross contribution margins stable at about 33-35% through a sharp copper spike, and H1 FY27 EBITDA margin rose to ~20%. Management admits it cannot capture the turbine OEMs' pricing gains and competes on 'very competitive pricing', so this is cost pass-through rather than premium pricing."
+ },
+ "management_execution": {
+  "score": 8,
+  "confidence": "high",
+  "quotes": [
+   "General guidance, we will cross INR 1,800 crores this financial year, and we give an upward",
+   "guidance for FY '27 at INR 2,200-plus crores. This is a conservative guidance based on the",
+   "Guidance. We revised our final guidance for FY27, our final guidance to INR2,900 crores-",
+   "of components on one ship from India to Turkey, and we had to take a high LD penalty on one"
+  ],
+  "reasoning": "FY27 revenue guidance was raised from Rs2,200cr+ (Jan 2026) to Rs2,400cr+ (May) and Rs2,900-3,000cr (Nov), backed by H1 income up 91% and PAT up 110%; FY26 delivered the promised >Rs1,800cr, and the third plant was commissioned and ramped. Blemishes are a one-off liquidated-damages penalty on a Turkish contract that cut Q4 FY26 margins, and a heavy dependence on a few OEM customers' forecasts."
+ },
+ "tailwinds": {
+  "score": 9,
+  "confidence": "high",
+  "quotes": [
+   "We have data centers, grid stabilization, basic power generation, push toward renewables, which",
+   "We see clear visibility on",
+   "real projects and real demand up to around 2030, and we also see that there is no slowing down",
+   "Nikhil Kumar: No, as I mentioned earlier, capacities for our OEM customers are coming online in '28, '29. At"
+  ],
+  "reasoning": "AI data-centre captive power, grid stabilisation, gas-engine and gas-turbine shortages, hydro and waste-to-energy are driving a multi-year capex cycle in power generation, with OEM customers reporting production slots booked beyond 2030. The main risk is that demand is concentrated in US data centres, which management itself calls 'the only game in town' for the US."
+ },
+ "market_share_gain": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "Order inflow from direct and",
+   "deemed exports is INR14.06 billion compared to INR6.95 billion in the previous year, 92% of",
+   "Mohit Kumar: Understood. My second question is, pardon my ignorance, but have you started booking orders",
+   "from Siemens Energy for manufacturing and supply of two-pole generators on a build-to-print"
+  ],
+  "reasoning": "Export order inflow roughly doubled in H1 FY27, revenue is growing far faster than the global generator market, and TDPS has won a Siemens Energy build-to-print programme for large two-pole generators, backed by a dedicated new plant, plus new geographies in rail and hydro. No explicit market-share figures are disclosed, and part of the growth is the market itself expanding."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "Transactions entered into with related parties during",
+   "the fiscal year 2026 were at arm’s length basis and in",
+   "We continue to maintain a strong cash position of INR4.19 billion, including customer advances",
+   "and the preferential share issue money. Order book market situation and guidance. In general,"
+  ],
+  "reasoning": "Related-party transactions are reported at arm's length under omnibus Audit Committee approval, subsidiary loans are repaid, and the company pays regular dividends. Equity was raised through a preferential issue (with a QIP also discussed) to fund the Siemens plant, which dilutes shareholders but has a clear growth purpose; the excerpts contain no auditor remarks or pledging data."
+ },
+ "summary": "TD Power Systems makes AC generators (steam, gas turbine, gas engine, hydro) and motors for global OEMs, with over 90% of recent order inflow from exports, and it is riding a power-equipment upcycle driven by data centres and grid stabilisation. FY26 was a record year (total income Rs1,878cr, +44%; PAT Rs236cr; order inflow Rs2,238cr), H1 FY27 income nearly doubled, and FY27 guidance was raised to Rs2,900-3,000cr with an initial FY28 target of Rs3,400-3,500cr. A fourth plant for Siemens Energy two-pole generators (target ready in Q1 CY2028) and in-house 40-200 MW designs extend the runway, with risks from customer concentration, a US data-centre slowdown and commodity costs.",
+ "red_flags": [
+  "Heavy dependence on a few global gas turbine and engine OEMs and on US data-centre demand",
+  "Equity dilution via a preferential share issue, with a QIP also discussed, to fund the Siemens Energy plant",
+  "A one-off liquidated-damages penalty on a Turkish contract cut Q4 FY26 consolidated gross margin by ~3 points",
+  "Copper price spikes can only be passed on with a lag; hedges were running out in mid-2026",
+  "Management repeatedly declines to quantify the Siemens programme or capex returns"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Harish Agarwal: Yes. We have also increased the rate per ton of the royalties. That is why volume growth is 10%, ",
+   "Harish Agarwal: Yes. This year, the average rate is INR435 per metric ton which was INR398 last year. And ",
+   "Harish Agarwal: Yes. Going forward, we are also planning to increase 10% to 15% every year along with a ",
+   "premium is around INR2,600 per ton. In some states, our goods are sold for INR6,000 per ton "
+  ],
+  "reasoning": "Per-tonne royalty rose ~9-10% in FY26 while franchise volume still grew 10%, lifting royalty income 25% and PBT margin to 13.8%; the brand reportedly commands a Rs.1,500-6,000/t retail premium and the per-tonne royalty insulates it from steel price swings. TMT is a commoditised product with strong national brands (Tata, JSW/Jindal), and the premium figures are management estimates."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "growth of the steel industry this year. We are trying to maintain a growth of 20%-25% this year. ",
+   "own facility grew by 5%, while our franchisee-led volumes saw a 6% growth during the year. ",
+   "grew by 10% year-on-year to 39 lakh metric tons. We intend to scale the franchisee model further ",
+   "by 9% and the industry growth was 13%. So you just highlight what were the challenges because "
+  ],
+  "reasoning": "FY26 met management's stated 20-25% growth aim, with PBT up 31% and volume up 10%; the company is debt-free with ROCE ~27%. Earlier years were weaker: volume trailed the industry in FY24 (9% vs 13%, called below guidance on the call) and franchise volume grew only 6% in FY25 when ~15% TMT demand growth was expected. Capital allocation is mixed: ~Rs.300 crore of cash sits idle pending a 'treasury policy', and Rs.20 crore went into the separately listed paint business."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "term growth opportunities in the country. India witnessed high single-digit growth in steel ",
+   "outlay of INR12.2 lakh crores announced in the union budget which is expected to act as a strong ",
+   "Harish Agarwal: Ayushi, in today's date, any product that is sold is sold by the brand. Unbranded "
+  ],
+  "reasoning": "Government infrastructure capex, housing and urbanisation support high single-digit steel consumption growth, and the shift from unorganised to branded TMT in Tier 2/3 retail is a structural plus for a brand-licensing model. Steel demand is cyclical, and branded competition from large integrated producers is intensifying."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "calculating retail branded market share is 20% of Kamdhenu brand product, retail branded. ",
+   "by 9% and the industry growth was 13%. So you just highlight what were the challenges because ",
+   "grew by 10% year-on-year to 39 lakh metric tons. We intend to scale the franchisee model further "
+  ],
+  "reasoning": "Management estimates a steady ~20% share of organised retail branded TMT, unchanged across FY25 and FY26. Volume grew slower than the industry in FY24 (9% vs 13%) and FY25 (6%), and only roughly in line in FY26 (10% vs high single digit), so share looks stable rather than rising; the southern expansion is still a plan."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "2026 in the paint business. So why was that investment made? and in future, can we expect ",
+   "the investment of INR20 crores, we have increased the equity of 4% in this business. ",
+   "aforesaid corporate actions, 19,47,200 warrants of face ",
+   "into 1,94,72,000 equity shares of ` 1/- each."
+  ],
+  "reasoning": "Debt-free, dividend-paying and with no auditor qualifications or pledging visible in the excerpts. However, the company used Rs.20 crore of cash to buy shares in the demerged paint company (Kamdhenu Ventures, under the same promoter family) on the rationale that its share price was low, and has been issuing preferential warrants that cause ongoing equity dilution. A family-dominated board and limited related-party disclosure in the excerpts keep confidence low."
+ },
+ "summary": "Kamdhenu is an asset-light TMT bar and structural steel brand that earns per-tonne royalties from 100+ franchise manufacturers (37.9 lakh tonnes in FY26) and runs one captive plant at Bhiwadi, with about 20% of the organised retail branded TMT market. FY26 revenue was flat at Rs.763 crore, but royalty income rose 25% on 10% volume growth and higher royalty rates, lifting PBT 31% to Rs.106 crore, with no debt and ~27% ROCE. The outlook rests on infrastructure-led steel demand, the shift to branded products and planned 10-15% annual royalty hikes; the risks are cyclical demand, competition from large integrated brands and the use of its idle cash.",
+ "red_flags": [
+  "Rs.20 crore invested in March 2026 in the demerged, separately listed paint business (promoter-family group company) because its share price was 'low', despite the paint business being outside the steel company",
+  "Preferential warrants outstanding (19.47 lakh warrants convertible into 1.95 crore shares), causing ongoing equity dilution",
+  "Volume growth lagged the industry in FY24 (9% vs 13%) and franchise volume grew only 6% in FY25 against ~15% expected TMT demand growth",
+  "About Rs.300 crore of cash with no articulated allocation policy yet",
+  "Market share is a management estimate (~20%), flat year on year; franchise capacity data in the presentation was described as an outdated compilation"
+ ]
+}

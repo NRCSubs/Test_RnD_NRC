@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Unprecedented raw material cost inflation, coupled with",
+   "intense competitive pressures, impacted margins in the",
+   "The Profit after Tax of your Company for the year is",
+   "performance was lower than industry performance."
+  ],
+  "reasoning": "FY25 margins were hit by leaf-cost inflation and competition, showing limited ability to pass costs through, and FY26 PAT was flat (Rs292.3cr vs Rs290.4cr) despite ~9% volume growth. The company is moving into mid-premium brands but its heritage is the value segment; the MD&A gives no pricing or margin figures, so confidence is low."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "higher than industry trend after four consecutive",
+   "years of volume decline and lower performance.",
+   "Your Company has successfully transitioned its",
+   "Accordingly, your Company recorded a turnover of"
+  ],
+  "reasoning": "The Toopran plant transition is complete and FY26 broke a four-year run of volume declines, but that track record of decline, flat profit and a sharp fall in the leaf export business (turnover Rs301cr vs Rs472cr, PBIT Rs34cr vs Rs58cr) temper the picture. The documents contain no guidance to check delivery against."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "The industry witnessed ~7% volume growth in",
+   "FY 2025-26, driven by a stable regulatory and",
+   "However, illegal non-duty-paid cigarettes continue to",
+   "Consequently, the Indian tobacco industry"
+  ],
+  "reasoning": "Legal cigarette volumes have grown at high single digits on a stable tax regime, but this depends on tax policy (the FY26 MD&A qualifies stability as 'for most of the year'), illicit trade remains a threat, and leaf exports face a global oversupply. That makes the tailwinds moderate and fragile rather than structural."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Your Company registered a strong growth of ~9%",
+   "EDITIONS made impressive inroads in the",
+   "mid premium segment where your Company had no",
+   "Your Company’s performance in its traditionally strong"
+  ],
+  "reasoning": "FY26 volumes grew ~9% against ~7% for the industry, and EDITIONS gave the company a foothold in the fast-growing mid-premium segment. This is one year of outperformance after four years of share loss, and no share figures are disclosed."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "The Company has not taken any loans or given",
+   "The Company has not accepted any deposits from",
+   "Your Company follows a SLR model (Safety,"
+  ],
+  "reasoning": "The MD&A shows no inter-corporate loans or public deposits and a conservative treasury policy, with nothing adverse disclosed. The excerpts do not cover related-party transactions, auditor remarks or promoter holdings, so a middle score with low confidence is appropriate."
+ },
+ "summary": "VST Industries is a Hyderabad-based cigarette maker (TOTAL, EDITIONS, CHARMS, SPECIAL, MOMENTS) with a leaf tobacco export business, which now makes everything at its new Toopran plant. FY26 cigarette volumes grew ~9%, ahead of the ~7% industry, after four years of decline, helped by EDITIONS entering the mid-premium segment, but PAT was flat at Rs292cr and leaf turnover fell sharply to Rs301cr. The outlook depends on keeping its share gains in mid-premium, recovering margins from leaf-cost inflation, and the cigarette tax regime staying stable.",
+ "red_flags": [
+  "Four consecutive years of volume decline before FY26; one year of recovery is not yet a trend",
+  "Leaf tobacco export turnover fell from Rs472cr to Rs301cr and PBIT from ~Rs58cr to Rs34cr in FY26",
+  "Flat profit (Rs292.3cr vs Rs290.4cr) despite ~9% volume growth suggests margin pressure",
+  "Exposure to cigarette tax changes and illicit trade; the FY26 MD&A describes the tax regime as stable only 'for most of the year'",
+  "MD&A disclosure is thin: no margin, pricing or segment-revenue figures for cigarettes"
+ ]
+}
