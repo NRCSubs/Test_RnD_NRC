@@ -9,21 +9,44 @@ from pathlib import Path
 
 from screener import config, db, pipeline
 from screener.ai import scoring
-from screener.engine import rules
-from screener.engine.screens import SCREENS
+from screener.engine import cleanup, rules
+from screener.engine.screens import SCREENS, all_screens
+
+
+def screen_hit_counts(frame) -> dict[str, int]:
+    """How many screens each cleaned stock hits. The broad fundamental building blocks
+    (ROCE above 10%, low debt, ...) are left out, since most of the prefilter passes them."""
+    kept = cleanup.clean(frame)
+    screens = all_screens()
+    counts: dict[str, int] = {}
+    for name, spec in screens.items():
+        if spec.get("group") == "fundamental":
+            continue
+        try:
+            hits = rules.run(kept, {"screen": name}, screens).index
+        except Exception:
+            continue
+        for sym in hits:
+            counts[sym] = counts.get(sym, 0) + 1
+    return counts
 
 
 def export(n: int, out: Path) -> None:
     engine = db.get_engine(config.load().database_url)
-    symbols = list(rules.run(rules.load_frame(engine), pipeline.AI_PREFILTER, SCREENS,
+    frame = rules.load_frame(engine)
+    symbols = list(rules.run(frame, pipeline.AI_PREFILTER, SCREENS,
                              sort_by="average_return_on_capital_employed_5years").index)
+    # Stocks that hit the most screens go first; the rest follow in ROCE order.
+    hits = screen_hit_counts(frame)
+    rank = {s: i for i, s in enumerate(symbols)}
+    symbols.sort(key=lambda s: (-hits.get(s, 0), rank[s]))
     out.mkdir(exist_ok=True)
-    todo = scoring.candidates(engine, symbols, n * 3)
-    order = {s: i for i, s in enumerate(symbols)}
-    todo = sorted(todo, key=lambda t: order.get(t[0], 1e9))[:n]
+    todo = scoring.candidates(engine, symbols, n)
     for sym, name, docs in todo:
         (out / f"{sym}.md").write_text(scoring.build_prompt(name, docs))
-    print(f"exported {len(todo)} companies ({len(symbols)} pass the prefilter)")
+    with_hits = sum(1 for s in symbols if hits.get(s))
+    print(f"exported {len(todo)} companies ({len(symbols)} pass the prefilter, {with_hits} of them hit a screen)")
+    print("exported hits:", {sym: hits.get(sym, 0) for sym, _, _ in todo})
 
 
 def import_results(src: Path) -> None:

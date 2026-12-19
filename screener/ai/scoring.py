@@ -156,7 +156,10 @@ def candidates(engine, symbols: list[str] | None, limit: int) -> list[tuple[str,
         q = select(d.symbol).where(d.text.is_not(None)).group_by(d.symbol)
         if symbols is not None:
             q = q.where(d.symbol.in_(symbols))
-        pool = [s for (s,) in conn.execute(q) if s not in recent][:limit]
+        have = {s for (s,) in conn.execute(q)} - recent
+        # Keep the caller's priority order when it passes symbols.
+        pool = [s for s in symbols if s in have] if symbols is not None else sorted(have)
+        pool = pool[:limit]
         out = []
         for sym in pool:
             name = conn.execute(select(c.name).where(c.symbol == sym)).scalar() or sym
