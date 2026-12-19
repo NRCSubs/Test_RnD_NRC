@@ -1,0 +1,67 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "operating margins are continuously falling, since FY22.",
+   "There is some stress on the pricing.",
+   "in FY25. On YoY basis EBITDA margin declined by 149 bps",
+   "given the exceptional 98.2% gross margin on Digital Platform segment, this is"
+  ],
+  "reasoning": "The enterprise CPaaS business, mostly pass-through SMS and WhatsApp traffic, faces continuing price erosion from large banks and government buyers, and EBITDA margins have fallen from FY22 to ~16%. Meta also withdrew incentives that had been built into gross-margin forecasts. The high-margin platform business (98% gross margin, ~INR395cr) is a pocket of pricing power but is growing only in single digits."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "becoming the preferred partner in India's OTT space, supporting our goal of 20%",
+   "resilient margin profile, with an EBITDA margin of 16.4% this",
+   "Revenue growth of 9.7%",
+   "No, it is just stuck at a RBI level because there are some old matters which had to be clarified,"
+  ],
+  "reasoning": "In July 2025 management set a goal of 20% EBITDA CAGR over two years, but FY26 delivered ~10% revenue growth, flat PAT and EBITDA margin down to 16.4%, so EBITDA grew only mid-single digits. The ValueFirst international consolidation has been stuck for about three years, and platform deals have been slow to convert into revenue. Capital returns and a debt-free balance sheet are positives."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "messages which are sent are mandated by the regulators, like RBI, SEBI and IRDA to all the",
+   "industry for about, you can say, 8% on an average, 8% to 10%.",
+   "regulation, the entire business has gone. So that has impacted us and that will",
+   "taken away certain incentives, which we forecasted as a part of our gross margin"
+  ],
+  "reasoning": "Regulator-mandated transactional messaging, UPI/banking volumes, WhatsApp/RCS adoption and anti-scam demand support volume growth, but the industry grows only ~8-10% in value with falling SMS prices. Policy also cuts both ways: the real-money gaming ban removed a customer segment overnight, and Meta controls OTT economics."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "won Bank of Baroda, which was not there with us.",
+   "we were able to increase our wallet share to more than 50%,",
+   "should have increased, right? In your case, all four quarter OTT share",
+   "We added the third bank, which is Bandhan Bank."
+  ],
+  "reasoning": "Tanla won RBI and Bank of Baroda, raised wallet share at a large e-commerce client, and signed Indosat and a third bank for its anti-phishing platform. Overall revenue growth (~10%) is roughly in line with the 8-10% industry rate, and OTT share of revenue has been flat, so there is little evidence of outgrowing the market."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "approximately 59% of free cash flows generated through",
+   "welcome Anubhav as our new CFO",
+   "reflected in a margin expansion of 50 bps this financial year,",
+   "Because the timing of this"
+  ],
+  "reasoning": "Shareholder returns are consistent (dividends and buybacks of ~59% of FCF, zero debt) and there is a whistle-blower policy; the documents do not mention auditor remarks or pledging. Negatives: a CFO change in 2025, an annual-report claim of 50bp margin expansion that does not match a fall in EBITDA margin from 17.2% to 16.4%, an unhedged FX liability hit, and a long-pending RBI issue on the ValueFirst entities."
+ },
+ "summary": "Tanla Platforms is India's largest enterprise CPaaS provider (Karix, ValueFirst) for SMS, WhatsApp and RCS messaging, with a small but very high-margin platform arm (Wisely ATP anti-scam and Trubloq) that it is selling to telcos and banks in India and abroad. FY26 revenue grew ~9.7% to INR4,418cr while PAT was flat at ~INR509cr and EBITDA margin slipped to 16.4% amid SMS price erosion, lost Meta incentives and GTM investment. The investment case depends on platform wins (Indosat, banks) scaling into revenue and margins stabilising, which has so far lagged management's stated ambitions.",
+ "red_flags": [
+  "EBITDA margin has fallen steadily since FY22 to ~16% (17.2% in FY25, 16.4% in FY26)",
+  "Missed trajectory on the stated goal of 20% EBITDA CAGR over two years; FY26 PAT was flat",
+  "Annual report claims 50bp margin expansion, but reported EBITDA margin fell from 17.2% to 16.4%: inconsistent messaging",
+  "ValueFirst international consolidation stuck at RBI for about three years over 'old matters'",
+  "Meta withdrew incentives mid-year that had been built into gross-margin forecasts; dependence on Meta for OTT economics",
+  "Real-money gaming ban wiped out a customer segment overnight",
+  "INR12cr unhedged FX loss on a balance-sheet liability; CFO change in 2025"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "So, in certain customer cases, we have been able to pass on the price hikes to",
+   "It remained 331 basis points lower year-on-year primarily due to the",
+   "These kinds of sourcing optimization initiatives have caused about 7% to 8% savings at the",
+   "This category not only offers us superior margins but"
+  ],
+  "reasoning": "Gross margin fell 331bp YoY in Q2 FY27 because the weaker rupee and input costs were only partly passed on; price increases depend on contract renewals with large bank and PSU customers. Margins are healthy (~25-26% EBITDA), helped by premium/metal cards, procurement savings and mix, but there is little evidence of independent pricing power against concentrated institutional buyers."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "we foresee a growth of about 8% to 12% on a year on year",
+   "For the first half, revenue increased 17.9% year-on-year to Rs. 7,817.8 million.",
+   "INR 1,441.1 crores, a drop of 1.5% on Y-o-Y basis.",
+   "With respect to the IPO proceeds, utilization remains in line with the stated objects of the issue."
+  ],
+  "reasoning": "After a flat FY26 (-1.5% revenue) in the listing year, management guided 8-12% revenue growth for FY27 and delivered 17.9% in H1, deployed IPO funds to repay INR300cr debt as stated, and IoT growth of ~45% was met. Offsets: capacity projects (Nagpur, Bengaluru) are still under construction and margin guidance is deliberately avoided."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "lower renewal card volumes due to lower base year issuance during the",
+   "RFID continues to present significant long-term growth opportunities across retail, logistics,",
+   "net-net, that factor is a factor which obviously has a bias in our favor",
+   "we expect that to be remain in the flattish range for"
+  ],
+  "reasoning": "Payment-card volumes faced industry headwinds (lower issuance, UPI substitution, regulation) in FY26, and communication and fulfilment is expected to stay flat. Real tailwinds exist in RFID traceability, eSIM/SIM, metal and premium cards and transit cards, but they are still a minority of revenue."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "analysts, and there we had a market share of 31.6% of the payment cards market in India.",
+   "and added 21 new customers across banks and fintechs, contributing meaningfully to revenue as",
+   "IoT solutions revenue grew 45.6% year-on-year to Rs. 551.9 million.",
+   "We retained wallet share with our largest customers and won one multi-year tender during this quarter."
+  ],
+  "reasoning": "The company holds a leading ~31.6% Indian payment-card share, added 21 bank/fintech customers, won multi-year PSU tenders, and has started exports and IoT customer wins. Management mainly describes retaining wallet share rather than gaining it, and no recent share data shows gains."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "the total debt repayment amounted",
+   "Finance costs declined by 74.9% year-on-year, reflecting the benefit of debt repayment.",
+   "The contribution from our top 10 customers was 57%, reflecting a well-",
+   "Revenue from exports has been about INR 3"
+  ],
+  "reasoning": "IPO proceeds are being used as stated (debt repayment, capex) and the balance sheet is now net cash. The documents say nothing on related-party transactions, auditor remarks or promoter pledging (the prospectus document is only a SEBI listing page), so the score stays neutral with low confidence."
+ },
+ "summary": "Seshaasai Technologies is India's leading payment-card maker (~31.6% share) with communication and fulfilment services for BFSI and a fast-growing IoT arm (RFID tags, SIM/eSIM). After a flat FY26 in its listing year, FY27 has started strongly (H1 revenue +17.9%, ahead of 8-12% guidance) on mass-transit cards, metal cards, exports and ~45% IoT growth, though gross margins are under pressure from the weaker rupee and input costs. The outlook depends on scaling metal-card capacity, eSIM and RFID adoption while the core card and print businesses grow slowly.",
+ "red_flags": [
+  "Gross margin down 331bp YoY in Q2 FY27 on rupee depreciation and input costs, with only partial pass-through",
+  "FY26 revenue fell 1.5% in the IPO year as payment-card volumes moderated",
+  "Customer concentration: top 10 customers are 57% of revenue, mostly large banks with strong bargaining power",
+  "Inventory build-up on semiconductor/memory chip lead times ties up working capital",
+  "Some H1 growth comes from one-off mass-transit programmes and a one-time bulk RFID migration for a large retail customer"
+ ]
+}

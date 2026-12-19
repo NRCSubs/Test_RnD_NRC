@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Net revenue per application also witnessed a growth of 14% to INR3,302 per application as compared to INR2,903 per application.",
+   "This was supported by better pricing on new contracts and higher contribution from value-added services.",
+   "So we are in the business of exclusive outsourcing, and that is what we are focused on.",
+   "In pursuit of large government contracts, service providers often engage in aggressive pricing strategies to undercut competitors."
+  ],
+  "reasoning": "Visa & Consular EBITDA margin rose from ~34.5% to ~40% in FY26 and net revenue per application grew 10-14% even as volumes were flat, helped by better-priced new contracts, value-added services and exclusive per-country mandates. But much of the gain came from the one-off shift to self-managed centres, management now guides only 5-6% annual NRPA growth, contracts are won in competitive tenders, and the Digital segment runs at 7-8% margins."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Revenue for FY26 increased, to INR2,998 crores, as compared to INR2,193 crores last year, up by 37% Y-o-Y.",
+   "So, I think this year, our target is on an increased base to grow the company at 20%-25%.",
+   "our target is to grow 15% to 20% for the next 5 years.",
+   "we do not plan to make any further investment in the hotel business until we have assessed the performance of the existing hotels"
+  ],
+  "reasoning": "FY26 beat the 20-25% growth target (revenue +37%, EBITDA +30%, PAT +34%), with Rs903cr operating cash flow, a self-managed transition delivered and the UIDAI rollout broadly on track. Against that, growth targets have shifted between calls (20-25%, then 15-20% organic, then 20-25% to FY30), H1 FY27 PAT growth slowed to ~10%, the UK hotel purchase was an admitted off-strategy experiment, and buyback questions have been deferred for several quarters."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "In 2024, of the 121 Million visa applications processed globally, approximately 46 Million applications (38%) were outsourced",
+   "about 70 million (50%)—valued at USD 3.2 billion—would be outsourced.",
+   "The consular services outsourced market is projected to grow from USD 156 Million in 2024 to USD 634 Million by 2029, at a CAGR of 32%.",
+   "The year-on-year decline in application volumes was mainly due to the geopolitical situation in the Middle East."
+  ],
+  "reasoning": "Structural growth in outbound travel, rising government outsourcing of visa/consular work (38% to a projected 50% by 2029) and Indian financial-inclusion and e-governance programmes (BC banking, Aadhaar centres) are durable drivers. Volumes are exposed to geopolitical shocks, and e-visa adoption is a longer-term threat to the core model."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "BLS International holds a notable market share, accounting for over 10% by volume and 17% by value in the global visa outsourcing market in 2024 (excluding US).",
+   "We won contracts with Slovakia government, Italy government, Portugal, Poland, Germany in the last 1 year.",
+   "The company secured a 5-year global contract from Slovak Republic to establish and operate visa application centres in over 80 countries.",
+   "In our core Visa operations, we processed 11.3 lakh applications during the quarter."
+  ],
+  "reasoning": "As the second-largest global visa outsourcer, BLS has won several first-time government mandates (Slovakia, Portugal, Poland, Germany, Cyprus, Indian visas in China) plus a ~Rs2,000-2,500cr UIDAI contract, and Digital revenue more than doubled. However visa application volumes were flat in Q1 FY27 and down ~3% in Q2 despite these wins, and part of the growth is acquired (Aadifidelis, iDATA, Atyati)."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "MEA's ban on new tender, any update, sir?",
+   "there is no issue with Spain, neither there was. And Slovakia also, there is no issue anywhere.",
+   "And then update on MEA ban on our company on new tenders and also our Prime",
+   "there are no qualifications or adverse comments in the Auditor’s Report for the Financial Year 2024-2025"
+  ],
+  "reasoning": "Auditor and secretarial reports are clean, the company is net-cash with rising dividends and an AA- rating. But analysts repeatedly raise an MEA tender ban and allegations in Spain, Slovakia and Vietnam, which management dismisses without detail; about Rs1,200cr of intangibles/goodwill sits on the books from serial acquisitions whose returns investors say they cannot verify; and the UK hotel purchase was unrelated to the core business."
+ },
+ "summary": "BLS International is the world's second-largest visa and consular outsourcing provider (46 client governments, ~10% global volume share), and also runs a fast-growing Indian Digital Services arm (banking correspondent, loan distribution, Aadhaar and citizen services). FY26 revenue rose 37% to Rs2,998cr and PAT 34% to Rs724cr, with visa margins near 40% after the move to self-managed centres, but FY27 has seen flat visa volumes, margin dilution from the low-margin Digital mix and PAT growth slowing to ~10% in H1. Management targets 20-25% growth to Rs6,300-6,500cr revenue by FY30 through new tenders, the UIDAI contract and acquisitions, backed by ~Rs1,550cr net cash.",
+ "red_flags": [
+  "Repeated analyst questions about an MEA ban on new tenders and allegations in Spain, Slovakia and Vietnam, dismissed by management without detail",
+  "Visa application volumes flat to down (-3% YoY in Q2 FY27) despite many new contract wins; growth now relies on price/mix and acquisitions",
+  "Large acquired goodwill/intangibles (~Rs1,200cr) and roughly Rs1,100-1,300cr a year spent on acquisitions, including an off-strategy UK hotel",
+  "Consolidated EBITDA margin falling (28.9% to 25.5% in Q2) as low-margin (3-8%) Digital/loan distribution grows, and H1 FY27 PAT growth only ~10%",
+  "Growth guidance has shifted between calls (20-25%, 15-20% organic, 20-25% to FY30) and NRPA growth guidance cut to 5-6%",
+  "Low ~10-12% effective tax rate depends on a Dubai free-zone structure that may change"
+ ]
+}

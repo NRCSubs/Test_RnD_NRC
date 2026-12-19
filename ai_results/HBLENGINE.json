@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Operating profit margin (%) 32.41 17.87 81.37% Improved profitability",
+   "Competitive bidding leads to variations in margin.",
+   "leading to heightened competition and pricing pressure extending even to remaining",
+   "try to keep our prices about 20 percent less than the familiar brands they are"
+  ],
+  "reasoning": "Operating margin nearly doubled to ~32% (EBITDA margin 35%) on Kavach, a niche where HBL was first to v4.0 certification, and niche defence and NiCd batteries show real moats. But Kavach is won by competitive bidding with margins expected to fall as rivals qualify, lead-acid batteries face pricing pressure, and NiCd exports are priced ~20% below incumbent brands, so pricing power is mainly early-mover and technology-led rather than durable brand pricing."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "But we are budgeting for 3000 crores in sales of this fiscal year.",
+   "Revenue 1,221 1,350 2,209 1,946 3,252",
+   "The last annual report said sales could begin in October 2026.",
+   "The last annual report said sales could begin in October 2025."
+  ],
+  "reasoning": "FY26 revenue of Rs3,252cr beat the Rs3,000cr budget, the FY25 flat-sales call was accurate, PAT tripled to Rs797cr and HBL was first to v4.0 Kavach certification, with unusually candid disclosure of misses. Execution on new businesses is weaker: e-truck sales have slipped from October 2025 to October 2026 to pilot sales in July 2027, and fuze approvals keep moving out."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "Meanwhile, tenders covering 19,000 km were floated and contracts for 16,000 km finalized.",
+   "Defence has a strong purchase preference for Made In India.",
+   "Less than 2% of the Railway network is now covered by TMS.",
+   "In subsequent years, the competition would increase; both sales and PBT could decline from FY 29 onwards."
+  ],
+  "reasoning": "Strong policy-driven demand from Indian Railways safety and signalling (Kavach, TMS), locomotive electrification and metro expansion for NiCd batteries, defence indigenisation for fuzes and batteries, and data-centre build-out for PLT batteries. Management itself expects the Kavach wave to fade after FY28, and lead-acid telecom demand is structurally declining."
+ },
+ "market_share_gain": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "HBL was the first among the OEMs to obtain v4.0 certification, on 13 May 2025.",
+   "HBL won contracts totalling about C4,000 crs.",
+   "HBL achieved 100% growth in sales in our Data Center businessover the previous year.",
+   "Siemens Germany has chosen HBL as one of its two suppliers (the other in Germany) for developing LIB."
+  ],
+  "reasoning": "HBL won about 6,980 km of the ~16,000 km of Kavach contracts awarded, was first to v4.0 certification, doubled data-centre PLT sales with named new clients, and grew NiCd exports ~15%. It won Siemens as a LIB customer. Share in lead-acid UPS and railway batteries is only being held (#3 in UPS)."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Not exceeding H700 crores in one financial year in aggregate with one or more or in combination with",
+   "invest the balance surpluses in the secondary market to provide liquidity in the",
+   "HBL is a family business.",
+   "Promoters’ shareholding (%) 59 59 59 59 59"
+  ],
+  "reasoning": "Stable 59% promoter holding, near-zero debt, rising dividends and candid communication are positives, and no adverse auditor remarks are seen in the excerpts. Concerns: a broad Rs700cr omnibus RPT approval across subsidiaries/associates/investee companies, a stated plan to put surplus cash into PE funds, startups and secondary-market equities, and heavy key-man dependence on the founder-CMD with succession still being designed."
+ },
+ "summary": "HBL Engineering is a Hyderabad engineering company spanning rail signalling (Kavach train-collision avoidance, TMS), industrial batteries (lead, NiCd, lithium) and defence (batteries, electronic fuzes), plus an in-development electric drive train for heavy trucks and vessels. FY26 revenue jumped 67% to Rs3,252cr and PAT to Rs797cr as Kavach orders (~Rs4,000cr won) were executed, with Kavach about half of sales. Management targets over Rs5,000cr sales by FY30 from fuzes, TMS, NiCd and e-drives, but warns Kavach sales and profit could decline from FY29 as competition rises.",
+ "red_flags": [
+  "Heavy concentration: Kavach contributed almost 50% of FY26 sales and management expects decline from FY29 as competitors qualify",
+  "Repeated slippage in the electric truck programme (Oct 2025 -> Oct 2026 -> pilot sales Jul 2027)",
+  "Plan to deploy surplus cash into PE funds, startups and secondary-market equities rather than returning it, with an earlier AIF proposal dropped",
+  "Broad omnibus related-party approval up to Rs700cr per year with subsidiaries, associates and investee companies",
+  "Key-man risk: founder-CMD directs all nine business units; succession plan still being developed",
+  "Lumpy, government-dependent order flow (Railways, Defence) with quarter-to-quarter volatility in sales and margin"
+ ]
+}

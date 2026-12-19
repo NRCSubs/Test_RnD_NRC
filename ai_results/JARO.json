@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "The ARPU has almost doubled in last 4 years. So from 43,000",
+   "So our share varies from right from 25% to 60%. So on average, it will come around 45% ",
+   "While margins moderated on a year-",
+   "What happens when we take a new partnership, the CAC is on the higher side, because it's a new "
+  ],
+  "reasoning": "ARPU doubling over four years and a ~45-50% take rate on premium IIM/IIT programmes point to some pricing ability, but much of the ARPU rise is mix toward higher-fee programmes, and 9M FY26 EBITDA margin fell to ~26% from ~30% as CAC, incentives and marketing rose. Evidence comes from one concall only."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "It was INR85 crores for this FY '26. In nine months, we have only done INR31.5 crores. So ",
+   "We are doing our best. We will try. And then we will see -- now because we are hiring is up ",
+   "For the nine months period ended financial year '26 April to December, total income grew at ",
+   "13.29% year-on-year to INR203 crores. "
+  ],
+  "reasoning": "An INR85cr FY26 PAT figure cited from a post-Q2 media interview was far off track (INR31.6cr in 9M) and management was evasive when challenged, while 9M income growth of 13% trailed the 20-25% growth talked up. Q3 recovered (income +42%, EBITDA positive vs loss), and the firm has a long bootstrapped, profitable history, but listed track record is only two quarters."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "2020, the government of India announced that the classroom degree, the conventional degree ",
+   "and the online degree is at par, the degree or diploma, because the content is same, the faculties ",
+   "They want to achieve it at 50% by ",
+   "to be by 28 at INR41,450 crores. So that gives a CAGR growth rate of 25.7% "
+  ],
+  "reasoning": "NEP 2020 parity for online degrees, the GER target of 50% by 2035 and continuous upskilling demand from working professionals are real structural drivers. Market-size figures are management-quoted industry projections, and the sector has seen heavy competition and failures."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "So Jaro's market share, now if you compare, I do not know right now.",
+   "So this year we have added ",
+   "four. One is IIT Bombay, second is Delhi Technological University. Now this JK Shah and the ",
+   "we should be around 3% of the market share. "
+  ],
+  "reasoning": "New partnerships (IIT Bombay, DTU, J.K. Shah exclusive online, Harvard Publishing) and Tier-2/3 centres add reach, but 9M growth of ~13% is well below the ~25.7% market CAGR management cites, and management could not state its share with any precision (~3%)."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "we can see INR225 crores of other current assets, majorly being unbuilt revenue. So how many ",
+   "'25, it's close to 71% unbilled revenue by revenue. So how do you see this ratio and what do you ",
+   "So supposing our revenue is INR100 crore, the example I'm throwing. And the cancellation had ",
+   "I don't have handy that ratio. But I can tell you that, okay, the cash flow is positive. So it was "
+  ],
+  "reasoning": "The annual report and RHP in the documents are only cover letters/navigation pages, so related-party, pledging and auditor information is unavailable. Unbilled revenue at ~71% of revenue with upfront recognition net of estimated cancellations is an accounting-quality concern, and an ad-hoc media profit figure that was then disowned suggests loose disclosure."
+ },
+ "summary": "Jaro Institute is an online higher-education enabler that markets, supports and co-designs executive and degree programmes for IIMs, IITs and universities, earning a 25-60% revenue share. After listing in September 2025 it showed 13% 9M FY26 income growth with margins down to ~26% EBITDA, though Q3 rebounded strongly and management talks of 20-25% growth and a return to ~30% margins. Structural tailwinds from online-degree parity and upskilling are supportive, but execution against informally stated targets and working-capital-heavy revenue recognition need watching.",
+ "red_flags": [
+  "Unbilled revenue of ~INR225cr, about 71% of revenue, as fees are collected semester-wise while revenue is booked upfront net of estimated cancellations",
+  "FY26 PAT figure of INR85cr cited by management in a media interview was far from 9M actual of INR31.6cr, and management was evasive on it",
+  "EBITDA margin compressed to ~26% in 9M FY26 from ~30% on higher marketing, CAC and incentives",
+  "Annual report and RHP documents provided are only cover letters/navigation pages; no governance disclosures could be checked",
+  "Some partner institutions were dropped during the year"
+ ]
+}

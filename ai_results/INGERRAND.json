@@ -1,0 +1,62 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "As a % of revenue from operations  24.66  26.97",
+   "through strategic sourcing, localization initiatives, productivity improvements and disciplined pricing actions.",
+   "Price pressure remains significant in the value segment, while",
+   "threats remain from low-cost imports, aggressive pricing"
+  ],
+  "reasoning": "PBT margins of ~25-27% (FY26 ~25.5% before a one-off labour-code charge) are very high for compressors, showing global-brand premium positioning, a service/aftermarket mix and price actions. Margins slipped in FY26, and management flags price pressure in the value segment from Chinese and low-cost imports."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "The new plant is expected to be operational in second quarter of financial year 2025-26.",
+   "inaugurated on October 13, 2025",
+   "production at low scale/volume has begun and volumes are expected to grow",
+   "a growth of over  4.2%."
+  ],
+  "reasoning": "The ~Rs170cr Sanand plant was inaugurated in October 2025, close to the Q2 FY26 target, and is debt-free, self-funded capex. But FY26 growth slowed to 4.2% with domestic sales flat after 11.5% the prior year, and the MD&A is largely boilerplate with no quantified targets to hold management to."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "supported by the Government's Make in India initiative, Production Linked Incentive (PLI) schemes, semiconductor",
+   "accelerating customer adoption of premium technologies such",
+   "inflationary pressures may delay capital expenditure decisions and impact"
+  ],
+  "reasoning": "Industrial capex, PLI-driven manufacturing, semiconductors, data centres and the shift to energy-efficient VSD and oil-free compressors are real demand drivers. Demand is cyclical and tied to MSME and industrial capex, which the Middle East energy shock threatens to delay."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Domestic Sales Rs.  101,872.60 lakhs Rs.  100,783.33 lakhs",
+   "Export Sales Rs.  25,386.08 lakhs Rs.  22,130.34 lakhs",
+   "The industry continues to face intense competition from multinational brands,"
+  ],
+  "reasoning": "There are no share figures. Domestic sales grew only ~1% while management describes a healthy market, which suggests no share gain and possibly some loss to cheaper competitors; exports to group companies grew ~15%."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Promoter & Promoter Group  23,676,000 75.00%",
+   "Sales of goods and services 185.00",
+   "due to restructuring of operations at group level, these transactions with Ingersoll",
+   "qualification, reservation, adverse remark or disclaimer."
+  ],
+  "reasoning": "MNC subsidiary with clean audit reports, no debt, no dilution and a near-100% payout (dividend cover ~1.08x). Material related-party dealings with the US parent group (export sales and services, proposed Rs225cr for FY27, well above FY26's ~Rs85cr plus Rs90cr) mean transfer pricing with the parent is the main governance risk for minority holders."
+ },
+ "summary": "Ingersoll-Rand (India) makes and services industrial air compressors under the Ingersoll Rand, CompAir, Gardner Denver and Champion brands, selling to automotive, metals, pharma, textile and general manufacturing customers. FY26 revenue rose 4.2% to Rs1,392cr with flat domestic sales, and PBT fell to Rs343cr partly due to a Rs11.8cr labour-code exceptional charge, though margins remain high (~25%) and almost all profit is paid out. A new Sanand plant (started at low volume in late 2025) and demand for oil-free and energy-efficient compressors support the outlook, against slowing industrial capex and low-cost import competition.",
+ "red_flags": [
+  "Domestic sales essentially flat in FY26 (+1%) despite a buoyant capital-goods environment",
+  "Material and rising related-party transactions with the US parent group (proposed Rs225cr in FY27)",
+  "PBT margin compressed from ~27% to ~24.7% amid pricing pressure from low-cost imports",
+  "Boilerplate MD&A with no quantified outlook or market-share data; no concall transcripts available"
+ ]
+}
