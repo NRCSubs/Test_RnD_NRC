@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "so we'll get the reimbursement from the client to the extent of that increase on PVC. ",
+   "compared to 12.65% in quarter two FY26. For half year FY27, EBITDA margin stood at 11.17% ",
+   "There is a constraint in terms of increase of the material cost on account of the war in",
+   "For the industrial construction and infrastructure construction, both are less "
+  ],
+  "reasoning": "A contract-based EPC/O&M services business: price-variation clauses offer partial protection, but consolidated EBITDA margin fell from 13.3% to 11.2% in H1 FY27 on input-cost and royalty changes, and construction segments earn only 8-9%. O&M (16-18%) and MDO lift the mix, but there is no evidence of discretionary pricing power."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "crores order inflow. And I think there is a substantial miss, right? Can you please ",
+   "See FY26, we projected around INR 6,500 crores, we achieved Rs 6,062 Cr and ",
+   "of 30% compared to INR1,238 crores in quarter two of financial year 2026. For the first half of ",
+   "complete the construction of washery by end of January 2027. We are planning to start the trial "
+  ],
+  "reasoning": "FY26 missed both the Rs10,000cr order-inflow guide (about Rs7,200cr) and the original Rs6,500cr revenue guide (Rs6,062cr), largely on Jal Jeevan Mission bill certification and a cancelled BESS order. H1 FY27 revenue grew 28% and the washery is near completion, but margin guidance has drifted and PAT grew only 12% while net debt rose on capex."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "Adani is planning of the capacity enhancement ongoing projects from what is the installed ",
+   "capacity, 18,730 MW to 42,000 MW in the next five years. JSW is planning from 5,658 MW to ",
+   "40,000 MW of commissioning of the new power plants, which are under investment. ",
+   "particularly the power sector is booming in a big way. "
+  ],
+  "reasoning": "India's thermal capacity build-out (CEA pipeline of ~40GW, large Adani/JSW/NTPC/DVC expansion plans) drives both erection and long-tail O&M demand, with steel capex and Middle East work as further drivers. Coal-power capex is cyclical and policy-dependent, and the water (JJM) segment shows funding risk."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "backlog has gone up almost by 56% from INR2,972 to INR4,642. That should be a positive ",
+   "deploy the resources and also meet their schedules. Not many companies in the country has got ",
+   "Almost INR3,700 crores of orders of O&M we received YTD, sir, till date. Out of INR4,800 ",
+   "parties which are much, much at a lower end, they participated, and a very low-level "
+  ],
+  "reasoning": "O&M backlog up 56% and repeat comprehensive O&M wins from Adani, Vedanta and TG Genco suggest share gains in outsourced plant O&M, helped by scale of manpower deployment. No industry share figures are given, construction order inflow lagged and the company lost NMDC mining work to lower bidders."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "we had recognized exceptional revenue in Q1 FY26 related to seized quantity which ",
+   "Yes, the numbers presented in PPT ones are the final ones, earlier we are reporting transmission ",
+   "approximately INR150 crores of Work in Progress are right now pending for certification. "
+  ],
+  "reasoning": "The documents give no direct information on pledging, related parties or auditor remarks, so the score stays middling. Minor concerns: exceptional royalty-related revenue in Q1 FY26 flattering the base, segment reclassification, and mismatches between call commentary and presentation numbers."
+ },
+ "summary": "Power Mech Projects is an Indian power-plant erection, O&M, civil infrastructure and coal mine-developer-operator (MDO) contractor with a consolidated backlog of about Rs56,700cr, of which ~Rs17,500cr is executable non-MDO work. H1 FY27 revenue grew 28% but margins fell to ~11% on cost inflation and royalty changes, after FY26 missed order-inflow and revenue guidance. The outlook rests on the thermal-capacity capex cycle, a higher mix of O&M and MDO earnings (washery commissioning early 2027, Tasra mine ramp-up) and resolution of delayed water-project certifications.",
+ "red_flags": [
+  "FY26 order inflow (~Rs7,200cr) and revenue (Rs6,062cr) missed guidance of Rs10,000cr and Rs6,500cr",
+  "About Rs150cr of Jal Jeevan Mission work-in-progress pending certification because of central fund delays",
+  "Net debt rose ~Rs425cr in H1 FY27 on washery/MDO capex funded with equipment loans; interest cost up sequentially",
+  "Q1 FY26 base included exceptional royalty-related revenue on seized quantities, later curtailed by a government royalty-sharing order",
+  "Heavy client concentration in Adani and JSW for new power-sector work",
+  "Segment reporting reclassified and analysts flagged mismatches between call commentary and presentation figures"
+ ]
+}

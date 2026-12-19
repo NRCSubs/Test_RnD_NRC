@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "For the year standalone, revenue is up about 2%, gross margins at 38%, up about 250 bps.",
+   "the volume growth is pretty much in line with the revenue",
+   "So I think on a similar trajectory, you can see that happen, for another 100, 200 basis points",
+   "EBITDA margins declined slightly due to increased"
+  ],
+  "reasoning": "FY26 gross margin rose ~250bp to 38% and welding EBITDA held near 12% despite inflation, helped by mix improvement towards higher-value products. Revenue growth roughly matches volume, so there is no evidence of meaningful price increases, and Ador competes with global MNCs, unorganised players and Chinese imports in consumables."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "We are on track to complete it in this quarter which is where we were expecting it to be.",
+   "Uran project, it is at about 96%-97% level because of this gas issue and this and that there are a",
+   "We do not see ourselves being successful in large-scale projects, which means the kind of",
+   "target of turnover to pass INR2,000 crores by FY '29. So are we still on that?"
+  ],
+  "reasoning": "FY26 revenue grew only ~2% against a stated ambition to roughly double turnover to Rs2,000cr by FY29. The ONGC Uran flare project produced onerous losses and has repeatedly missed completion timelines, and the flares/process division was effectively wound down into a product line. Management is candid about mistakes and recovered Rs14cr on the old Kuwait project, but the delivery record is weak."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Growth is very related to steel consumption, right? At the end of the day, I think the core sector",
+   "it is still small compared to the pie that is going to be available and that is there.",
+   "look at automation a lot more seriously",
+   "user segments like renewables, stuff like that where we are not present, getting in there, investing"
+  ],
+  "reasoning": "Welding consumables and equipment track steel consumption and capex in infrastructure, shipbuilding, power, nuclear and renewables, and skilled-labour shortages push demand for welding automation. These are steady GDP-plus drivers, but management itself describes near-term demand as merely 'all right'."
+ },
+ "market_share_gain": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "we believe ourselves to have anywhere in the region of approximately 17%-18%",
+   "with your peers, the listed one, we had around 10% growth. We are down even after we, you",
+   "internally, we keep saying we're undersold",
+   "we are seeing our best order book for us on the welding automation"
+  ],
+  "reasoning": "Ador has a meaningful ~17-18% share, but revenue grew only ~2% in FY26 and in some quarters lagged a listed peer growing ~10%, which suggests share loss or stagnation. Welding automation, flux-cored and stainless products, the Miller partnership and new approvals (nuclear, wind) are potential share drivers that have not yet shown up in the numbers."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "So we took an impairment of close to about INR32 odd crores.",
+   "did not reveal that information before we decided the merger ratio.",
+   "time exception of close to about INR41.7-odd crores.",
+   "the recovery that was pending from 2020-2021, that finally led to INR14 crores of"
+  ],
+  "reasoning": "Soon after the related-party merger of group company Ador Fontech, Ador wrote down a Fontech subsidiary (the 3D dental-aligner business) by ~Rs32cr, and shareholders asked why this was not reflected before the swap ratio was fixed. Repeated exceptional items (merger costs, the Uran onerous-contract provision, impairment reversals) muddy reported earnings. Management explained these openly and the documents show no pledging or audit qualifications."
+ },
+ "summary": "Ador Welding is an Indian welding consumables and equipment maker (~Rs1,135cr sales, ~17-18% market share) that merged group company Ador Fontech in 2025 and is exiting large flare/process projects after losses on the ONGC Uran contract. FY26 revenue grew only ~2%, though gross margin rose ~250bp to 38% and EBITDA margin was ~12%, with management targeting a further 100-200bp margin gain and growth from automation, flux-cored and stainless products, exports and the Miller partnership. The outlook depends on steel-linked industrial capex and on putting a run of one-offs (Uran, Kuwait, merger write-downs) behind it, while management gives no formal guidance.",
+ "red_flags": [
+  "~Rs32cr impairment of a merged Ador Fontech subsidiary shortly after the related-party merger, questioned by shareholders over swap-ratio disclosure",
+  "Recurring exceptional items (merger expenses, onerous Uran contract provisions, impairment reversals and recoveries) cloud underlying earnings",
+  "ONGC Uran flare project repeatedly missed completion timelines and generated onerous losses",
+  "Revenue growth of only ~2% in FY26 and lagging a listed peer, despite an aspiration to reach Rs2,000cr turnover by FY29",
+  "Management declines to give revenue guidance or segment revenue numbers"
+ ]
+}

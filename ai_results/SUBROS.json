@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "high",
+  "quotes": [
+   "Prakash Kapadia: Yes, thanks for the opportunity. Our EBITDA margins are at 7% at a 13-14 quarter low. In the",
+   "level of net weight delivered to the customer, they are compensable by the customer, but with a",
+   "we are pushing all the OEMs to at least come to monthly compensation, but still, we",
+   "almost 2 to 2-1/2 years now that our 12% aspiration margins continues to get pushed out. I"
+  ],
+  "reasoning": "As a supplier to concentrated OEMs (mainly Maruti), Subros recovers commodity costs only with a quarter lag and only partly (forex, logistics, energy and wages are not fully passed on), so EBITDA margin fell to about 7% even as revenue grew 36%. OEMs have refused monthly indexation and the 12% margin aspiration has slipped for over two years, which points to weak pricing power."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "So, as we informed to the market that we started commercialization of this plant last week,",
+   "All the product approval for railway is approved now. The products have been validated and we",
+   "are not seeing in a short term moving to the double digit, whatever aspiration was available, it is",
+   "Recently we informed that we have secured a large business of Rs. 1225 crores which"
+  ],
+  "reasoning": "Operational delivery is reasonable: the Kharkhoda plant has started billing, railway products have been approved with about Rs40cr of orders, a Rs1,225cr Maruti programme was won, and revenue growth kept up with a strong market. Margin targets, however, have repeatedly been missed and pushed out, and management avoids company-level guidance, although it is candid about the shortfall."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "supported by improved affordability following GST 2.0, resilient rural and urban demand, new",
+   "it is all N2-N3 category of trucks have started using mandatory aircon. If you follow our result",
+   "there are few are under draft stage where air conditioner efficiency, compressor usage, hybrid",
+   "agreement for local manufacturing of e-compressor between Denso Corporation Japan, Toyota"
+  ],
+  "reasoning": "Strong PV demand after GST 2.0, mandatory cabin AC in N2/N3 trucks, CAFE credits for efficient AC, e-compressor localisation, railway and tractor AC are real, policy-backed demand drivers. They are offset by cyclical auto volumes and commodity and geopolitical cost pressures that limit how much of the demand turns into earnings."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "position continues to remain strong. Our share of business in passenger vehicle market stood at",
+   "41%, truck AC market has improved to 43% and bus AC segment stood at 16% during the",
+   "Parmod Duggal: So our market share in PV segment is 41%. In truck segment, it is 42% and in buses, it is 11%.",
+   "production for Maruti which is one of our bigger customers, we have been slightly"
+  ],
+  "reasoning": "Subros holds a stable ~41% PV share and gained modestly in truck (42% to 43%) and bus AC (11% to 16%), with CV +54% and bus +64% in Q2 FY27 plus new railway business. In the core PV business, share is flat rather than rising, and analysts noted growth lagging Maruti's production in earlier quarters."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "So royalty arrangement would be similar to our existing products. So there will not be any",
+   "differential. So right now, also, we are paying royalty in the range of 3% to 6% variably on",
+   "Subros also has a separate Joint Venture with DENSO called DENSO Subros Engineering",
+   "term loan will be tied up for the Kharkhoda plant, so term loan is availed against the cash outflow towards"
+  ],
+  "reasoning": "Subros is a promoter-Denso-Suzuki joint venture, so material related-party flows exist: 3-6% royalties to the technology partner and large sales to Suzuki group company Maruti. These look like conventional, disclosed JV arrangements, and the excerpts show no auditor qualifications, pledging or dilution, so the score is middling with low confidence."
+ },
+ "summary": "Subros is India's leading automotive air-conditioning supplier (about 41% share in passenger vehicles, 43% in truck AC), with Denso and Suzuki as technology and equity partners and Maruti as its dominant customer. Q2 FY27 revenue rose 36% to Rs1,199cr on strong PV demand, but EBITDA margin fell to about 7.6% because commodity, energy, logistics and wage costs are recovered from OEMs only with a lag. Growth drivers include the new Kharkhoda plant, a Rs1,225cr Maruti programme from FY29, mandatory truck AC, railway and tractor AC, and e-compressor localisation, but margin recovery to double digits has been repeatedly deferred.",
+ "red_flags": [
+  "EBITDA margin at a 13-14 quarter low (~7%), with the 12% margin aspiration pushed out for over two years",
+  "Heavy customer concentration: passenger vehicles (largely Maruti Suzuki) are about Rs1,050cr of Rs1,199cr quarterly revenue",
+  "Commodity pass-through only with a quarter lag; OEMs refuse monthly indexation and forex, logistics and wage costs are only partly recovered",
+  "Royalty payments of 3-6% to technology partner Denso, and related-party sales to Suzuki group company Maruti",
+  "Borrowings rising (long-term +Rs64cr in a quarter) to fund Kharkhoda capacity while existing plants run at ~100%"
+ ]
+}

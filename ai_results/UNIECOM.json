@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "We are 50% more expensive than any other player in the market.",
+   "Despite having all that, our ARPA fell by 11% in FY '26 higher -- slightly higher than FY '25.",
+   "the quarterly average is about INR2.4 lakhs, while quarter 2 FY26 was about INR2.9 lakhs.",
+   "As of now, combination of these can actually take the realization to anywhere between 1.5x to 1.7x"
+  ],
+  "reasoning": "Management claims a 50% price premium and high switching costs for mission-critical order and warehouse software, and new modules raise realisation per client. Yet Uniware ARPA fell 11% in FY26 and another ~5% in H1 FY27, and realisation per transaction keeps declining as the mix shifts to B2B and quick commerce. That does not show pricing power in the numbers."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Uniware delivered 11.7% growth in Q4, in line with our guidance during our last earnings call",
+   "we've been growing at around 40%, 50% rate during FY '22, '23 and kind of slowed down to 15% in '24 and then we went to 10% and now we are at 5% in FY '26.",
+   "Our adjusted EBITDA margin was 17%, compared with 22.2% in Quarter 2 FY26.",
+   "Cash flow from operations grew 20.6% year-on-year to INR11.6 crores during the quarter"
+  ],
+  "reasoning": "Recent short-term guidance (double-digit Uniware growth from Q4 FY26) was met and the company is cash-generative with a rising cash pile. But organic growth decayed for three years to ~5% in FY26, the Shipway acquisition needed a year of fixing, and margins were cut deliberately for investment, with promises of recovery in H2 FY27 still unproven."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "India’s e-commerce market could reach approximately US$300 billion by 2030",
+   "e-commerce, quick commerce, direct-to-consumer (D2C) and omni-channel retail are expected to continue gaining relevance.",
+   "And we've seen a 2x increase in quick commerce peak processing."
+  ],
+  "reasoning": "Indian e-commerce, D2C and quick commerce growth, and the rising complexity of selling across many channels, are structural drivers for commerce-enablement SaaS. However, marketplace-led fulfilment models (moving from dropship to fulfilled-by-marketplace) and AI-built in-house tools can shrink the addressable volume, as the past growth slowdown shows."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "We are more than double the size of the next player",
+   "During Quarter 2 FY27, we added 121 enterprise clients, compared with 103 clients in the same quarter last year",
+   "Based on our internal estimates, we currently have less than 5% market share, leaving substantial room for growth.",
+   "So if I compare our enterprise client count with previous quarter, there seems to be a net addition of only 16 clients."
+  ],
+  "reasoning": "Unicommerce leads in e-commerce order management, and gross client additions are rising (120-150 a quarter), with international revenue doubling to 6%. Net client additions are small because of long-tail churn, a large top-10 client left, and the company holds under 5% share in Shipway's logistics-tech market. Overall growth of ~15% points to holding share rather than clearly gaining it."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "This increase resulted from the transfer of select employees to our parent company, AceVector Limited, under a shared services arrangement",
+   "by way of preferential issue through private placement.",
+   "We have done the adjustments only to the extent of ESOP expense.",
+   "that is the reason we have recognized deferred tax in the financial statement at a consolidated level."
+  ],
+  "reasoning": "The business is professionally managed with net cash, and related-party dealings are disclosed. Concerns: rising transactions with parent AceVector (subcontracting charges up 302% after employees moved to the parent, plus rent and services), a preferential issue to the parent, headline 'adjusted EBITDA' that excludes ESOP costs, and deferred tax recognised on the expectation that Shipway turns profitable."
+ },
+ "summary": "Unicommerce eSolutions sells SaaS for e-commerce operations (the Uniware order, warehouse and inventory platform) and, through the acquired Shipway and Convertway, logistics aggregation and marketing automation to Indian and some Middle East and Southeast Asian brands. After organic growth slowed from 40-50% to ~5% in FY26, growth recovered to ~15% in Q2 FY27 on more client additions, Shipway and new modules (UniReco, UniCapture). Adjusted EBITDA margin fell to ~17% because of planned investment. Management guides Uniware above 15% and Shipway above 20% growth from Q4 FY27 and margin recovery toward 20%+, while falling ARPA and client churn remain the key risks.",
+ "red_flags": [
+  "Uniware ARPA fell 11% in FY26 and ~5% YoY in H1 FY27; realisation per transaction keeps declining",
+  "Organic growth decelerated from 40-50% (FY22-23) to ~5% (FY26) before the recent recovery",
+  "Growing related-party flows with parent AceVector: subcontracting charges up 302% after employees moved to the parent, plus rent and services",
+  "Headline 'adjusted EBITDA' excludes ESOP costs; ESOPs issued to new and existing talent",
+  "Deferred tax asset recognised on the expectation that Shipway becomes profitable, lowering the H1 FY27 tax charge",
+  "High long-tail client churn (net additions far below gross) and loss of a large top-10 client in FY26"
+ ]
+}

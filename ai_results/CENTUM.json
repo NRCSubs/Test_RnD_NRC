@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "Sundararajan P.: Yes. Ankit, in BTS, as you know, the margin range is about 20%-22%. You will see some",
+   "Sundararajan P.: Yes, between 12.5% to 13%, correct.",
+   "guidance, we're targeting to be in the range of 13% to 15% at a combined level and we are",
+   "prices, inventory requirements, and working capital. We are working closely with supply"
+  ],
+  "reasoning": "Design-led Build-to-Spec defence and space work earns 20-22% margins and there are few qualified alternatives, but roughly half the business is contract EMS with thin, mix-driven margins. Blended EBITDA margin is ~12-13%, the target has effectively moved from 13-15% to 12.5-13%, and component inflation is absorbed into working capital rather than clearly passed through."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "For the first half, revenue increased by 32% year-on-year to INR517",
+   "Our order book stood at approximately INR2,000 crores as of September 2026, representing",
+   "to INR153.8 crores in standalone books. In addition, exceptional items at standalone books also",
+   "However, despite these efforts, the prolonged weak macro environment in Europe, subdued"
+  ],
+  "reasoning": "Core execution is good: H1 FY27 revenue +32% (Q2 +52%) against a 25-30% medium-term target, the order book is up 38% to ~Rs2,000cr, and semiconductor-equipment EMS is running ahead of the initial $25-30m estimate. This is weighed against years of losses and an eventual ~Rs200cr standalone write-off on the Canada and France acquisitions, plus a missed margin target in FY26, although management was candid about the overseas failures."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "We continue to see attractive opportunities in the industrial, automotive, and medical,",
+   "particularly as global customers pursue localization in India and diversify their supply chains.",
+   "following the successful GISAT-1A or EOS-05 mission. More than 200 Centum subsystems and",
+   "Nikhil Mallavarapu: I think this is a segment that is clearly growing very aggressively. As I was mentioning, even for"
+  ],
+  "reasoning": "Defence indigenisation (radar, EW, navigation systems), the space-based surveillance programme, semiconductor-equipment demand and global OEMs localising electronics in India are strong, multi-year structural tailwinds. Near-term component shortages driven by AI/data-centre demand are a headwind to execution and working capital."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "But their electronics was largely imported and integrated into the system, and they have taken",
+   "the decision to localize. Basically, we have been qualified or selected as their, I would say, first",
+   "We also secured our second order for tactical air navigation",
+   "competitiveness against established global EMS companies in a technically demanding supply"
+  ],
+  "reasoning": "Centum is winning first-in-India EMS mandates from global transportation and German metrology OEMs, a Middle East drone programme, repeat navigation-system orders from GRSE and an export EW order, with semiconductor-equipment volumes surpassing plans. This points to share gains in niches, though no share figures are given."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "During the quarter 3, the company has fully impaired its investment in subsidiaries amounting",
+   "include provision for receivables relating to supplies made to the Canadian subsidiary. All these",
+   "18,10,345 fully paid-up equity shares of face value of",
+   "investment-related impairment, that INR 153 crores that will be -- that's a capital"
+  ],
+  "reasoning": "There is no sign of pledging or auditor qualifications in the excerpts, and management was transparent about the overseas exit. But the company took about Rs200cr of standalone exceptional charges (a Rs153.8cr investment impairment plus provisions on receivables from its own Canadian subsidiary) after years of capital infusions into loss-making acquisitions, raised a Rs210cr QIP in March 2025 with ~Rs53cr unspent and no firm use, and is now seeking to double its borrowing limit."
+ },
+ "summary": "Centum Electronics is a Bangalore-based electronics company with a design-led Build-to-Spec business (radar, electronic warfare, space payload electronics, navigation systems) and an EMS business serving semiconductor equipment, transportation, industrial and medical OEMs. After exiting loss-making Canadian and French subsidiaries with large write-offs in FY26, the standalone business grew 32% in H1 FY27 (Q2 +52%) at ~12-13% EBITDA margin, with an order book of about Rs2,000cr, up 38%. The outlook is for 25-30% growth on defence, space and localisation tailwinds, constrained by component shortages, heavy working capital (inventory ~Rs540cr) and modest blended margins.",
+ "red_flags": [
+  "About Rs200cr of standalone exceptional charges in FY26, including a Rs153.8cr full impairment of investments in overseas subsidiaries and provisions on receivables from the Canadian subsidiary",
+  "Long history of capital poured into loss-making Canada and France acquisitions before exit",
+  "High working capital: net working capital ~136 days, inventory days ~236 and inventory rising to ~Rs540cr amid component shortages",
+  "Blended EBITDA margin target effectively lowered from 13-15% to 12.5-13%",
+  "Equity dilution via a Rs210cr QIP (March 2025) with ~Rs53cr unspent and earmarked only for unspecified 'strategic plans'; board seeking to raise borrowing limit from Rs500cr to Rs1,000cr"
+ ]
+}

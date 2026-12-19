@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "forward. It’s totally market driven. Having said that, our endeavor has always been to have a ",
+   "chemical industry. Chemical prices remained under pressure ",
+   "First quarter of this year going to new capacity additions mainly in China which has meant ",
+   "10.97%"
+  ],
+  "reasoning": "About two-thirds of revenue is low-margin chemical distribution, and management describes pricing as market-driven, with acrylamide realisations tied to Chinese capacity and import prices. EBITDA margin has held only around 11% (10.97% in FY26), and a shareholder openly questioned the company's 5-7% net margins. Import-substitute niches (acrylamide solid, NMA) give modest pricing support."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "So currently we are expecting this to get commercialized towards the end of the upcoming financial ",
+   "commercial production by the end of this fiscal and the start of the next. That is all for the ",
+   "(PAM) project advanced to the pilot ",
+   "discontinue our polyacrylamide liquid business and exit the "
+  ],
+  "reasoning": "Polyacrylamide solid was guided in early 2025 to be commercial by end-FY26, but had only reached pilot stage by the FY26 annual report. The PAM liquid binder, promoted in 2025 as regaining market share, was then discontinued. FY26 standalone revenue fell ~4% and EBITDA ~7% after a strong FY25; the debt-free balance sheet and the Koei amine and R&D initiatives are positives but have not yet been delivered."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "an import substitute as no other company is manufacturing this locally India for merchant ",
+   "The global chemical industry continues to undergo structural ",
+   "India remains well positioned to benefit from this shift.",
+   "remain steady in light of the U S Tariffs war going on for Chinese goods and China not willing to back "
+  ],
+  "reasoning": "China+1 sourcing, import substitution in acrylamide derivatives, and water-treatment/oil-and-gas demand for polyacrylamide are supportive. Chinese overcapacity, weak chemical prices, US tariff uncertainty and subdued exports offset these; the documents are mostly generic annual-report language and two 2025 webinars."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "majority market share for this product in the domestic market. At the same time the ",
+   "recover our market share in the PAML segments. Yeah, now I passed on for the further ",
+   "(NMA) delivered strong growth driven by higher customer ",
+   "product. We are now a supplier of choice for many of the key domestic customers. At the "
+  ],
+  "reasoning": "Black Rose claims majority domestic share in acrylamide liquid and is the only local merchant producer of NMA and acrylamide solid, with NMA and solid volumes growing. But total revenue declined in FY26 and the PAM liquid segment where it claimed share recovery was exited, so the evidence of sustained share gains is weak and unquantified."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "₹ 5,10,00,000/- comprising of 5,10,00,000 Equity Shares of ",
+   "reaffirmed at CRISIL BBB+/Stable for long-term facilities and CRISIL A2 ",
+   "business operations, due to its minimal profit margins, ",
+   "or from debt or raise of fresh equity. We have all the options open as of now. And at the "
+  ],
+  "reasoning": "There is no equity dilution, dividends are regular, debt is minimal and the credit rating is stable. The board and management are promoter-family dominated (Jatia family; a director doubles as joint CFO), a subsidiary was wound down, and management left a fresh equity raise open for the Rs60-100cr PAM capex. The documents contain no related-party, pledge or auditor detail, so confidence is low."
+ },
+ "summary": "Black Rose Industries is a small Indian specialty-chemicals company: about 64% of revenue comes from distributing Japanese and other principals' chemicals, and the rest from acrylamide-chain manufacturing at Jhagadia (acrylamide liquid/solid, NMA). FY26 revenue fell ~4% to Rs323cr with EBITDA margin ~11%, as weak chemical prices, subdued exports and an exit from PAM liquid offset growth in NMA and acrylamide. Growth depends on commercialising polyacrylamide solid (delayed, now at pilot stage), a possible specialty-amines plant with Koei Chemical, and new land, R&D and product development.",
+ "red_flags": [
+  "Polyacrylamide solid commercialisation guided for end-FY26 slipped; still at pilot stage per the FY26 annual report",
+  "PAM liquid/ceramic binder business discontinued shortly after management claimed market-share recovery",
+  "FY26 revenue down ~4% and EBITDA down ~7%; net margins of 5-7% questioned by shareholders",
+  "Heavy reliance on distribution (top five distributed products ~85% of segment revenue) and on Chinese pricing for acrylamide",
+  "Rs60-100cr PAM capex with funding (including fresh equity) left open",
+  "Wholly owned subsidiary B.R. Chemicals wound down after nil turnover"
+ ]
+}

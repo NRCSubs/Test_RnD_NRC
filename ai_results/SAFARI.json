@@ -1,0 +1,49 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Management Discussion and Analysis Report for"
+  ],
+  "reasoning": "The supplied documents contain only a directors' report cross-reference to the MD&A annexure, with no pricing, margin or brand discussion, so a neutral score is given."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Regulations is annexed as Annexure I to this Report."
+  ],
+  "reasoning": "No guidance, capacity or capital-allocation information is present in the documents provided; neutral score by default."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Management Discussion and Analysis Report for"
+  ],
+  "reasoning": "The excerpts contain no industry or demand commentary, so tailwinds cannot be assessed from the documents."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Regulations is annexed as Annexure I to this Report."
+  ],
+  "reasoning": "No share, client or product data is present in the documents provided; neutral score by default."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "unable to spend two per cent of the average net",
+   "a separate Unspent CSR account of the Company",
+   "M/s. DNV Business Assurance India Private Limited"
+  ],
+  "reasoning": "The only governance-relevant content is routine compliance: CSR shortfall moved to an unspent CSR account under a multi-year project (permitted, repeated in both years) and an external BRSR Core assurance provider appointed. Nothing on related parties, auditors or pledging is available, so the score is near neutral."
+ },
+ "summary": "Safari Industries is an Indian luggage and bags company, but the documents supplied contain only boilerplate directors'-report text pointing to an MD&A annexure that was not included, and no concall transcripts. No business, financial or outlook information can be drawn from them. All scores are therefore neutral defaults with low confidence and should be rescored when the actual MD&A or concall transcripts are available.",
+ "red_flags": [
+  "Documents provided are boilerplate only (no MD&A body or concall transcripts); scores carry no real evidence",
+  "CSR spend fell short of the 2% requirement in both FY2025 and FY2026, with the unspent amount moved to an unspent CSR account for a multi-year project"
+ ]
+}

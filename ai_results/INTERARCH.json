@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "steel prices are always passed through always, unlike pre-engincered buildings, where they may not",
+   "But competition and the steel price increases and decreases, and all",
+   "So, we aim to increase it. We are not happy at all. I mean, currently EBITDA is about 9% or",
+   "EBITDA margin for Q2 was about 8.3%, marginally different than what it was in the last year"
+  ],
+  "reasoning": "EBITDA margins of ~8-10% in a competitive, bid-based PEB market, with steel price risk often not passed through on standard PEB orders, show limited pricing power; management itself says margins are below what the company deserves. Heavy-structure and North American export orders carry pass-through and better margins but are still small."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "The total revenue for FY '26 is Rs. 1,898",
+   "Sir, firstly, for the Gujarat plant, we earlier expected it to come by FY\"26. Then we delayed it to",
+   "We are very much on track, except that we lost that one month in the beginning.",
+   "in the 15% guidance for FY '27. And you would revise this once there is more clarity on AP"
+  ],
+  "reasoning": "FY26 was strong (revenue +31% to Rs1,898cr, PAT +25%) and the Gujarat and AP heavy-structure plants are now operational. But the Gujarat plant slipped from FY26 to mid-2026, H1 FY27 growth of 10.7% is tracking below the 15% FY27 guide, and margins sit below the 10-12% aim; management is candid about why."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "Private investment, semiconductor plants, data",
+   "released the draft of the 2047 Steel Policy, which is also a very big boon to the downstream like",
+   "buildings, data centres, semiconductors, and other infrastructure, including electric vehicle",
+   "to increase our capacity everywhere because the market is going very fast."
+  ],
+  "reasoning": "Manufacturing capex (including the semiconductor plants at Sanand and Assam), warehousing and logistics, data centres, the government steel-usage policy and the shift from RCC to steel construction are strong, multi-year structural drivers for PEB and heavy steel structures."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "the second-largest integrated PEB player in India, commanding a 6.5% market share in",
+   "Market Share of Interarch",
+   "with over 72% of our customers coming back to us for heavy steel structures and exports.",
+   "we have already been involved in the semiconductor plant in Sanand for Micron and for Tata Electronics in"
+  ],
+  "reasoning": "Revenue growth of ~31% in FY26 and capacity expansion point to growth at or above the market, and the company is winning marquee semiconductor, data-centre and high-rise projects. But the stated 6.5% market share is unchanged across the FY25 and FY26 annual reports, and H1 FY27 growth slowed to ~11%."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "This is from the IPO time, when we raised INR180 crores, out of which 50% was for capex, and",
+   "the directors have recommended a final dividend as of last year,",
+   "So, instead of, say, 25% tax as we should have paid or 24% we paid last year, I think it went up"
+  ],
+  "reasoning": "The excerpts raise no governance concerns: there is a dividend, no further dilution after the 2024 IPO, and management openly explained a one-off tax-method change. The documents do not cover auditor remarks, related-party dealings or pledging, so confidence is low. A new MD and CEO took over during FY27, and working-capital and receivable stretch on larger projects is worth watching."
+ },
+ "summary": "Interarch Building Solutions is India's second-largest integrated pre-engineered building (PEB) maker (~6.5% share), with five plants and new Gujarat and Andhra Pradesh heavy-steel-structure plants, serving industrial, logistics, semiconductor and data-centre clients. FY26 revenue rose 31% to Rs1,898cr at a ~9.3% EBITDA margin, but H1 FY27 growth slowed to ~11% against 15% guidance as new verticals (heavy structures, exports, an OWSJ JV in North America) absorb costs. The order book of over Rs2,000cr and strong capex-led demand support growth; the open questions are margin expansion towards 11-12% and execution of the new plants.",
+ "red_flags": [
+  "Gujarat plant commissioning slipped from FY26 to around July 2026",
+  "H1 FY27 revenue growth of 10.7% is tracking below the 15% FY27 guidance, with PAT flat because of new depreciation and lower interest income",
+  "Thin EBITDA margins (~8-9%) with steel price risk not always passed through on PEB orders",
+  "Rising inventory and receivables on larger projects; management acknowledges payment milestones on large projects get delayed",
+  "Change of MD and CEO during FY27 while new export, heavy-structure and JV verticals carry expenses ahead of revenue"
+ ]
+}

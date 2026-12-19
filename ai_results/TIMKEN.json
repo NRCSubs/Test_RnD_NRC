@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "the gross margin for this quarter, we were at 39.9%. That is 100 basis points expanded year-",
+   "But heavy truck market, tractor, we are able to get largely our cost escalation into the pricing.",
+   "In the public sector units, we have Annual Rate Contracts, or even in large cement",
+   "Intensifying Global competition and Price pressures, chiefly from low cost Asian manufacturers, commoditization of"
+  ],
+  "reasoning": "Timken brand and application engineering let it pass most steel, gas and carbide inflation to heavy truck and off-highway customers, and Q1 FY27 gross margin rose 100bp YoY while Q2 PBT margin improved 50bp. Rail and PSU/cement annual rate contracts delay pass-through, Q2 gross margin slipped ~130bp QoQ (half input-cost timing), and FY26 operating margin fell to 14.8% from 16.1%."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "SRB lines, we have already reached 70% for the quarter, what we promised in the last quarter. CRB lines are still below 60%",
+   "Our investment towards rail expansion at Jamshedpur and plain bearing at Bharuch, they are on target.",
+   "Profit after tax (PAT) stands at ? 3,983 million for the financial year 2025-26 as compared to ? 4,474 million in previous year, decrease",
+   "There may be a timing difference here and there in terms of this financial year, this financial"
+  ],
+  "reasoning": "SRB utilisation hit the promised 70% and Bharuch revenue ramped from ~Rs50cr to ~Rs75cr a quarter, with rail and plain-bearing projects on schedule and debt-free capex funding; H1 FY27 revenue grew ~20% with PAT +19%. However the CRB lines lag, FY26 PAT fell 11% (partly a prior-year one-off) as depreciation and costs outpaced 8.6% revenue growth, and plant-level margins are not disclosed."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "The Chinese and others are moving a lot of production of the gearboxes into India, and we are in a nice spot there.",
+   "So the government buying, especially on the railway side, is slow.",
+   "For us, the good attractive market in months and years to come, both domestically export would",
+   "Extensive focus on Make in India opportunities for India &"
+  ],
+  "reasoning": "Domestic capex in steel, cement, mining and power, wind gearbox localisation into India, rail freight and US demand for India-sourced tapered bearings are real multi-year drivers. Rail tendering has been delayed by government fund diversion, Europe/China/ASEAN are weak, and geopolitics and tariffs add volatility."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Revenue from operations stood at INR 969 crores, representing a growth of 25.4% over the",
+   "exports has seen a very strong growth of 60% Y-o-Y and 30% Q-o-Q.",
+   "The new capacities have helped take on more business on the backs of reduced lead times and",
+   "This growth was primarily driven by strong export sales reflected by volume growth across geographical locations, while the"
+  ],
+  "reasoning": "Localised SRB/CRB capacity is winning business previously imported, and exports to the Timken group are surging, which suggests share gains within the group's sourcing and in process industries. No industry share figures are given, domestic revenue grew only modestly in FY26, and much of the export growth is intercompany allocation rather than competitive wins."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "capital allocation in investment in acquisition of shares of Timken GGB Technology Private Limited,  dividend payouts, and capital",
+   "Exports was at almost INR200 crore, slight export",
+   "It is almost in the similar range, I would say. Though we do not disclose, but I think whatever",
+   "The Company's equity capital stood at ?752 million as at 31 March, 2026, unchanged from the previous year."
+  ],
+  "reasoning": "Debt-free MNC subsidiary with no dilution, steady dividends and no adverse remarks visible in the excerpts. Large related-party flows with the parent (about a quarter of revenue is intercompany exports, ~25% of sales are traded goods, and Timken GGB was bought from the group and is being amalgamated) mean pricing of group transactions matters; a reclassification between depreciation and other expenses was described as accounting noise."
+ },
+ "summary": "Timken India is the Indian listed subsidiary of The Timken Company, making tapered, spherical and cylindrical roller bearings for rail, heavy truck/off-highway, process industries, distribution and intercompany exports. After a flat-profit FY26 (revenue +8.6%, PAT -11% on higher depreciation and a prior-year one-off), H1 FY27 standalone revenue rose ~20% with margin improvement as the Bharuch SRB/CRB plant ramped to ~60% utilisation and exports to the US jumped. Outlook depends on Bharuch and the new Jamshedpur rail line ramp-up, delayed Indian Railways tenders, and passing through steel, gas and carbide inflation.",
+ "red_flags": [
+  "Heavy dependence on related-party transactions with the parent: about 27% of Q2 FY27 revenue was intercompany exports and ~25% of sales are traded (largely group-sourced) products",
+  "Acquisition of Timken GGB from the group and its pending amalgamation are related-party deals that reduced cash from Rs511cr to Rs268cr alongside capex and dividends",
+  "FY26 operating margin fell to 14.8% from 16.1% and net margin to 11.6% from 14.2%; return on net worth dropped to 13.4%",
+  "Rail, PSU and cement contracts are fixed-price or annual rate contracts, delaying pass-through of steel, gas and carbide inflation",
+  "Parent's 80/20 portfolio review and exit from some automotive OE business could shift global sourcing allocations away from or toward India"
+ ]
+}

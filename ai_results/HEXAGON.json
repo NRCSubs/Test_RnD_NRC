@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "second quarter was 47%, up from 43.9% in the first quarter. In the same quarter last year, it was",
+   "we have increased our MRP from 10% to 15%. That will going to ease out the pressure in the",
+   "in the branded segment, we have a ability to pass on the margins to the consumers. So, we take",
+   "Now, as far as the pricing is concerned, we are quite competitively priced from the premix point"
+  ],
+  "reasoning": "Branded clinical nutrition has taken 10-15% MRP increases and priced at par with or above MNCs, but gross margin still fell from 53.1% to 47% year-on-year as whey and premix inputs rose, with price increases lagging by quarters. Premix (the faster-growing half) is priced competitively and volume-led, so overall pricing power is moderate."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Dr. Nikhil Kelkar : We will maintain the same guidance of 20% to 25% growth year-on-year.",
+   "Revenue from operations grew 27% year-on-year to INR214 crores. In the second quarter, revenue was INR110",
+   "INR84 crores in March to INR136 crores in September, driven by securing supply of key raw",
+   "INR47 crores, which funded part of the inventory."
+  ],
+  "reasoning": "H1 FY27 revenue growth of 27% beat the 20-25% guidance, but PAT was flat, Q2 slowed to 15% on delayed ESG dispatches, inventory jumped to Rs136cr and H1 operating cash flow was negative. Listed only in June 2026, so the delivery record against public guidance is very short."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "to have nutrition as a backbone for the economy and also implementation of these mandatory",
+   "Clinical nutrition has emerged as one of the fastest-",
+   "food fortification continues to gain momentum through",
+   "this industry, which is Abbott, Nestlé, and Fresenius Kabi, and us. So we are somewhere in the"
+  ],
+  "reasoning": "Mandatory food fortification programmes in India and abroad, rising chronic-disease burden and under-penetrated clinical nutrition are durable demand drivers. Some of the business (ESG/tender) is lumpy and dependent on donor and government funding, and the MD&A tailwind discussion is largely generic."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "So branded segment growth was 29% -- 25%.",
+   "Premixed segment growth total was 51%, and total revenue growth was about 27% Y-o-Y.",
+   "3rd position there in that particular market.",
+   "breakthroughs globally to have the one of the most stable forms of vitamin A In a powder form"
+  ],
+  "reasoning": "Premix growth of ~50% and branded growth of 22-29% are likely above industry rates, the company claims third place in Indian clinical nutrition behind Abbott and Nestle, and a stable vitamin A product could open new fortification business. There are no hard share figures, and investor channel checks suggest brands other than PentaSure have little traction."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Our opinion on the Standalone Financial Statements is",
+   "of the Company’s Compulsorily Convertible Preference",
+   "Equity instruments of about INR12 crores were converted into equity shares during the half, which",
+   "we expect inventory to return to normal levels by March 2027, as it converts into sales and cash."
+  ],
+  "reasoning": "The audit opinion is unmodified, and the emphasis-of-matter items are routine (CCPS conversion, listing, merger of a wholly owned subsidiary). There is no disclosure on related-party transactions or pledging, the company is family-managed (MD and Joint MD), and the large inventory and receivable build-up deserves monitoring, so a middling score with low confidence."
+ },
+ "summary": "Hexagon Nutrition is a Mumbai-based nutrition company, listed in June 2026, with three segments: branded clinical/therapeutic nutrition (PentaSure), micronutrient premixes for food fortification and FMCG, and an ESG/institutional business, with roughly half of revenue from exports to Asia and Africa. FY26 revenue was about Rs380cr with a 13.8% EBITDA margin; H1 FY27 revenue grew 27% but PAT was flat because gross margin fell on whey and other input costs and because of spending on the field force. Management guides 20-25% growth and margin recovery from price increases, with spare capacity (~30% utilisation) and a Rs25-30cr Nashik premix rebuild under way.",
+ "red_flags": [
+  "Gross margin fell ~600bp year-on-year (53.1% to 47% in Q2) on raw-material inflation; price increases are still flowing through",
+  "Inventory rose from Rs84cr to Rs136cr in six months and H1 FY27 operating cash flow was negative Rs8.6cr",
+  "Revenue concentration: ~30-40% of premix business from a few customers, and lumpy ESG/tender revenue dependent on customer LCs",
+  "Very short listed track record (IPO June 2026); CCPS converted into equity around listing",
+  "Only one branded product (PentaSure) appears to have meaningful traction"
+ ]
+}

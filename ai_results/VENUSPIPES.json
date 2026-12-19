@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "Yes, not generally, but few of the order, if they are for the longer period, there is some but for Power and fuel, you do not have any such specific pass-on clause",
+   "see it used to be for the last one, INR64. It has come down to INR62.",
+   "EBITDA margin for the quarter stood at 14.3% compared to 16.3% in the corresponding quarter last year.",
+   "As and when we bid for new order, definitely these are being passed on to a good extent."
+  ],
+  "reasoning": "Annual EBITDA margin has slipped from 18.2% (FY24) to 17.5% (FY25) and 16.3% (FY26), and Q2 FY27 EBITDA/kg fell from Rs64 to Rs62 as freight and fuel costs could not be passed on immediately. Stainless pipes are largely raw-material-plus pricing; value-added spooling/fittings may help but are not yet proven at scale."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Revenue for FY26 stood at INR1,166.8 crores, witnessing a strong growth of 22%.",
+   "We commenced operations ahead of our original timeline to ensure product readiness and timely execution",
+   "See, for FY27, we see it should be at least more than 20% growth. And from the margin perspective, we see it will be higher from what we have achieved in the last financial year.",
+   "For H1 FY27, EBITDA stood at INR 103.2 crores, registering a growth of 11.8% year-on-year, with margin at 15.1%."
+  ],
+  "reasoning": "Revenue has compounded strongly (Rs387cr FY22 to Rs1,167cr FY26), the fittings/seamless capex was fully commissioned and spooling started early with a data-centre order. But guidance on margins has not held: FY27 margin was guided above FY26 (16.3%) yet H1 was 15.1%, H1 pipe volume grew ~8% against a 15-20% target, and an ~18% margin target keeps being pushed out while equity had to be raised to repay debt."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "the continuation of anti-dumping duties on stainless steel pipes remained a crucial safeguard, helping protect quality-focused Indian manufacturers",
+   "On the import side, anti-dumping duty is also supporting domestic high-quality manufacturing.",
+   "we are seeing encouraging inquiries and order conversion from newer areas such as CNG station infrastructure, semiconductor, and solar power.",
+   "Almost you can say it will be more than INR6,000 crores near about."
+  ],
+  "reasoning": "Anti-dumping duties, thermal power capex (BHEL/NTPC boiler tubes), data centres, semiconductors and a shift from unorganised players support demand for stainless pipes. Exposure to US tariffs, Middle East freight disruption and new seamless capacity from competitors temper durability."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "whatever tender has been floated in last one year, our market share is approximately 15% to near about 15% to 20%.",
+   "Our export business achieved a new milestone, with exports reaching an all-time high of INR 147 crores and constituting 41% of revenue.",
+   "This is an important capacity enhancement as only a limited number of players currently manufacture such products.",
+   "We are pleased to share that this has now translated into a firm order of approximately INR 29 crores from the customer."
+  ],
+  "reasoning": "Growth of ~20%+ is ahead of the 8-10% industry rate management cites, with a 15-20% share of recent power-sector tenders, record exports and a first data-centre spooling order. Much of recent value growth is price (about 12 points of Q2's 24%), and the order book fell ~20% at March 2026 before recovering."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "the company has raised INR372 crores through a preferential allotment to investors with the primary objective of repayment of borrowings.",
+   "Net debt was around INR260 crores.",
+   "We are more focused on the growth as well as the balance sheet focus and the debt focus, alongwith focus on the ROCE and ROE."
+  ],
+  "reasoning": "The documents show no auditor qualifications or pledging, but they also give little on related-party dealings. The preferential issue to repay debt that built up from capex and ~120-day working capital dilutes shareholders, and ROE has fallen from 21% to 17%."
+ },
+ "summary": "Venus Pipes & Tubes makes stainless steel seamless and welded pipes, sells about 40% abroad, and is moving into fittings and spooling for data-centre, power and other projects. FY26 revenue grew 22% to Rs1,167cr, but EBITDA margin has fallen for two years to 16.3% and was ~14-15% in H1 FY27 because of freight, fuel and the effect of higher prices on the percentage. The outlook rests on converting the Rs155-185cr data-centre LOI, ramping up the fittings and power-sector work, and lower interest costs after the Rs372cr preferential issue.",
+ "red_flags": [
+  "EBITDA margin has fallen from 18.2% (FY24) to 16.3% (FY26) and 15.1% in H1 FY27, and the ~18% target keeps being pushed out",
+  "Equity dilution: Rs372cr preferential allotment raised mainly to repay borrowings",
+  "H1 FY27 pipe volume growth of ~8% is well short of the 15-20% volume guidance, and much of the revenue growth is price",
+  "Working capital is high at ~120 days of sales, and net debt reached ~Rs260cr before the equity raise",
+  "No pass-through clause for power and fuel costs; export freight shocks hit margins directly",
+  "Data-centre LOI conversion is phased and uncertain (only ~Rs29-30cr of ~Rs185cr converted so far)"
+ ]
+}

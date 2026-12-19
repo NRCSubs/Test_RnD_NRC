@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "sustainable gross margins in the range of about 30%, 32% on a normalized basis",
+   "So basically, the products we are in, there are not more than 2 manufacturers in the product we",
+   "it takes us that 10 to 15 days before which we pass on the increase in price",
+   "Growth was driven by steady volumes, a better product mix, and higher realizations."
+  ],
+  "reasoning": "Cost increases are passed through with a 10-15 day lag and many products are duopolies with application-specific grades, supporting stable ~30-32% normalised gross margins. But H1 FY27 growth was mostly price realisation from a petrochemical spike plus a Rs25cr inventory gain, and normalised EBITDA guidance of 15-16% shows this is a spread business rather than one with strong pricing power."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "we have already invested about INR75 crores so far and we will",
+   "Since restarting, we have invested significantly in process safety and controls, and",
+   "utilization has improved from about 13% in FY24 to 44% in FY26.",
+   "our net working capital cycle increased from 63 days at the end of Q1 FY27 to 76 days at the end of Q2 FY27."
+  ],
+  "reasoning": "Only two quarters of listed history: FY27 guidance (Rs1,550-1,650cr revenue, Rs240-250cr EBITDA excluding inventory gain) looks on track after H1 and management was candid in stripping out the windfall. Offsets include the troubled Mahad greenfield (COVID, destocking, a temporary FY24 shutdown, 13% utilisation), negative H1 operating cash flow with working capital rising, and no multi-year record of capex delivery versus guidance in the documents."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "we see a significant opportunity as global",
+   "customer increasing diversify their supply chains towards India.",
+   "Many chemical industries there have started closing some of the",
+   "basically, the antibacterial drug as I was talking about is a China+1"
+  ],
+  "reasoning": "China+1 sourcing, European chemical capacity closures from high energy costs, domestic construction and coatings growth and upcoming domestic acetone capacity are real structural supports for Indian specialty chemicals. Agrochemicals remain weak, and the West Asia freight disruption is hurting exports, so the tailwind is solid but not exceptional."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "where we have captured almost more than 50% of the Indian market",
+   "On product development front, we have commercialized 13 new products over the last 3 years",
+   "We started with one product, today, we may be dealing 3, 4, 5, 10, and the numbers are increasing",
+   "with single-digit volume growth in the domestic business"
+  ],
+  "reasoning": "Wallet-share gains with existing MNC customers, 13 product launches in three years and new export depots suggest steady share gains, and the company claims 50%+ share in some products before localising them. However reported volume growth is only single-digit and no industry share data is given, so most of the 35-39% revenue growth is price rather than share."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "INR60 crores have already been allocated and utilized to repay borrowings, and INR16.4 crores",
+   "about 85% to 90% whatever the company has earned, it has",
+   "ploughed back towards the growth of the organization.",
+   "we want to give very clear guidance to our investors to understand that INR25 crores and the"
+  ],
+  "reasoning": "IPO proceeds were used as stated (debt repayment) and the company explicitly separates one-off inventory and forex gains from guidance, which is a good sign. The prospectus document is only a navigation page, so there is no evidence on related-party transactions, auditor remarks, pledging or board independence; score held near the middle with low confidence."
+ },
+ "summary": "Prasol Chemicals is a recently listed (September 2026) Indian maker of acetone- and phosphorus-based specialty chemicals serving coatings, agrochemicals, lubricants, pharma, mining and personal care, with ~98,000 tpa capacity at Khopoli and Mahad and about 25-27% exports. FY27 is guided at Rs1,550-1,650cr revenue and Rs240-250cr EBITDA (excluding a Rs25cr Q1 inventory gain), with H1 growth of ~37% driven mostly by higher realisations and single-digit volume growth. A Rs250-300cr Phase 1 brownfield capex over 12-24 months plus a similar Phase 2 for new R&D products underpin a Rs2,800-3,000cr five-year aspiration, but margins remain exposed to acetone/crude volatility.",
+ "red_flags": [
+  "H1 FY27 growth and margins flattered by a Rs25cr inventory gain from the West Asia-driven petrochemical price spike; underlying growth is mostly price, with single-digit volume growth",
+  "Negative operating cash flow in H1 FY27 and net working capital rising from 63 to 76 days, with inventory days up substantially",
+  "Mahad greenfield plant had a troubled history including a temporary shutdown in FY24 and ~13% utilisation",
+  "Very short listed track record; the prospectus text provided is only a website navigation page, so related-party, auditor and pledging information could not be checked",
+  "Large Rs500-600cr two-phase capex may require additional debt"
+ ]
+}

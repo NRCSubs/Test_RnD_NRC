@@ -1,0 +1,62 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Operating Profit (PBIDT) 28,029.09 23,396.67 18,788.68 12,987.63 5,916.27",
+   "Profit/(Loss) after Tax (%) 10.62% 8.76% 8.24% 5.80% | 2.92%",
+   "Despite a dynamic global environment characterized by geopolitical uncertainties, supply chain disruptions and commodity price volatility"
+  ],
+  "reasoning": "The five-year table shows PBIDT margin rising steadily from ~5% in FY22 to ~14% in FY26 and PAT margin from 2.9% to 10.6% through polymer price cycles, which points to some pricing or mix strength. The documents give no discussion of price pass-through, and auto-OEM compounding is usually a cost-plus, price-negotiated business, so the score is moderate with low confidence."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "the commencement of commercial production at its newly established Bhiwadi facility in Rajasthan",
+   "A significant milestone was the commissioning of our Long Fibre Thermoplastic (LFT) compounding capability",
+   "Return on Capital Employed (%) 17.90% | 27.51% || 27.29% 27.80% || 10.77% |",
+   "Profit/(Loss) After Tax 18,525.85 15,285.52 12,252.25 8,141.03 3,063.34"
+  ],
+  "reasoning": "PAT has compounded from Rs31cr (FY22) to Rs185cr (FY26), and the Bhiwadi plant and LFT line were commissioned, but there is no guidance or concall to test delivery against promises. ROCE fell from ~27.5% to ~17.9% after a large equity raise left cash idle on the balance sheet (current ratio 4.06)."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "expanding automotive production and the accelerating transition towards electric mobility",
+   "The growing emphasis on sustainability, lightweighting, energy efficiency and circular economy principles is fundamentally reshaping material selection across industries.",
+   "We also continued to focus on localization of advanced engineering plastics and specialty compounds"
+  ],
+  "reasoning": "Rising plastic content per vehicle, lightweighting for EVs and localisation of engineering plastics are real structural drivers for Indian automotive compounders. The evidence is generic chairman's-letter language tied to the auto cycle, so the score is middling."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Sales: Domestic 187,005.51 1,63,157.26 | —-1,37,270.02 1,29,276.79 1,01,910.21",
+   "we continued to strengthen our market position and lay a strong foundation for future growth.",
+   "Kingfa Science & Technology (India) Limited continues to be a leading manufacturer of reinforced polypropylene compounds,"
+  ],
+  "reasoning": "Domestic sales grew ~15% in FY26 and ~16-19% a year over FY23-FY26, plausibly ahead of Indian auto volumes, and the company won supplier awards from Toyoda Gosei and DENSO. There are no share figures, customer-win details or industry comparisons, so the score stays neutral."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "the Board of Directors has decided not to recommend any",
+   "Share Capital 1,355.14 1,211.05 1,211.05 1,211.05 1,211.05",
+   "Mr. Nirnoy Sur resigned from the position of Company Secretary & Compliance Oﬀicer with eﬀect from March 31, 2025.",
+   "Mr. Wu Xiaohui (DIN: 06617977) resigned from the position of Non-Executive, Non-Independent Director with eﬀect from July"
+  ],
+  "reasoning": "This Chinese-parent-controlled subsidiary pays no dividend despite years of profits, and FY26 saw ~12% equity dilution in a large fund raise that pushed reserves to ~Rs1,386cr while ROCE fell. There was frequent churn in the MD/CEO, company secretary and directors. The documents do not cover related-party purchases or technology fees to the Kingfa Group, so confidence is low; no fraud was reported."
+ },
+ "summary": "Kingfa Science & Technology (India), a subsidiary of China's Kingfa Group, makes reinforced polypropylene compounds, thermoplastic elastomers and engineering plastics, mainly for automotive and consumer-durable OEMs. Revenue grew ~14% to about Rs2,000cr in FY26 with PAT up 21% to Rs185cr, a new Bhiwadi plant and an LFT line commissioned, and a large equity raise to fund expansion. The outlook rides on Indian auto production, lightweighting and localisation, but the documents are thin (no MD&A body or concalls), so judgement rests mostly on headline financials.",
+ "red_flags": [
+  "No dividend paid in any of the last five years despite rising profits and a cash-rich balance sheet",
+  "FY26 equity issuance raised share capital ~12% (1,211 to 1,355 lakhs) and diluted ROCE from ~27.5% to ~17.9%",
+  "Frequent changes in the MD/CEO, company secretary and non-independent directors over FY25-FY27",
+  "Controlled by a foreign parent; related-party purchases and technology dealings with the Kingfa Group are not visible in the documents provided",
+  "Disclosure is thin: no concall transcripts and an MD&A excerpt that is mostly statutory boilerplate"
+ ]
+}

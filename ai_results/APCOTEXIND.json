@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "prices if the raw material prices go up and we are also forced to sometimes reduce our prices ",
+   "So, obviously, ideally, we would want it closer to 15%. But we are quite happy with the 12% ",
+   "to have gross margins a little lower is we have also been more aggressive. But we are quite ",
+   "are multiple competitors or two, three competitors and there "
+  ],
+  "reasoning": "Raw-material moves are mostly passed through, but margins swing widely: H1 FY27 EBITDA of 17% included an exceptional Q1 when competitors shut, and Q2 fell back to ~12% with inventory losses and deliberately sharper pricing to protect volumes. Management describes several products as commoditised and nitrile latex as structurally oversupplied."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Abhiraj Choksey: As I mentioned earlier, our goal is about April ‘27. So, we are on track right now on April ‘27. ",
+   "SBR may get into subsequent ",
+   "Fortunately, we have been able to run our plant without one, even one day of shutdown ",
+   "The period marked our strongest ever half-yearly financial performance with record EBITDA, "
+  ],
+  "reasoning": "Management ran plants uninterrupted through the 2026 West Asia supply shock with dual-fuel and quick procurement, delivering a record H1 FY27, and the Rs210-220cr NBR expansion is on track for April 2027. The SBR latex plant is slipping by about a quarter, past nitrile-latex capacity came on stream at the bottom of the cycle, and the company gives little guidance to judge against."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "was created in COVID, we are still living with that. You are right. Some of the smaller capacities ",
+   "Even right now, we have no anti-dumping, nothing. And so we are quite comparative not only ",
+   "The one that has done really well for us is construction. That continues to grow. And when I ",
+   "So, we are gaining market share there as well. So, I would say both in India and this region "
+  ],
+  "reasoning": "Construction chemicals, paper and long-term rubber demand in India and MENA, plus European capacity exits, are supportive, and management expects about 10% annual volume growth. Against that, nitrile latex remains in post-COVID global oversupply, Chinese latex is entering Turkey and Egypt, and NBR anti-dumping duties were recommended but not notified."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Abhiraj Choksey: I mean, look, obviously, the market has to support. We have a high market share in India. We ",
+   "we are the only manufacturers of NBR. If we cannot sustain this plant, India will have no ",
+   "substitution from Europe. In a sense, European competition, which was supplying to Middle ",
+   "registered a growth of 48% year-on-year. This was supported by a 7% increase in sales volumes. "
+  ],
+  "reasoning": "Apcotex is India's sole NBR producer with high domestic share in synthetic latex, and says it is taking share in MENA from European suppliers and gained customers when competitors could not supply in early 2026. Volume growth is modest (7% in Q2 after a ~10% Q1 decline), and segment volumes are not disclosed, so share gains cannot be verified."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "The second reason is there are some pending litigations that were against the company and ",
+   "Further following an internal technical assessment, we revised the useful life of certain plant ",
+   "Additionally, an impairment assessment of turbine and related accessories at our Valia facility, ",
+   "positive with cash and investments exceeding borrowings by approximately INR 70 crores. Our "
+  ],
+  "reasoning": "The company is net cash with steady dividends, and its Q4 FY26 provisions (LTIP, litigation, impairment, shorter asset lives) were conservative and explained openly on the call. Points to watch: an undisclosed pending litigation, the refusal to disclose segment volumes, and the promoter-family management; there is no information on pledging or related parties."
+ },
+ "summary": "Apcotex Industries makes synthetic latex (SBR/VP/nitrile) and is India's only producer of nitrile butadiene rubber (NBR), serving construction, paper, carpets, tyres, textiles and gloves, with about a third of sales exported mainly to MENA and Asia. H1 FY27 was a record half (revenue +44%, EBITDA +121%) helped by competitor outages in Q1, before margins normalised to ~12% in Q2 on inventory losses and aggressive pricing. Growth depends on NBR and SBR expansions in 2027 (adding perhaps ~Rs600cr revenue) amid nitrile-latex overcapacity, unrealised anti-dumping protection and volatile petrochemical inputs.",
+ "red_flags": [
+  "Undisclosed pending litigation provided for in Q4 FY26, along with LTIP, impairment and asset-life revisions in the same quarter",
+  "Q1 FY27 margins (~22% EBITDA) were a one-off from competitor shutdowns; Q2 margin fell back to ~12% with ~1.5% inventory losses",
+  "NBR anti-dumping duty recommended by DGTR but not notified by the Finance Ministry, leaving the expansion exposed to imports",
+  "Persistent global overcapacity in nitrile latex; expansion decision deferred",
+  "Working capital elevated by high input prices (higher inventory and receivables)",
+  "Segment volumes not disclosed, limiting verification of performance"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "we always have the any material or commodity increase back-",
+   "to-back with the customer. That arrangement is there, which is pretty much standard in the",
+   "So, that leaves us with EBITDA of close to about INR910 million at 13.7%. Last quarter, we",
+   "our product, okay, so there is only so much that we can do. But there is an opportunity over the"
+  ],
+  "reasoning": "Metal costs are passed through back-to-back, which protects absolute spreads but is standard industry practice rather than pricing power; margin gains in H1 FY27 (EBITDA 13.7% vs 12%) came from operating leverage on 43% revenue growth. With roughly 60% of revenue from one OEM customer, bargaining power over conversion pricing is limited."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Like I mentioned, the capacity what we have put, what we anticipated, even though there was a",
+   "bit delay in realizing those capacity, now they are in place. We are still kind of fine-tuning",
+   "Our revenue from operations was INR6,625 million, which is up 28% quarter-over-quarter and 43% year-over-year.",
+   "There is a 5% overall growth in the revenue year-over-year. And when comparing --"
+  ],
+  "reasoning": "The Rs120cr capacity programme was self-funded and is enabling record H1 FY27 revenue and margin expansion, with the tandem and MS185 axles ramping as planned. But the capacity came later than expected, FY26 revenue grew only 5% with exceptional labour-settlement costs, the bus axle has been deferred, and the CFO role was interim for a long period."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "There is a large volume of vehicles which were sold between 2018 and 2020, which",
+   "I would say the GST 2.0 started the momentum. It carried forward with all of the positive",
+   "We are confident that overall the market would pan for this year +500, which is again a record",
+   "a little bit of a watch right now."
+  ],
+  "reasoning": "MHCV demand is at record levels on a fleet replacement cycle, GST cuts, infrastructure and a shift to higher-tonnage tractor-trailers that favours its heavy axles, with regulatory pre-buys expected until April. The CV industry is highly cyclical and management itself flags uncertainty beyond April 2027."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "This did not result in any drop in the market share of -- our share of business with the customer.",
+   "we'll be in line with the industry, barring those product lines where we are not present. As long",
+   "No. Our primary supply to Tata is only brakes right now, but there are cases when there are",
+   "On the export front, right now, the capacities have been stretched to even meet the domestic"
+  ],
+  "reasoning": "The company largely mirrors its main customer's MHCV volumes and has at times lagged OEM growth; there is no breakthrough with Tata Motors on axles and exports are flat. New products (MS185, tandem axle) keep it relevant in the shift to tractor-trailers, but evidence points to share maintenance rather than gains."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "So see, overall, see the technical fee is anywhere in the range between",
+   "4% to 4.5% depending on the mix of revenue that we have. So I think that's the broad percentage",
+   "It is based on the agreement, what we are having. I think we probably will not be able to disclose",
+   "Firstly, I would like to congratulate Mr. Raman on being appointed as full-"
+  ],
+  "reasoning": "A new arrangement under which the company pays its promoter-group partner Meritor HVS a technical fee of 4-4.5% of revenue is a large related-party outflow relative to a ~10-14% EBITDA margin, and management declined to disclose its full terms. Otherwise a debt-free, cash-generating JV with no visible pledging or auditor issues; the CFO post was interim until recently."
+ },
+ "summary": "Automotive Axles is a Kalyani-Meritor joint venture making rear drive axles and brakes for Indian medium and heavy commercial vehicles, with Ashok Leyland its dominant customer. After a weak FY26 (revenue +5%, EBITDA ~10.6% after exceptional costs), H1 FY27 revenue rose ~24% and Q2 by 43% with EBITDA margin up to 13.7% as a record MHCV replacement cycle met newly added capacity. The outlook is tied to the CV cycle, which management sees holding at least until April 2027, while the new 4-4.5% technical fee to Meritor caps margin upside.",
+ "red_flags": [
+  "Technical fee of 4-4.5% of revenue paid to promoter-group company Meritor HVS under a new sales agreement, with terms not fully disclosed",
+  "Heavy customer concentration: roughly 60% of revenue from Ashok Leyland",
+  "Revenue growth has at times lagged OEM industry growth, raising share-of-business questions from analysts",
+  "Highly cyclical MHCV demand; current record volumes are partly pre-buy driven ahead of regulatory changes",
+  "FY26 included exceptional labour-settlement costs and capacity additions arrived later than planned"
+ ]
+}

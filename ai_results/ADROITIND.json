@@ -1,0 +1,67 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "margin expanded to 29.3%, compared with 22% in FY26.",
+   "some products are manufactured by only a few companies",
+   "globally. Certain products may sell only around 200 units a year",
+   "but can deliver margins of approximately 50%."
+  ],
+  "reasoning": "A very wide catalogue (5,250+ part numbers) of low-volume aftermarket propeller-shaft parts made by few global suppliers supports high and rising margins (EBITDA ~29% in H1 FY27 vs 22% in FY26). There is no evidence on passing through steel costs or behaviour through an input-cost cycle, and only one quarter of listed disclosure, so confidence is low."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Machinery worth Rs. 50 million has been purchased and commissioned,",
+   "I would be pleased if we could exceed Rs. 180 crore in FY27.",
+   "Our current working capital cycle, including inventory, is",
+   "approximately 248-249 days."
+  ],
+  "reasoning": "Newly listed with no record of guidance versus delivery; capex to double machining capacity is said to be on track for Q4 FY27. FY26 consolidated income grew only ~5% and standalone fell, the FY27 aim of Rs180cr implies a sharp H2 step-up from Rs76.8cr in H1, and a ~248-day working-capital cycle weighs on cash conversion."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "A number of critical shafts are still imported into India. We see",
+   "opportunities arising from the Make in India initiative as customers look for domestically manufactured alternatives.",
+   "exports represented approximately 82.36% of revenue, with the",
+   "United States accounting for 59.56% of export sales."
+  ],
+  "reasoning": "Import substitution in high-torque industrial and defence shafts and India's Make in India push are positives but still tiny in revenue terms. The business is mainly a US-heavy aftermarket export business tied to truck and equipment cycles, with exposure to US trade policy, so the tailwind is moderate."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "adding approximately 13 new customers. At the same",
+   "time, 87.4% of our product sales came from repeat customers,",
+   "products have received acceptance from customers in several European",
+   "For H1 FY27, revenue increased 11% YoY to Rs. 767.87"
+  ],
+  "reasoning": "New customer additions, a new US distribution subsidiary and European product seeding point to expanding reach, and BEML/Volvo have reportedly asked for more capacity. But H1 FY27 revenue growth was only 11% with plants near full utilisation, there is no market-share data versus global peers like Dana or Neapco, and the 200-new-customer target is aspirational."
+ },
+ "governance": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "does not contain any qualifications, reservations, adverse remarks, or",
+   "2: Signet Industries | Group Co 700.00 Purchase",
+   "expansion and growth in the plastic and allied sectors. The expanded business scope includes",
+   "Offer for Sale by the Selling Shareholder, Mukesh Sangla HUF. The proposed IPO is subject to"
+  ],
+  "reasoning": "The audit report is clean, but shareholders were asked to approve up to Rs70cr a year of purchases from promoter group company Signet Industries (larger than standalone income of ~Rs50cr), alongside an object-clause change allowing a move into plastics, Signet's field, which raises risks of related-party dealings and diversification away from the core business. Other concerns are a promoter-HUF offer for sale in the IPO, frequent CFO and company secretary changes, and a ~248-day working-capital cycle."
+ },
+ "summary": "Adroit Industries is a small, recently listed Indian maker of forged propeller shafts, driveshaft assemblies and torque-transmission components (FY26 consolidated income ~Rs143cr), with ~82% of revenue from exports, mainly to the US aftermarket, through Canadian and US subsidiaries. H1 FY27 revenue grew 11% while EBITDA rose 48% to a 29% margin, and IPO-funded capex aims to double machining capacity by Q4 FY27 and expand forging by Q1 FY28, targeting ~Rs250cr revenue in FY28 and Rs475-500cr by FY31. Growth depends on new customers, industrial and defence shaft approvals and Europe, set against very high working capital, US concentration and related-party governance questions.",
+ "red_flags": [
+  "Material related-party approval for up to Rs70cr a year of purchases and Rs20cr of sales with promoter group company Signet Industries, larger than the standalone company's income",
+  "Memorandum of Association amended to allow entry into plastics and allied products, unrelated to the core driveshaft business and overlapping with the promoter group's plastics company",
+  "Working-capital cycle of about 248 days, expected to stay at 200-230 days",
+  "Heavy dependence on exports (82% of revenue), with the US accounting for ~60% of exports",
+  "Frequent turnover of CFO and company secretary during FY26-FY27; promoter HUF sold shares in the IPO",
+  "Standalone income and profit declined in FY26; most profit sits in the subsidiary with large intra-group sales and loans",
+  "Very short listed track record; the prospectus text provided is only a navigation page"
+ ]
+}

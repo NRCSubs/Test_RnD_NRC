@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "improved our price realization. Just Indian customer is actually paying a premium for an Indian",
+   "screw compressors with Demand=Match",
+   "whatever we had an issue in the first quarter, what was",
+   "But what happened in the second"
+  ],
+  "reasoning": "Demand=Match technology has lifted price realisation in India, tariff costs in the US were partly passed on, and consolidated net margin rose to 11% in FY26 with Q2 FY27 EBITDA margin up to 16.3%. Pass-through lags by a quarter in a capital-goods business, metal costs keep rising, the Vayu value brand carries lower gross margins, and part of the Q2 margin gain came from a one-off US tariff refund credited to material cost."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "So, I continue to maintain that we are on track for whatever we had guided.",
+   "we were to do close to 35% coverage of the geography by September",
+   "Return on capital employed 38.4% 35.6% 8%",
+   "Pattons is still a challenge, but it's slowly and"
+  ],
+  "reasoning": "FY26 revenue grew 13% (about 11% guided), ROCE improved to 38.4%, debt was repaid from internal cash, and the Vayu rollout and Europe/Australia turnaround timelines are being met so far. Long-running drags remain: US distribution acquisitions (Patton's) are still a challenge years after purchase, Rotair Italy turned loss-making, and management concedes the US distributor strategy is plateauing."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "And the third of course is the buoyancy in the Indian economy itself. The demand patterns",
+   "Ok, So, Europe is not going to be a short-term play, it's going to be a medium-term play. The economies",
+   "So, oil free is primarily driven by pharma, food processing, very specialized industry verticals that have",
+   "is Vayu, is our brand to take on the low-cost compressors that have come in from"
+  ],
+  "reasoning": "Compressed air is a utility used across all industries, so Indian manufacturing capex, energy-efficiency mandates and oil-free demand from pharma and food help. About half of revenue is overseas where Europe and Australia are weak, Middle East demand is disrupted by conflict, and low-cost Chinese imports pressure the Indian market."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "profitability. We grew market share across our segments.",
+   "Expanded market share in core segment.",
+   "the market in most of these countries is so low that even if the industrial activity is weak, there is",
+   "The initial launch has been outstanding, the order book and the sale has been far higher than what we had"
+  ],
+  "reasoning": "Management reports share gains across Indian segments and railways, India revenue accelerated sharply in H1 FY27 with Demand=Match lifting conversion rates, and new distributors were added in the US and Australia. Share figures are not quantified, Q2 growth included ~4% FX, and in some segments the stated priority is only to recover or maintain share."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "these charges are in line with our",
+   "overall transfer pricing arrangements, vetted with tax laws of both jurisdictions. So, but I will respond",
+   "They are booked as a credit into material cost.",
+   "Debt equity ratio*     0.2     0.3 -31%"
+  ],
+  "reasoning": "Conservative balance sheet, deleveraging, transparent explanation of one-offs (property sale gain, tariff refund) and no visible auditor or pledging issues. Analysts questioned royalties and market-development fees charged between parent and subsidiaries and sharp rises in IT and legal/professional expenses (~Rs120cr combined), and booking the tariff refund inside material cost flatters gross margin."
+ },
+ "summary": "Elgi Equipments is a global air-compressor maker (about 92% of revenue) with roughly half its sales outside India, mainly North America, Europe and Australia, plus automotive service equipment. FY26 consolidated revenue rose 13% to Rs3,951cr with net profit up 23%, and Q2 FY27 revenue grew 17% with EBITDA margin at 16.3%, led by India where Demand=Match and a new go-to-market push are winning share and the Vayu value brand targets Chinese imports. Management targets Rs6,615cr revenue and 18% EBITDA by FY31, with risks from rising metal costs, weak Europe/Australia and still-struggling US distribution acquisitions.",
+ "red_flags": [
+  "Q2 FY27 margins include a ~Rs40cr US tariff refund credited to material cost (50-60% recognised in the quarter), flattering gross margin",
+  "Royalties and market-development fees between the parent and subsidiaries drew analyst questions; management deferred a detailed reply",
+  "IT expenses doubled to ~Rs32cr standalone and consolidated legal and professional charges reached ~Rs78cr",
+  "Overseas acquisitions (Patton's in the US) remain a challenge and the Rotair Italy business turned loss-making after US tariffs",
+  "Standalone FY26 net profit fell slightly (Rs345cr vs Rs350cr) despite 13% revenue growth"
+ ]
+}

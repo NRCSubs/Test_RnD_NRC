@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "The gross margin remained healthy at 36.9%, in line with the corresponding quarter of the",
+   "price growth is about 14% and volume growth will be about 9%.",
+   "with V-Guard holding a dominant  ~40-45% market share.",
+   "So there was some market share loss in air coolers."
+  ],
+  "reasoning": "V-Guard passed through roughly 75-85% of an unprecedented 12-14% input-cost shock within a quarter while holding gross margin flat at 36.9% and still growing volumes ~9%, helped by its dominant stabiliser franchise and strong South India brand. Pricing power is weaker in commoditised wires (negligible volume growth), air coolers (share lost to slower-pricing rivals) and Sunflame, where price transmission lags."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "For the full year, we achieved a top line growth of 7% with almost all growth coming",
+   "See, we have always said we will grow by 15%. But obviously, this year, we have some price",
+   "Sunflame 250.23 4.2% 254.38 4.6% -1.6%",
+   "Debt equity ratio has improved compared to last year mainly due to repayment of term loan related to Sunflame acquisition in FY25."
+  ],
+  "reasoning": "The acquisition debt was repaid quickly, the company now holds net cash, and Q1 FY27 delivered 23.5% growth with a 10.5% EBITDA margin. But FY26 growth of 7% fell well short of the 15% medium-term target, Sunflame revenue has shrunk for two straight years since the acquisition, and EBITDA margins have stayed around 9% despite years of talk about reaching double digits."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "This solar rooftop market is",
+   "something where the government has put in a lot of incentives so that customers get a good",
+   "definitely, battery storage is going to",
+   "I think the competitive intensity is going to remain high in this category."
+  ],
+  "reasoning": "Government-subsidised rooftop solar, battery storage, housing and rising appliance penetration in non-South India are genuine demand drivers. But many categories are mature and weather-dependent (fans, coolers, stabilisers), and new entrants in wires are raising competitive intensity, so industry tailwinds are moderate."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "the revenues from the South market grew by 36.7% Y-o-Y,",
+   "while the non-South market grew by 12%.",
+   "Consumer Durables 1,615.88 27.1% 1,643.87 29.5% -1.7%",
+   "We should be in the top 4 in domestic wires."
+  ],
+  "reasoning": "V-Guard holds strong positions (stabilisers 40-45%, top 3 in water heaters, top 4 in domestic wires) and is gaining in inverters, batteries and solar. But consumer durables and Sunflame declined in FY26, air cooler share was lost in Q1 FY27, and growth in the non-South expansion markets has lagged the core South for four straight quarters, so there is no clear evidence of consistent share gains."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "Cash flow was strong with a net cash position at INR670 crores compared to",
+   "The dividend payout, for the year under review is ~21%.",
+   "Company continued with its ESOP plan and granted",
+   "As a matter of policy, we don't give out category-wise numbers."
+  ],
+  "reasoning": "Debt-free with net cash, a steady dividend, modest ESOP grants and clearly explained exceptional items (labour code provision) point to clean governance. The documents do not cover related-party transactions, auditor remarks or pledging, and disclosure is limited (no category numbers), so confidence is low."
+ },
+ "summary": "V-Guard Industries is a South India-rooted consumer electricals company (Rs5,966cr FY26 revenue) selling stabilisers, inverters/batteries, solar systems, wires, pumps, switchgear, fans, water heaters and kitchen appliances, plus the Sunflame kitchen brand acquired in 2023. After a weak FY26 (7% growth, ~8.8% EBITDA margin, Sunflame shrinking), Q1 FY27 rebounded with 23.5% growth (about 14% price, 9% volume) and a 10.5% EBITDA margin as the company passed on a sharp commodity shock. Management targets 15% long-term growth at 9-10% EBITDA margins, with rooftop solar, lighting and non-South expansion as growth levers against rising competition in wires.",
+ "red_flags": [
+  "Sunflame acquisition has underperformed: revenue fell 7.2% in FY25 and 1.6% in FY26, with margin recovery to pre-acquisition levels only targeted over three to five years",
+  "FY26 revenue growth of 7% was well below the stated 15% medium-term target; Electronics segment margin fell from 19.7% to 17.9%",
+  "Q1 FY27 growth was largely inflation-driven (about 14% price) and working capital benefited from one-off creditor terms",
+  "Employee and other costs have roughly doubled over five years without EBITDA margin expansion",
+  "Rising competition from new entrants in wires, the largest Electricals category"
+ ]
+}

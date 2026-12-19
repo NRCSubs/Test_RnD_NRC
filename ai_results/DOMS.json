@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "account of fall in gross margins by nearly 400 basis points due to sharp raw material inflation",
+   "So I'm saying inflation is about 15% with the consumption level of about 60%. So on consumption, the impact is around 9%.",
+   "more than 80% growth comes from volume-based growth and 20%-odd comes from realization",
+   "But what we've seen at DOMS is about 18 to 24 months. That is the outer limit from the start of the cycle."
+  ],
+  "reasoning": "Through the West Asia crude-linked inflation EBITDA margin fell from ~17.6% to ~12.3-12.4% as DOMS passed through only part of a ~15% input-cost rise, by choice, to protect volumes; its own record is that full pass-through takes 18-24 months. The MRP-led brand and pre-shock 17-18% margins show real but not immediate pricing power."
+ },
+ "management_execution": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "Our revenue for the year grew by 21.6%, surpassing our full year guidance.",
+   "we have maintained our working capital cycle within the guided range of 55 to 60",
+   "We are pleased to share that we have successfully commissioned the first building at our new 50-acre manufacturing facility",
+   "Our targeted EBITDA margin range continues to be 16% to 17%. However, we will evaluate -- we have to be patient for a couple of quarters."
+  ],
+  "reasoning": "FY26 revenue beat guidance, H1 FY27 growth (18.4%) is tracking the 18-20% guide, working capital stayed in the guided band and the first greenfield building was commissioned roughly on the stated Q2 FY27 timeline, with Reynolds integration completed in a few months. Offsets: margins are well below the 16-17% target with no recovery date, and net debt has roughly doubled to ~Rs200cr as capex runs ahead of cash flow."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "the demand scenario in the domestic market continues to remain buoyant and was a key contributor to growth",
+   "The currency fluctuation probably has made imports slightly expensive.",
+   "Historically, we've seen that when there have been uncertain times, it has more impacted the unorganized players and importers rather than branded large companies.",
+   "Export growth was flattish during the quarter, primarily due to the global disruptions and elevated logistics challenges"
+  ],
+  "reasoning": "Steady domestic demand for scholastic and office stationery, formalisation away from unorganised players and a weaker rupee against the RMB help branded players. But this is a mature, low-growth category with no specific policy driver, and crude-linked inflation, US tariffs and Bangladesh disruption are current headwinds."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "be especially in the pencil segment upwards of about 35%. And with the new capacities coming in, we'll be close to about 45% of the market share.",
+   "But in a very short period of time, we've been able to increase our volume-based growth significantly.",
+   "the company has chosen to remain focused on volume-led growth and market share expansion over near-term margin consideration",
+   "We typically don't evaluate or measure the market share or the size of the market number"
+  ],
+  "reasoning": "Revenue growth of ~18-22% with over 80% from volume in a slow-growing category, a late but fast-scaling pens business, and the Reynolds brand acquisition all point to share gains, especially from unorganised players. The share figures are management estimates; it says it does not track market reports, so confidence is medium."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "the Board comprised of 16 (sixteen) Directors, consisting of 01 (one) Managing Director, 04 (four) Whole-time Directors, 03 (three) Non-Executive Non-Independent Directors and 08 (eight) Non-Executive Independent Directors.",
+   "the Company allotted 1,100 Equity Shares of face value ₹ 10 each pursuant to the exercise of options",
+   "So yes, exports to FILA were a little lower than expected in the last year.",
+   "This is going to be the vehicle in which eventually Seven SpA will participate and eventually will become a 50% partner."
+  ],
+  "reasoning": "The excerpts show negligible dilution (only ESOP allotments), more independent directors and candid disclosure; they say nothing about auditor remarks or pledging. Related-party dealings with promoter FILA (inter-company exports, distribution, and a 50:50 JV with FILA-controlled Seven SpA) need watching, and the board is large and promoter-family heavy."
+ },
+ "summary": "DOMS Industries is India's leading branded maker of scholastic stationery and art materials (pencils, pens, office supplies, paper stationery), with a baby-hygiene subsidiary (Uniclan) and FILA as co-promoter. It grew revenue 21.6% in FY26 and ~18% in H1 FY27, driven by volume and capacity additions, and is commissioning a 50-acre greenfield plant and relaunching the acquired Reynolds pen brand. The near-term outlook is clouded by crude-linked raw-material inflation that cut EBITDA margins to ~12% from ~17%, debt-funded capex and slower free cash flow, though management expects to recover margins over 18-24 months while gaining share.",
+ "red_flags": [
+  "EBITDA margin compressed from ~17.6% to ~12.3% in Q1-Q2 FY27, with management unwilling to commit to a recovery timeline",
+  "Debt roughly doubled to ~Rs200cr after IPO funds were used up, and further borrowing of Rs100-120cr is expected as free cash flow weakens",
+  "Related-party exposure to promoter FILA Group: inter-company exports and a 50:50 JV with FILA-owned Seven SpA",
+  "Rs10.4cr exceptional flood loss in Q2 FY27 depends on insurance recovery",
+  "Reynolds acquisition adds employee costs before revenue; the brand's Rs150cr pre-acquisition revenue run-rate has no committed timeline to restore"
+ ]
+}

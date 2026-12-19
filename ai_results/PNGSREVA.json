@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Only for the Q2 with the gross margin of 31.1% compared to 24.2% in Q2 of FY26, again, only",
+   "So, in H2, there are very remote chances that there will be any inventory gain or such. So, in H2,",
+   "Amit Modak: If it is bought from my store, I buy back at 90%.",
+   "of the fast-moving kind of the pricing items. And that is helping us that sales growth is coming"
+  ],
+  "reasoning": "Gross margin expanded sharply (H1 FY27 33.2% vs 26.7%) and natural-diamond positioning with a 90% buyback gives some brand and trust premium over lab-grown. But management concedes roughly 20 points of growth and part of the margin came from gold price appreciation and inventory gains, designs are generic across the industry, and EBITDA margin is guided to dip ~200bp as EBOs ramp."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "We are expected to complete 15 EBOs in 24 months period. So right now, we have completed",
+   "but yes we are there to complete it before the schedule. We will not take entire 18 months, which",
+   "Even after excluding other income, PAT continues to remain in line with",
+   "said that we want to under-promise and over-perform. So this is what I think that -- there is no"
+  ],
+  "reasoning": "Since the IPO the company has run ahead of its EBO rollout plan (6 of 15 in about a year), H1 FY27 revenue ex-gold-scrap grew ~76% and EBITDA doubled, and management has been conservative and candid on headwinds (drought, gold correction, EBO drag). The listed track record is only three earnings calls, so confidence is limited."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "and more and more shift of the customer from the plain gold jewellery to the studded Jewellery",
+   "India's natural diamond market is large, growing, and structurally shifting toward organised branded",
+   "plus Maharashtra is under drought condition, and we are mainly operating in Maharashtra. So",
+   "Amit Modak: FY28 is far away. Right now, gold prices have corrected by 25%."
+  ],
+  "reasoning": "Shift from plain gold to studded jewellery and from unorganised to branded retail is a durable structural driver, and lab-grown diamonds affect only the ~4-5% solitaire book. Near-term support from gold price inflation is reversing and the business is concentrated in drought-hit Maharashtra."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Amit Modak: We expect at least 35% to 40% SSG growth.",
+   "the SSG kind of the thing, the last year we have seen SSG of around 40% in",
+   "EBOs. Right now, whatever you are looking, it is a 95-plus percent is from the SIS.",
+   "Y-o-Y volume growth is almost near to 30%. It is 28% something on the diamond stone"
+  ],
+  "reasoning": "~28% diamond volume growth and ~40% same-store growth are well ahead of the jewellery industry, but no market-share figures are given and over 95% of sales come from shop-in-shops inside the promoter group's own PNG stores, so growth partly reflects captive footfall rather than proven independent share gains."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "Store economics for SIS is that all infrastructure is provided by P.N. Gadgil who are having",
+   "rupee sale, we are paying them the 4% of the sale which is happening there on a vanilla basis.",
+   "promoters of all three group entities: the unlisted parent company P N Gadgil & Sons, and both",
+   "There are no qualifications/ observations/ remarks in the Secretarial Audit Report for"
+  ],
+  "reasoning": "No adverse audit remarks are visible and related-party transactions are stated to be at arm's length, but the business is structurally dependent on the promoter's unlisted parent, which hosts 95%+ of sales and earns a ~4% sales commission, with sister listed company Gargi in the same group. The CEO and a non-executive director are father and son, and some IPO money was moved to repay loans, so the score is held in the middle."
+ },
+ "summary": "PNGS Reva Diamond Jewellery is a recently listed natural-diamond studded jewellery retailer from the P N Gadgil group, selling mainly through 34 shop-in-shops in the parent's PNG stores in Maharashtra and now opening exclusive brand outlets with IPO money. FY26 revenue was Rs439cr with ~21.6% EBITDA margin, and H1 FY27 jewellery revenue rose ~76% with EBITDA margin of 26.3%, helped partly by gold price gains. The outlook depends on whether standalone EBOs, which take 15-18 months to contribute, can replicate shop-in-shop economics outside the parent's footfall, against a gold price correction and weak Maharashtra demand.",
+ "red_flags": [
+  "Over 95% of revenue comes from shop-in-shops inside promoter-group parent P N Gadgil & Sons stores, which earn a ~4% commission on sales (related-party dependence)",
+  "Part of FY26-H1 FY27 growth and margin came from gold price appreciation and inventory gains that management says will not recur in H2",
+  "Short listed track record (third earnings call) and FY25 comparatives are restated figures",
+  "EBO rollout is expected to dilute EBITDA margin by ~200bp, and stores take 15-18 months to contribute meaningfully",
+  "Geographic concentration in Maharashtra, which management says is 85%+ under drought"
+ ]
+}

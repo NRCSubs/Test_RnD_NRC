@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Rama Kirloskar: Yes, it is essentially the product mix that has changed and the price rise that has been done. ",
+   "Rama Kirloskar: 10% approximately. ",
+   "products is far less than anyone else. And therefore, we do get premiums for our orders even ",
+   "distribution network that we have, we are able to pass on price rises whenever required. "
+  ],
+  "reasoning": "About 10% price increases since January were taken and standalone EBITDA margin rose to 13.7% in Q1 FY27, and management says efficient products earn premiums over multinationals. Consolidated margins remain volatile (falling to ~11.8% in Q1 FY27) because of the UK services mix, and much project business is tendered."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "Sanjay Kirloskar: I have been saying that for the last few years that we will show double-digit growth. ",
+   "progress has jumped from 180 to 241. Advances to suppliers have jumped from Rs.32 crores to ",
+   "on-year basis. For the full year, the revenue was Rs.28.281 billion, reflecting a degrowth of 3% ",
+   "we were improving our foundries. And that exercise is complete. But what has happened was "
+  ],
+  "reasoning": "The repeated double-digit growth aspiration was missed in FY26 (domestic revenue down 3%, consolidated up ~1%) because of foundry upgrade and SAP disruptions, and Q1 FY27 still showed inventory build-up and withheld dispatches. SPP UK and Rodelta have repeatedly been promised to recover; consolidated growth resumed at 13% in Q1 FY27 but EBITDA grew only 2%."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "already close to about Rs.70 crores in the first quarter, and we expect some more orders, in the ",
+   "fired as well as nuclear, which is showing good promise. And water and irrigation, again, is also ",
+   "SPP USA continues to witness encouraging traction in data centers, fire and HVAC projects. ",
+   "currently 2,000 data centers that have received planning permission which includes power and "
+  ],
+  "reasoning": "Demand drivers are broad: thermal and nuclear power pumps, water and irrigation, urbanisation, oil and gas retail, and US hyperscale data centers. Offsets are European de-industrialisation hurting UK service work and the lumpiness of government-funded water schemes."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "water utilities, we have 85% market share in the water business. And one of the reasons for that ",
+   "of addressing this challenge. We also have the highest market share because of the quality and ",
+   "signing a further framework, a multinational framework contract with a major U.S. operator of ",
+   "was just up by 4%. And in standalone, it was up just by 3%. So, if you can throw some light on "
+  ],
+  "reasoning": "There are leadership claims (highest domestic share, 85% of UK water utilities) and new wins: nuclear primary-circuit pumps, the United Utilities framework and a likely global data-center framework. But domestic revenue declined in FY26 and order intake grew only 4% in Q1 FY27, so there is no quantified evidence of gaining share."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "a. Purchases (Purchases with related parties/Total Purchases) 25.42 21.65",
+   "Sanjay Kirloskar: Yes. So KPML, many times we've had questions as to why we have so many subsidiaries. And ",
+   "Actually, it is a wrong print. Actually the order b"
+  ],
+  "reasoning": "About a quarter of purchases are from related parties (captive foundry, motor and JV entities), and the many subsidiaries include loss-makers (TKSL, Rodelta). Management is promoter-family-led and disclosures needed corrections during calls. No adverse auditor remarks, pledging or dilution are visible in the documents."
+ },
+ "summary": "Kirloskar Brothers is India's leading centrifugal pump maker, with project, industrial, agri and small-pump businesses plus overseas subsidiaries (SPP UK/USA, Netherlands, Thailand, South Africa). FY26 was weak (domestic revenue down 3%, UK services hit by high energy prices, foundry/SAP disruptions), though Q1 FY27 revenue rose 13% with standalone margin improvement after ~10% price hikes. The outlook rests on nuclear and thermal power pumps, water infrastructure and US data-center packages, against a record of missing growth aspirations and weak overseas subsidiaries.",
+ "red_flags": [
+  "Repeated double-digit growth aspiration missed; FY26 domestic revenue fell 3% and consolidated grew ~1%",
+  "Inventory and WIP build-up (WIP Rs180cr to Rs241cr, supplier advances Rs32cr to Rs91cr) with dispatches held back",
+  "SPP UK EBITDA fell from Rs95cr to Rs58cr and Rodelta losses widened; recovery has been repeatedly deferred",
+  "Related-party purchases at ~25% of total purchases; loss-making subsidiary TKSL merged into KPML, diluting its margins",
+  "Data errors corrected after calls (order-intake growth misstated as 14.9% instead of 5.4%; a 'wrong print' in order book)",
+  "One-time Rs25.8cr labour code charge in Q4 FY26"
+ ]
+}

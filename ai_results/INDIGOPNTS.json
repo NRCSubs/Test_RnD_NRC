@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "our company has consistently recorded the highest gross",
+   "margin in the industry in every quarter during the last five years without exception.",
+   "So I don't think the rest of the players have the option to implement price hikes or implement",
+   "Discount as % of revenue from operations 14.22 17. 39 21. 78 24.26 27.55"
+  ],
+  "reasoning": "Industry-leading gross margins (~46-47%) from differentiated products show real premium positioning, and paint demand is price-inelastic so industry hikes stick. But the company is openly a price-taker behind the industry leader, trade discounts have nearly doubled from 14% to 27.6% of revenue over four years, and Q2 FY27 gross margin fell 660bp when raw material costs spiked."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "We largely expect that our EBITDA",
+   "margins will remain unchanged. However, the overall focus will remain on achieving high top",
+   "our EBITDA margins fell from 15.3% a year ago to 8.9% this quarter.",
+   "ROCE (%) 18.42 20.90 22.67 18 .95 17. 89"
+  ],
+  "reasoning": "Management is candid and delivered FY26 margin expansion, but growth was only 4.8% in FY26, the May 2026 expectation of steady EBITDA margins was missed sharply in Q2, the Jodhpur water-based plant slipped from June trials to full production in December, and consolidated ROCE has fallen from 22.7% to 17.9% after the capex cycle. The new aggressive growth push is not yet showing industry-beating results."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Following a prolonged",
+   "period of subdued demand and intense competition, industry",
+   "New market entrants, capacity expansion by established players",
+   "and aggressive market share strategies continue to increase"
+  ],
+  "reasoning": "Decorative paint demand recovered from late 2025 after two weak years, with housing, renovation, premiumisation and Tier 2-4 penetration as durable drivers and low price elasticity. Offsetting this, heavy new capacity and new entrants are intensifying competition, and crude-linked raw material volatility from the West Asia conflict hurts margins."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "The top line growth may appear to be in",
+   "line with industry performance and not an industry beating performance as we were hoping for.",
+   "Active Dealers 16,496 18,105 18,371 19,352",
+   "we have grown faster than the industry, sometimes"
+  ],
+  "reasoning": "The dealer and tinting network keeps expanding and Apple Chemie (waterproofing) is growing 30%+, but core paint growth of 4.8% in FY26 and ~14-16% in H1 FY27 was roughly in line with the industry, and the industry leader is regaining lost ground. The stated 1.5-2x-industry goal is not yet being met."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "Debt-equity ratio (times) 0 0 0.003 0 0",
+   "the Board has proposed a dividend of INR5 per share for FY '26, which is a 43%",
+   "PAT after excluding the exceptional gratuity provision of INR5.85 crores in Q3 relating to the",
+   "Now let me start with an honest summary. Our top line continued to grow well through"
+  ],
+  "reasoning": "Debt-free balance sheet, rising dividend, a clearly explained one-off (Labour Code gratuity provision) and frank disclosure of a weak quarter point to clean governance. The MD&A excerpts do not cover related-party transactions, auditor remarks or pledging, so confidence is low."
+ },
+ "summary": "Indigo Paints is a mid-sized Indian decorative paints maker (Rs1,405cr consolidated FY26 revenue) known for differentiated products, industry-leading gross margins and a Tier 2-4 distribution focus, with a 51% waterproofing/construction chemicals subsidiary, Apple Chemie. After a slow FY26 (4.8% growth, 18.1% EBITDA margin), it has deliberately shifted to chasing faster top-line growth with higher trade and influencer spend, but H1 FY27 growth was only in line with the industry and Q2 margins collapsed to 8.9% on high-cost inventory. With the Jodhpur capacity complete and no major capex expected until FY29, the outlook depends on whether the growth push wins share without permanently eroding margins in an increasingly competitive industry.",
+ "red_flags": [
+  "Trade discounts have risen from 14.2% to 27.6% of revenue between FY22 and FY26, suggesting growing reliance on channel incentives",
+  "Q2 FY27 EBITDA margin fell to 8.9% from 15.3%, contradicting the May 2026 expectation of broadly unchanged EBITDA margins",
+  "Consolidated ROCE declined from 22.7% (FY24) to 17.9% (FY26) and RoNW from 16.5% to 12.8% after the capex cycle",
+  "Management explicitly willing to sacrifice 2-2.5pp of gross margin for growth amid intensifying competition from new entrants",
+  "Jodhpur water-based plant commissioning slipped by about six months"
+ ]
+}

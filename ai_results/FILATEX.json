@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "When prices fall, they defer purchases in",
+   "anticipation of further declines. Falling prices put greater pressure on manufacturers as selling",
+   "It is mainly because of price only. Rather, there is a decline on year-to-year by 8% and",
+   "Softening PTA import prices would partially mitigate margin pressures arising from yarn"
+  ],
+  "reasoning": "Polyester filament yarn is a commodity whose prices track crude-linked PTA/MEG; revenue growth in H1 FY27 came from price pass-through while volumes fell 8% YoY, and the company competes with Chinese yarn imports. EBITDA per kg improved to Rs9.79 but margins remain single-digit, and management itself avoids margin percentages; only the unproven recycled-chip business may command a premium."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "our EBITDA grew by 34.47% to ` 34,652 Lakhs from ` 25,770",
+   "about ` 235 crores and the expected date of commissioning",
+   "I'd like to be transparent that some of our timelines",
+   "have moved by a few weeks compared with what I had shared in our last call."
+  ],
+  "reasoning": "FY26 showed solid improvement (EBITDA +34%, ROCE up from 12.5% to 14.9%) with low leverage, and the Rs690cr capex programme is nearly done. But almost every project slipped: Dahej brownfield and steam distribution from September to late November/December 2026, Ecosis from October to December, and the Torrent renewable power from mid-2026 to January 2027, cutting FY27 brownfield revenue; management was at least candid about it."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "The India-U.K. trade agreement came into force on 15th July 2026, providing duty-free access for",
+   "When these 2 plants are operational, then the shortage in India will virtually",
+   "the targets for using a certain amount of T2T polyester content in apparel",
+   "now the government has recognized the importance of MMF."
+  ],
+  "reasoning": "India's textile chain benefits from new FTAs (UK, New Zealand, pending EU), a favourable US tariff gap versus China, government focus on man-made fibre and new domestic PTA capacity that should cut raw material costs. Textile-to-textile recycling has a regulatory push from EU EPR rules and brand targets. Offsets are Chinese yarn imports, crude volatility and the fact that FTA benefits take time to reach yarn demand."
+ },
+ "market_share_gain": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "Sales volumes were 8.3%",
+   "lower year-on-year at 92,998 metric tons compared to 1,01,390 metric tons in Q2 FY '26.",
+   "The sales stood at 3,88,813 MT a slight",
+   "H&M, a leading brand after extensive trials have already cleared us on their approved vendor"
+  ],
+  "reasoning": "Core yarn volumes were flat in FY26 and down 8% YoY in Q2 FY27, with production cut at times, so there is no evidence of share gains in the main business. Ecosis has won approvals from H&M, Decathlon, A&E and IKEA, but committed volumes are only 7,000-8,000 tonnes against 27,000 tonnes capacity and the plant was not yet producing commercially."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Debt Equity Ratio Times 0.08 0.09 -11.11%",
+   "recommended final dividend of ` 0.30 (Thirty Paisa) per equity",
+   "term, we keep it unhedged because over a long-term period, hedging doesn't help you. Like now,",
+   "MR. VEDANSH BHAGERIA – DIRECTOR – ECOSIS"
+  ],
+  "reasoning": "Leverage is low and project funding is through internal accruals and ECBs, with no equity dilution visible. Concerns include unhedged long-term foreign currency loans, a token dividend, a promoter-family-run new subsidiary, and some evasiveness on borrowing figures in the call; related-party and auditor details are not in the documents, so confidence is low."
+ },
+ "summary": "Filatex India is a large Indian maker of polyester filament yarn (POY, FDY, DTY) at Dahej and Dadra, a commodity business with ~390,000 tonnes annual sales and thin single-digit margins tied to crude-linked raw material spreads. FY26 profits rose ~35% on better spreads, and a Rs690cr capex programme (55,000 tpa brownfield yarn, steam sales, renewable power, and the Rs300cr Ecosis textile-to-textile chemical recycling plant) is being commissioned in late 2026 after several months of delays. The outlook rests on Ecosis ramping up with global brands, steam and power savings lifting EBITDA by FY28, and FTA- and PTA-capacity-led improvement in Indian polyester demand and costs.",
+ "red_flags": [
+  "Repeated slippage across capex projects: brownfield and steam distribution moved from September 2026 to late November/December, Ecosis from October to December, and renewable power from mid-2026 to January 2027",
+  "Core yarn volumes declining (down 8.3% YoY in Q2 FY27) with revenue growth driven by price",
+  "Ecosis is a first-of-its-kind greenfield technology plant with committed volumes of only 7,000-8,000 tonnes against 27,000 tonnes capacity, yet management is already talking of 150,000-tonne plants in India and Vietnam",
+  "Long-term ECB borrowings (about Rs230cr) are kept unhedged",
+  "Commodity exposure to Chinese yarn imports and crude/PTA price swings"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Every order, the price is fixed, there is no pass-on. However, as soon as we receive the order,",
+   "No, the orders which we have, we are unable to pass. The future orders, of course, what we are",
+   "Otherwise, this 35% sort of thing can be taken as a norm over a longer period.",
+   "improved product mix with higher value-added products ensured that there was no negative"
+  ],
+  "reasoning": "Specialised stainless, nickel-alloy and nuclear/aerospace tubes with customer approvals support a ~34-35% gross margin that held even when FY26 volumes fell, and raw material is locked on order receipt. Orders are fixed-price with no pass-through of freight, gas or logistics inflation, competition in thermal-power tubes has intensified, and standalone EBITDA margin has slipped to ~12.6%."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "on a stand-alone basis, anywhere between",
+   "Yeah, about INR4,000 crores-INR4,200 crores. That is, we still continue to hold that.",
+   "INR4,494 crores compared to INR5,186 crores in FY '25. At the consolidated level, the strong",
+   "FY 2026 was the first full year of operations for RFSS, during which it achieved a revenue of"
+  ],
+  "reasoning": "Subsidiaries beat guidance (RFSS did Rs390cr in FY26 vs a Rs350cr+ target) and Spiral Mill-3 and the Odisha coating plant were commissioned, with a debt-free standalone balance sheet. But consolidated FY26 revenue fell 13%, the standalone FY27 revenue budget of Rs4,800-5,000cr given in May 2026 was presented as Rs4,000-4,200cr by November without acknowledging a cut, Ravi Technoforge guidance was lowered, and H1 FY27 operating cash flow was negative."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "If we see stainless steel, it is thermal power projects, even oil and gas globally, like LNG",
+   "Because a lot of thermal power plants are being",
+   "Water still not, like, I would say it has improved. We are seeing some demand, but no real",
+   "historically for last nine months or say 12 months, we have been struggling with the demand"
+  ],
+  "reasoning": "Thermal power, US LNG and data centres, nuclear, fertiliser and aerospace plus China+1 shifts in bearing rings give multi-year demand for stainless and specialty tubes, and the order book rose ~30% QoQ to Rs2,600cr+. Carbon-steel line pipe and water demand has been weak for over a year as state finances tighten, and 50% US tariffs and freight disruption weigh on exports."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "we have received approval to supply stainless steel seamless U-tubes for",
+   "We have also entered into a global supply frame",
+   "RFSS has secured a new export order worth approximately INR2,700 crores,",
+   "route also, yes, the intensity of competition is higher. However, the demand also is quite"
+  ],
+  "reasoning": "New approvals and orders in fertiliser U-tubes, nuclear steam-generator development, an aerospace frame agreement and a large RFSS spooling export order show entry into higher-value niches. No share figures are given, core standalone volumes fell in FY26, and competition from players using other process routes is rising."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "Our standalone",
+   "business continues to remain debt-free, and the order book has increased to over INR2,600",
+   "Ratnamani's standalone credit rating has been upgraded to CRISIL AA+/Stable.",
+   "We have acquired the remaining 40% equity stake in our Switzerland-based entity, Ratnamani"
+  ],
+  "reasoning": "Debt-free standalone business, rating upgrades, regular dividends and no visible auditor remarks, pledging or dilution in the documents. Points to watch are the inconsistent framing of FY27 guidance, working-capital build-up and the reporting of US tariffs and freight as revenue grossed up in DDP orders, which inflates revenue and order book."
+ },
+ "summary": "Ratnamani Metals & Tubes makes stainless steel seamless and welded tubes, carbon-steel line pipes and, through subsidiaries, bearing rings (Ravi Technoforge) and pipe spools (RFSS) for oil and gas, power, nuclear, fertiliser and water. After a weak FY26 in which consolidated revenue fell 13% on poor carbon-steel and water demand, Q2 FY27 revenue rose 13% with the order book up ~30% to Rs2,600cr+ and RFSS's order book above Rs3,000cr after a Rs2,700cr export win. Margins remain under pressure from fixed-price orders, freight and US tariffs, and management expects a return to 15%+ EBITDA only next year as utilisation improves.",
+ "red_flags": [
+  "Standalone FY27 revenue budget given as Rs4,800-5,000cr in May 2026 but as Rs4,000-4,200cr in November 2026, described as being held",
+  "Consolidated FY26 revenue fell 13% to Rs4,494cr from Rs5,186cr",
+  "Negative operating cash flow in H1 FY27 with inventory and receivables building up",
+  "Fixed-price orders with no escalation clauses for freight, gas and logistics costs; margins compressed",
+  "US DDP export orders gross up 50% tariff and freight into revenue and order book, flattering headline growth",
+  "RFSS EBITDA margin of ~55% is guided to normalise to 25-30% over the long term"
+ ]
+}

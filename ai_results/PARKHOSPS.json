@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "Government insurance schemes contribute approximately 76% of our revenue in the quarter",
+   "So in case of ECHS, I believe, the discount required for a hospital to provide is almost 30%.",
+   "this has been in this quarter, not a pass-through to us, we have taken a hit on account of this.",
+   "We believe that the largest beneficiary was going to be Park, which has turned out to be correct."
+  ],
+  "reasoning": "About three-quarters of revenue comes at administered CGHS/ECHS/ESI rates with large discounts. Park depends on government rate revisions (the 2025 CGHS hike) rather than setting its own prices, and could not pass on cost increases in Q2 FY27, when gross margin fell sharply. ARPOB is rising ~12-13%, but mostly from case mix and the CGHS hike."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "we added 610 beds during FY’26, signifying over 20% growth in bed capacity in a single year",
+   "So, we will remain steady on the EBITDA margin of 26%-27% in the current year also.",
+   "For H1 FY27, operating EBITDA rose 5% year-on-year to INR228 crores, a margin of 23%.",
+   "As of 30 September 2026, our term debt, excluding lease liabilities, stood at INR178 crores"
+  ],
+  "reasoning": "Bed additions and acquisitions are being delivered roughly on plan with low capex per bed (Rs33-37 lakh), and revenue growth of ~22% is tracking the ~24% guide. But the August guidance of a 26-27% EBITDA margin for FY27 was undercut within a quarter (Q2 19.9%, H1 23%, EBITDA +5%). Explanations for the cost jump, the deferred-tax swing and receivables were partly deferred."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "we find that the effective rate hike applied to revenue is around 6%",
+   "there is a lot of patients which come from North India, J&K, Himachal, Uttarakhand, upper side of Uttar Pradesh and all that, who travel to Delhi",
+   "Our case mix continues to shift towards high-end tertiary and quaternary care."
+  ],
+  "reasoning": "Under-penetrated tertiary care in tier-2 North Indian cities, government insurance expansion (Ayushman Bharat, CGHS/ECHS) and the 2025 CGHS rate revision give durable demand. The dependence on government payers also exposes Park to policy and payment-delay risk."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Park Hospital stands as the largest private hospital chain in Haryana, and North India's second-largest private chain hospital.",
+   "IPD volume for the quarter stood at 31,000 patients a growth of 31% year-on-year, while OPD came in at 259,000 patients, up by 29% year-on-year.",
+   "this will make Park Medi World the largest private healthcare service provider in the Tri-City region."
+  ],
+  "reasoning": "Patient volumes are growing ~23-31% and the chain is entering new clusters (Agra, Panchkula, Rudrapur, Tri-City) to become the largest provider locally. Much of this growth comes from added beds and acquisitions rather than measured share gains, and network occupancy fell from 68% to 56%."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "currently, we are at 160 days",
+   "currently, we are at 13.5% as compared to 11% in the same period last year.",
+   "Because what I can see the tax rate has doubled primarily because of the deferred tax reversal in this quarter",
+   "Vivek, this also, you have to allow us to separate the -- explain separately."
+  ],
+  "reasoning": "The company listed in December 2025 and the 'DRHP' document provided is only an empty SEBI listing page, so there is no related-party, litigation or pledge disclosure to assess. Concall flags: receivable days rising to 160, rising claim disallowances (13.5%), a deferred-tax swing left unexplained on the call, and a family-run management team. Debt is low and the IPO raised net worth."
+ },
+ "summary": "Park Medi World runs a chain of about 17 multi-specialty hospitals (4,290 beds) in Haryana, Delhi NCR, Punjab, Rajasthan and Uttar Pradesh. Its affordable care model is about 75% funded by government schemes (CGHS/ECHS/ESI/Ayushman). H1 FY27 revenue rose 22% to Rs987cr on fast bed additions and the CGHS rate hike, but EBITDA grew only 5% because new hospitals were loss-making, costs rose and occupancy fell to 56%. Management targets ~Rs2,050cr FY27 revenue and 6,590 beds by December 2028 at low capex per bed. The main risks are margin execution, government receivables and dependence on administered rates.",
+ "red_flags": [
+  "EBITDA margin guidance of 26-27% for FY27 already broken: Q2 FY27 margin 19.9%, H1 23%, H1 EBITDA up only 5%",
+  "Receivable days rose to ~160 at September 2026; ~76% of revenue comes from government schemes with slow payment",
+  "Claim disallowances rose to 13.5% from 11%",
+  "Sharp, partly unexplained jump in material and consumable costs; deferred-tax reversal doubled the tax rate and management deferred the explanation",
+  "Network occupancy fell to 56% from 68% as 1,040+ beds were added; aggressive expansion to 6,590 beds risks further dilution",
+  "Pricing is set by government rate cards (CGHS/ECHS discounts ~30%), limiting pricing power",
+  "Recently listed (Dec 2025); no governance disclosures in the documents provided"
+ ]
+}
