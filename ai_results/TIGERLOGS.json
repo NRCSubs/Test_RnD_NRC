@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "primarily because ours is a cost-plus model, and the freight in this quarter has been ",
+   "revenue, is a direct indicator of whatever other freight that is prevailing in the ",
+   "o f m o d eratio n  in  p ro ﬁtab ility m arg in s an d  an  in crease in  w o rkin g  cap ital in ten sity, p articu larly d u e to  ",
+   "Harpreet Singh Malhotra: No, I do not want to speculate on these things that there will be two digit numbers. I would "
+  ],
+  "reasoning": "An asset-light freight forwarder on a cost-plus model with mid-single-digit EBITDA margins (~6%) and revenue that simply tracks market freight rates; FY26 PAT fell ~20% while volumes rose, and the rating agency flagged margin moderation. There is no evidence of pricing power beyond service differentiation."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "Harpreet Singh Malhotra: I think the whole plan is that on the top line we grow by 15% to 18% that is what we are aiming ",
+   "th e tu rn o ver o f R s 53,6 30 .50  Lacs in  th e p revio u s year. Th e N et P ro ﬁ t o f th e co m p an y is R s. 2,167.8 7 Lacs ",
+   "We have almost completed one year, but whatever the expected numbers are, ",
+   "maybe the expectations were more. It is not on the same lines as we were expecting "
+  ],
+  "reasoning": "FY26 guidance of 15-18% revenue growth became ~7% (Rs572.8cr vs Rs536.3cr) with net profit down from Rs27.0cr to Rs21.7cr, and CUBOX (LCL) underdelivered on expectations; management partly blames record-low freight rates. Positives are ~50% TEU volume growth, TiGreen solar logistics scaling to >40% of revenue and candour about CUBOX, but delivery versus guidance was weak and receivables rose."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "TiGreen is doing very well for us. We are very bullish. The volumes are growing ",
+   "looking at a big CAPEX in the next two quarters, and there will be a lot of plants and ",
+   "•The National Logistics Policy and PM Gati Shakti improved coordination across ",
+   "turbulent as far as the export businesses are concerned because of the US tariffs "
+  ],
+  "reasoning": "India's renewable build-out (500GW target, solar manufacturing capex imports), PLI-led exports, China+1 and logistics policy support volumes. But freight forwarding is cyclical and exposed to freight-rate swings, US tariffs and geopolitical disruptions, which hurt FY26 revenue and margins."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "So, if you see, the biggest milestone is that year-on-year, the volume is growing by ",
+   "where we could be one of the top five service providers in the solar sector. I am not ",
+   "sector also, that is from the upper north region, where we had six months back, we ",
+   "working towards more diverse customer base, a bigger customer base where our dependence "
+  ],
+  "reasoning": "TEU volumes grew ~50% year-on-year in a sluggish EXIM environment, suggesting share gains, especially in solar logistics (claimed top 5-7) and north-India pharma. These are management claims without industry share data, and revenue/profit did not follow."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Th is w as in  n o n -co m p lian ce w ith  th e ﬁrst p roviso  to  R eg u latio n  16(1) ",
+   "h ig h er receivab le levels an d  p revailin g  ch allen g es in  th e g lo b al lo g istics secto r.",
+   "We are open to any inorganic "
+  ],
+  "reasoning": "The secretarial audit flags a FEMA non-compliance on the closure of a foreign wholly owned subsidiary (valuation on unaudited accounts, compounded with RBI), and receivables have risen enough to turn the credit outlook negative; no dividend was declared for FY26. Board report states related-party transactions are at arm's length and not material, no pledging or dilution is evident, and the company is a single-promoter, CMD-led firm with limited disclosure depth."
+ },
+ "summary": "Tiger Logistics is a Delhi-based asset-light international freight forwarder (sea FCL, imports, project and PSU cargo) whose TiGreen solar/renewable logistics vertical now exceeds 40% of revenue, alongside a newer LCL consolidation brand, CUBOX. FY26 revenue rose only ~7% to Rs573cr against 15-18% guidance and net profit fell ~20% to Rs21.7cr as freight rates hit multi-year lows, even though TEU volumes grew ~50%. The outlook rests on solar/BESS capex logistics and import growth, but margins are thin, revenue is hostage to freight rates and the credit-rating outlook was cut to negative on receivables.",
+ "red_flags": [
+  "FY26 revenue growth (~7%) far below the 15-18% guided; net profit down ~20%",
+  "Credit rating outlook revised from Stable to Negative on margin moderation and higher receivables",
+  "Secretarial audit noted FEMA non-compliance in the closure of an overseas wholly owned subsidiary (compounded with RBI)",
+  "Heavy dependence on solar/renewable logistics (>40% of revenue), a policy- and capex-cycle-driven segment",
+  "CUBOX LCL venture has underperformed management's expectations; no dividend recommended for FY26",
+  "FY26 annual report text supplied is garbled (letter-spaced extraction), limiting verification of financial statements and auditor remarks"
+ ]
+}

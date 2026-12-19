@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "increments, good increments for top performers, backed by client rate increases. As a growing ",
+   "contract value increased by over 70% compared to the previous term, reflecting our customers' ",
+   "cash reserves. It will also lead to margin expansion, because offshore billing rates are obviously ",
+   "Operating Profit Margin (%) 13.21% 9.10% 45.22% Increased revenue and decrease "
+  ],
+  "reasoning": "Onward secured client rate increases to fund wage hikes and consolidated operating margin rose from ~9% to ~13% in FY26 (15.6% in Q2 FY27), but this is driven mainly by offshore mix and utilisation rather than premium pricing. As a small ER&D vendor competing with large Indian ER&D firms, with 64% of revenue from ten clients, its bargaining power is moderate at best."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "INR 411.8 crores in revenue, representing 11.7% growth on an annual basis, very much in line ",
+   "with our guidance. Our EBITDA margin has also come in much ahead, at 13.9% for the first ",
+   "for FY27 and an EBITDA margin in the range of 13.8% to 14.3%. ",
+   "ever quarterly revenue at INR170.2 crores, representing a 22.4% Y-o-Y growth and 13.9% "
+  ],
+  "reasoning": "Management guided double-digit revenue and EBITDA growth for FY26 and delivered ~11% consolidated revenue growth with EBITDA up ~60%, margins well ahead of the 11-12% expected, then raised FY27 guidance to 15-18% growth after a record Q2. Offsets: unbilled receivables rose with delayed POs, Q2 margin was helped by a one-off Rs2.9cr UK R&D credit, and the guidance has historically been vague."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "The huge expansion taking place ",
+   "across North America and Europe in data centers, AI, and energy are the areas where Onward ",
+   "Customers started ramping up offshore ",
+   "We are definitely a bit cautious about that. We do need to ramp up substantially in the U.S., and "
+  ],
+  "reasoning": "Outsourced ER&D spending is rising and US visa/PERM changes are pushing customers to offshore work, while data-centre power and cooling demand is lifting Onward's industrial clients. Headwinds include automotive client furloughs, AI-driven disruption of traditional engineering services and US immigration restrictions on onsite delivery."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "We also increased the number of customers billing for $1 million annually from ",
+   "16 to 18, demonstrating our ability to expand wallet share within our existing clients. ",
+   "A major highlight this quarter was the renewal of a 3-year digital engineering engagement valued ",
+   "faster than us organically. Yes, through acquisitions, some companies have grown much more "
+  ],
+  "reasoning": "There is evidence of wallet-share gains within existing large clients (a renewal 70% larger, $1m+ clients rising, offshore ODC wins) and Q2 FY27 constant-currency growth of 17.7% likely beats the ER&D industry. However FY26 growth of ~9-11% was roughly industry-level, client concentration is rising, and management concedes peers have grown faster."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "As committed, the promoters did not participate in the buyback programme. ",
+   "I just want to know why we are lacking transparency, because this is the prime call, ",
+   "an ex parte order from the Circuit Court, and there are some frozen cash. So kindly help me to ",
+   "our 11th consecutive year of dividend, and this INR 8 per share will be the highest that the Board "
+  ],
+  "reasoning": "Shareholder-friendly capital allocation (rising dividends, a first buyback without promoter participation, net cash) supports governance. But an analyst accused management of giving specific guidance selectively at a broker conference, a US court froze some cash in an ex-employee dispute, and the annual-report excerpts are mostly boilerplate with no detail on related parties or pledging."
+ },
+ "summary": "Onward Technologies is a ~Rs544cr mid-tier Indian engineering R&D and digital engineering services firm serving only US and European clients across industrial equipment, transportation and healthcare. FY26 brought ~11% revenue growth and a sharp margin improvement to ~13% as work shifted offshore, and Q2 FY27 delivered record revenue (+22% YoY) and 15.6% EBITDA margin, prompting a raised FY27 guidance of 15-18% growth. The outlook depends on scaling offshore delivery and hiring fast enough for data-centre and AI-related engineering demand, while managing high client concentration and US regulatory changes.",
+ "red_flags": [
+  "High client concentration: top five clients 48% and top 25 clients 87% of revenue, rising",
+  "Unbilled receivables increased in H1 FY27 due to delayed POs and customer payments",
+  "Q2 FY27 margins included a one-off ~Rs2.9cr UK R&D credit relating to FY26",
+  "Ex parte US court order froze some cash in a dispute with a former sales employee",
+  "Investor allegation of selective guidance disclosure at a broker conference",
+  "Exposure to US immigration/PERM changes and automotive client furloughs"
+ ]
+}

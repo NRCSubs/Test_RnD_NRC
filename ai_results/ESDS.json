@@ -1,0 +1,68 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Our Return on Capital Employed more than doubled, from 14.53% in FY24 to 32.78% in FY26",
+   "Looking at the current prices, we could have had a potential to earn almost INR 150 crores PAT",
+   "We are also committed to some clients, so that's the reason we also cannot increase our prices.",
+   "Our initial preference is international customers because they are ready to give more price also."
+  ],
+  "reasoning": "The domestic sovereign-cloud business shows real stickiness (EBITDA margin up from 35.6% to 49.6% over FY24-26, 89% of customers on all three service lines, government/BFSI data-residency lock-in). But the large Australian GPU contract is fixed-price for five years on leased capacity, so the company has explicitly given up upside, and the FY26 margin peak was helped by a one-off design-services fee."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "Yes. So, there was obviously a delay. So, that September date had got postponed by almost a",
+   "So on the higher side, the go-live would happen RFS, ready for service, would happen on 17th",
+   "Utilized out of the same is INR 469.13 million. The unutilized amount stands at INR 6,730.87 million as of date.",
+   "Between FY24 and FY26, revenue grew at a CAGR of 28.38%, EBITDA Margin expanded by 1,404 basis points, and Profit"
+  ],
+  "reasoning": "Historic delivery is strong (28% revenue CAGR, PAT up ~9x over FY24-26, debt-equity cut to 0.08), and the Sydney cluster was signed within five months of launching GPU-as-a-Service. But the flagship go-live has slipped from mid-September to October, then November, then mid-December, Q1 FY27 growth was only 7%, management refuses guidance while making large verbal claims, and its stated contract economics do not reconcile easily."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "There is desperation in international customers to get the GPU services. So, we are happy to",
+   "As India builds its own AI computing capacity, value in the cloud market is shifting towards domestic providers that keep data,",
+   "We are very hopeful that DPDP, as soon as DPDP kicks in next year, there will be a kind of a",
+   "Government and BFSI customers, who face stringent data residency requirements, contributed 44.90% of FY26 revenue."
+  ],
+  "reasoning": "AI compute shortages, data-sovereignty rules (DPDP, MeitY empanelment) and India's digitisation of public programmes are strong structural drivers. Durability is less certain: GPU rental pricing is cyclical, and management's claim that GPUs are 'appreciating assets' is promotional rather than evidenced."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Revenue from customers outside India rose nearly eightfold, from ₹151.43 million in FY24 to ₹1,204.41 million in FY26",
+   "In November 2025, we launched GPU-as-a-Service. Five months later, on March 31, 2026, we signed an",
+   "Customers with us for more than three years contributed 65.60% of our FY26 revenue, up from 49.28% in FY24.",
+   "customers have also dropped from 2,216 to 1,709. So, any colour on that?  how are you seeing this business from here on?"
+  ],
+  "reasoning": "International revenue rose ~8x in two years and the company won a ~$1.25bn GPU contract early in the cycle, plus wallet-share gains with existing customers. The core India business is growing more slowly (Q1 +7% YoY, cloud revenue down 9% QoQ in Q2), and customer count fell, which management attributes to a deliberate pruning of small accounts."
+ },
+ "governance": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "this FY26 revenue was regarding the technical design services, which we provided to our customer regarding the GPU which they are",
+   "So, we have not mentioned who is the client and what exactly they are going to do with this",
+   "That is our liability. INR 3000 crores per year is our liability to Sharon AI, and INR 288 crores",
+   "We did not have a clue that the CAIO would eat up the role of the CIO and CTO."
+  ],
+  "reasoning": "Board has three independent directors and all-independent audit/NRC committees, with no pledging or auditor issues raised in the excerpts. But FY26 profit was flattered by a one-off ~INR85 crore design fee (INR54 crore PAT) from the same undisclosed customer behind a ~USD1.25bn back-to-back contract, management gives contract economics that do not reconcile (INR3,000 crore annual liability vs INR288 crore monthly billing and INR50-60 crore monthly PAT), the CTO/CIO exit was explained vaguely, the AGM was postponed, and the promoter's spouse sits on the board as a whole-time director."
+ },
+ "summary": "ESDS Software Solution is a Nashik-based sovereign cloud and data centre provider (five Tier III data centres, SWARAJ Cloud, managed services and SaaS for government, BFSI and enterprises) that listed in September 2026 and is pivoting to GPU 'AI factories'. FY26 revenue was INR472 crore with a 25.6% PAT margin, and the company holds a ~USD1.25bn, five-year back-to-back contract to resell an 8,208-GPU B300 cluster in Sydney leased from Sharon AI, with an INR1,177 crore customer advance, which could multiply revenue once it goes live (now targeted for December 2026). The outlook is very high-growth but concentrated and leveraged to one undisclosed customer and one partner, with a thin spread on leased capacity and repeated go-live slippage.",
+ "red_flags": [
+  "Flagship Sydney GPU cluster go-live slipped repeatedly (mid-September, then October, then November, now up to 17 December 2026)",
+  "FY26 revenue and PAT included a one-off ~INR85 crore technical design fee (INR54 crore PAT) in subsidiary SPOCHUB from the same GPU customer, flattering the 'highest among peers' 25.6% PAT margin",
+  "Extreme concentration: one undisclosed end-customer and one supplier (Sharon AI) behind a contract worth ~2.5x+ FY26 revenue; a USD140 million advance has been paid to the partner",
+  "Contract economics as stated do not reconcile (INR3,000 crore annual liability to Sharon vs INR288 crore monthly billing and INR50-60 crore monthly PAT); five- vs seven-year terms explained inconsistently",
+  "Promotional claims (GPUs as 'appreciating assets', GPU pipeline of 50,000 then 250,000) and refusal to give formal guidance",
+  "CTO/CIO resignation shortly after listing, explained as roles made 'redundant' by AI; AGM postponed after IPO",
+  "Core domestic business slowing (Q1 FY27 revenue +7% YoY; cloud services -9% QoQ in Q2) and active customers fell from 2,216 to 1,709",
+  "Most IPO proceeds (INR673 crore of INR720 crore) still unutilised; INR1,500 crore capex plan to be partly debt-funded"
+ ]
+}

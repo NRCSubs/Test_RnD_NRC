@@ -1,0 +1,60 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Earnings Before Interest Tax Depreciation & Amortisation 118.76 143.39",
+   "Revenue from Operations (Net) 518.72 604.62",
+   "Key hurdles include raw material price \nvolatility"
+  ],
+  "reasoning": "EBITDA margin held at roughly 23% (22.9% in FY26 vs 23.7% in FY25 and 22.9% in FY24) despite a 14% revenue decline, which suggests reasonable pricing and a replacement-heavy mix. The documents say nothing directly about price increases or pricing discipline, so confidence is low."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "In FY 25-26, Revenue from Operations at \n₹ 518.72 cr ores, with a 14% de-growth over \nprevious year. The degrowth was due to decrease in \norder inflows.",
+   "The Company’s Return on Capital Employed stood at \n24% in FY 26 compared to 35% in FY 25.",
+   "The company made its highest capital \ninvestments during this financial year.",
+   "The Company remains debt free and invests its surplus \nfunds judiciously balancing safety and returns."
+  ],
+  "reasoning": "FY25 was a good year (revenue +13%, ROCE 35%), but FY26 reversed it: revenue -14%, EBITDA -17%, ROCE down to 24% and free cash flow down 60% while capex hit a record. There are no concall transcripts and no guidance to check delivery against, so this rests only on two years of reported numbers."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Valued at over USD 1.4 Billion, \nthis sector is growing at a notable CAGR of over 7%",
+   "7500 numbers of Electric \nLocomotives are planned in major production units of \nCLW, Dhankuni, BLW and PLW in the next five years.",
+   "Domestic players face intense competition from \nestablished global giants and cheaper imports from \ncountries like China"
+  ],
+  "reasoning": "End markets (railways, steel, cement, cranes, extrusion) benefit from public capex and Make in India, but industrial gears are a mature market growing about 7% and facing Chinese import competition. The MD&A sector text is generic industry commentary."
+ },
+ "market_share_gain": {
+  "score": 3,
+  "confidence": "low",
+  "quotes": [
+   "The degrowth was due to decrease in \norder inflows.",
+   "Focus on Replacement segment in power transmission \nhelped in sustaining the competitive advantage",
+   "Industrial gearbox demand in India for 2026-27 is surging"
+  ],
+  "reasoning": "Revenue fell 14% in FY26 while management describes the industry as growing over 7%, which points to share loss or weak order wins in that year. The documents give no share figures or named client wins."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "Chief Financial Officer (resigned w.e.f., 19th Mar ch \n2026)",
+   "The dividend pay-out this year exceeded w.r.t \nCompany’s policy on Dividend Distribution",
+   "During the year under review, the Company has \nnot given any loans or guarantees under the \nprovisions of Section 186"
+  ],
+  "reasoning": "The company is debt free, pays generous dividends, has no deposits or inter-corporate loans, and no adverse remarks are visible. The CFO resigned in March 2026, and the excerpts do not cover related-party transactions or auditor reports, so confidence is low."
+ },
+ "summary": "Shanthi Gears makes industrial gears and gearboxes for railways, steel, cement, cranes, extrusion and material-handling customers, with a strong replacement business and a debt-free balance sheet. FY26 was a down year: revenue fell 14% to Rs519cr on lower order inflows and EBITDA fell 17%, although margins held near 23%. The outlook depends on order inflows recovering on the back of industrial and railway capex, while ROCE has fallen from 35% to 24% after record capex.",
+ "red_flags": [
+  "Revenue fell 14% and EBITDA 17% in FY26 on lower order inflows, while the MD&A describes the industry as growing",
+  "ROCE fell from 35% to 24% and free cash flow fell from Rs75cr to Rs30cr in a year of record capex",
+  "CFO resigned in March 2026",
+  "No concall transcripts are available, so there is no guidance or management commentary to check against"
+ ]
+}

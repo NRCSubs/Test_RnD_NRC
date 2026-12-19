@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "So, the entire choice ",
+   "and the entire flexibility of purchasing choice is in the hands of the customer and we as a",
+   "EBITDA margins were impacted by lower gross margins and a",
+   "Even if we look at the job work realization, there has been a 10% drop on"
+  ],
+  "reasoning": "A B2B gold jewellery manufacturer selling to large chains (Kalyan, Joyalukkas, Lalitha) on making-charge/wastage terms has limited pricing power; Q2 FY27 EBITDA margin fell to 7.24% and job-work realisation dropped ~11% on mix. Margin doubling from ~4% to ~8% was attributed to mix and gold-price operating leverage rather than price increases, and only one transcript is available."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "One of the key developments during the period was the commencement of our in-house",
+   "manufacturing facility in Hyderabad in September 2026. The facility, spread across",
+   "So, for FY27, ‘28 and ‘29, we expect a CAGR growth of between 40%-45%.",
+   "So, from the 3rd Quarter onwards, we expect our inventory and the trade receivable cycle to get"
+  ],
+  "reasoning": "This was the company's first earnings call after a September 2026 IPO, so there is no guidance-versus-delivery record; H1 FY27 revenue grew 30% and the Hyderabad facility started, but the 40-45% growth guidance sits well above the 25% achieved in Q2. Answers were specific on hedging (94% hedged) and capacity, though some (margin bridge, job-work pricing basis) were muddled."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "We believe the shift towards organized jewellery retail chains presents a significant growth",
+   "our strong presence in South India which accounts for approximately 40% of India's gem and",
+   "prices of the gold and also as the urge and speech by our beloved Prime Minister Mr. Modi",
+   "urging the people not to purchase new gold and instead they can exchange the old gold. So,"
+  ],
+  "reasoning": "Formalisation toward organised chains and their rapid store expansion is a durable driver for B2B manufacturers in the large South Indian gold market. Offsetting this, record gold prices and official encouragement of old-gold exchange are shifting volume to lower-revenue job work and dampening new-gold purchases."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "revenue from operations grew 25% YoY to INR",
+   "Vijayawada, we plan to replicate the same by opening an office in Chennai in the month of",
+   "Processing and manufacturing volumes stood at 783 kgs, slightly declining by",
+   "approximately 373 customers including 47 jewellery retail chains. Our business is primarily"
+  ],
+  "reasoning": "Revenue growth of 25-30% and new sales offices (Vijayawada, Chennai, Bangalore) with new SKUs suggest share gains with regional chains, but much of the growth is gold-price driven, own-manufacturing volumes fell 5% in H1, and no share data are given."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "that from 1st October onwards, both the promoters and executive directors, Ashish Agarwal",
+   "and Dev Agarwal, plan to not draw any salaries from the business. This is in respect of",
+   "But yes, I accept that there has been a slight increase in the inventory",
+   "the timing differences in Companies Act and Income Tax Act for the IPO expenses. Whereas"
+  ],
+  "reasoning": "Newly listed, family-run company; the prospectus text supplied is only website navigation, so there is no information on related-party dealings, auditor remarks or pledges. Promoters forgoing salary is shareholder-friendly, but rising inventory and receivables right after the IPO and a below-normal tax rate from deferred tax warrant watching."
+ },
+ "summary": "Deepa Jewellers is a Hyderabad-based B2B manufacturer of traditional South Indian gold jewellery (vaddanam waist belts, CNC bangles) supplying about 373 customers including chains such as Kalyan, Joyalukkas, Lalitha and Bhima, both on invoice and job-work basis. After listing in September 2026 it reported H1 FY27 revenue up 30% to Rs1,057cr with EBITDA margins near 8%, and guides to 40-45% annual growth and 80-120bp margin expansion from in-house manufacturing, studded mix and new regional sales offices. Outcomes hinge on gold-price trends, working-capital control and delivering on ambitious guidance from a short public track record.",
+ "red_flags": [
+  "Only one concall available and the prospectus document supplied is boilerplate website text, so evidence is thin",
+  "Inventory and receivable days rose sharply in H1 FY27 right after the IPO",
+  "Q2 FY27 EBITDA margin fell to 7.24% with gross margin and realisation per gram declining; PAT growth helped by other income and lower deferred-tax rate",
+  "Aggressive 40-45% CAGR guidance versus 25% growth in Q2 FY27",
+  "Working-capital-heavy, low-margin business exposed to gold price and to large retail chains' bargaining power"
+ ]
+}

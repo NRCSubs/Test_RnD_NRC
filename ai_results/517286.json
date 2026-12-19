@@ -1,0 +1,56 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "(a) Information Technology Act, 2000 and the rules made thereunder;"
+  ],
+  "reasoning": "The documents are only directors'-report boilerplate and secretarial audit reports; the actual MD&A annexure is not included, so there is no evidence on pricing or margins. Middle score with low confidence."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "The median remuneration of employees",
+   "decreased by 11.94% during the",
+   "Number of permanent employees on the rolls of the Company 76"
+  ],
+  "reasoning": "The current management took control only in October 2024 after the company emerged from CIRP via a reverse merger of RNIT Solutions & Services, so there is no track record against guidance. No operating data is provided; the business is small (76 employees)."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "RNIT AI SOLUTIONS LIMITED",
+   "(a) Information Technology Act, 2000 and the rules made"
+  ],
+  "reasoning": "The renamed company operates in IT/AI services, an area with general demand growth, but the documents contain no industry discussion. Middle score, low confidence."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Number of permanent employees on the rolls of the Company 76"
+  ],
+  "reasoning": "No information on clients, share or growth in the documents."
+ },
+ "governance": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "We further report that the composition of the Board and its Committees was not in",
+   "was under the Corporate Insolvency Resolution",
+   "shares of Rs. 10/- each to the Strategic Investors (Non-Promoter Category) in two tranches",
+   "7. The entire equity shareholding of the erstwhile promoter and promoter"
+  ],
+  "reasoning": "Listed shell from insolvency (formerly Autopal Industries) into which a private IT company was reverse-merged; the board lacked the required independent directors until May 2025 and disclosures were delayed or missed during CIRP. Heavy equity issuance followed: 7.14 cr shares to the transferor's holders, 30 lakh to resolution applicants and 1 cr shares to 'strategic investors' in FY26, alongside a doubling of authorised capital."
+ },
+ "summary": "RNIT AI Solutions is the former Autopal Industries, an insolvent listed company into which RNIT Solutions & Services, a Hyderabad IT services firm, was merged under an NCLT-approved resolution plan, with the new board in control since October 2024. The documents provided contain only boilerplate and secretarial audit reports, so the business, its revenue and outlook cannot be assessed from them. The record so far is one of capital restructuring, large share issuances and catch-up regulatory compliance.",
+ "red_flags": [
+  "Reverse merger of an unlisted IT firm into an insolvent listed shell via CIRP; original promoter shares extinguished and public holders cut by 75%",
+  "Board and committees not compliant with SEBI LODR independent-director requirements until 27 May 2025; disclosures delayed or not submitted during CIRP",
+  "Large equity issuances: 7.14 crore shares to transferor shareholders, 30 lakh to resolution applicants and 1 crore to strategic investors at Rs44-50 in FY26; authorised capital raised to Rs85 crore",
+  "Abrupt rename to an 'AI' name with no business disclosure in the documents provided",
+  "MD&A annexure not included; no operating or financial information available"
+ ]
+}

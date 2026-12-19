@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "by lower realizations. Now though we have got about a 9% sales growth over the earlier year, ",
+   "has got - in this sector, China has got 80%, 85% market share. Indian companies got barely a ",
+   "Rahul Nachane: Let me correct that. We have been partially successful in passing on price increase, not fully ",
+   "Fluralaner, yes. Prices have come down. It is very difficult to predict what will "
+  ],
+  "reasoning": "Veterinary APIs are a commodity-like market where Chinese suppliers hold 80-85% share and set prices: in FY25 ~20% volume growth produced only ~9% revenue growth, off-patent products like fluralaner keep eroding, and FY26-27 cost inflation was only partially passed on. Margins have recovered to 15-18% mainly via volume and operating leverage rather than price."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "estimated at approximately INR 160 crores. Completion s targeted for Q3 of the current financial ",
+   "FY27, as previously guided. Of the total planned capex of ₹210 crores, we have invested ₹182.75 ",
+   "We might therefore miss the target we set for the current year, hopefully not by ",
+   "the corresponding quarter last year and 14% over Q1 FY27. Revenue also "
+  ],
+  "reasoning": "Operating delivery has been good (FY26 revenue +36%, PAT +128%; Q2 FY27 revenue +32% hitting the Rs150cr/quarter run-rate and 15-18% margin band management had indicated). But the Tarapur greenfield slipped from Q3 FY26 to September 2026 with the budget rising from ~Rs160cr to Rs210cr, EU/regulated-market revenue targets are being missed, and inventory jumped to Rs118cr; management is at least candid about these slippages."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "the market was valued at US$68.7 billion in 2025 and is projected to reach US$156.0 billion by 2033, growing ",
+   "We believe that inventory adjustment is now complete. Going forward, we see ",
+   "A stable macroeconomic environment, continued ",
+   "policy support for manufacturing and the China-plus-"
+  ],
+  "reasoning": "Animal health is a structurally growing market (~11% CAGR) driven by pet humanisation and food security, the 2023-25 post-COVID destocking cycle has ended, and China-plus-one sourcing favours compliant Indian API makers. Offsets are persistent Chinese price competition, antimicrobial-stewardship pressure on some classes and the slow pace of regulated-market supplier qualification."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Customer acquisition has not been as fast as we anticipated. It is taking two to ",
+   "the suppliers already have two suppliers for each product. At times, they may have a third ",
+   "Latin America a particular ",
+   "We expect it to reach critical mass during the period from 2028 "
+  ],
+  "reasoning": "Volume growth of ~30%+ in FY26-H1 FY27 and gains in Latin America suggest NGL is at least keeping pace in its existing semi-regulated markets, but there are no share figures, Europe sales fell earlier, and regulated EU/US share gains (CEP/VMF filings) are not expected to reach critical mass until 2028-30."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "any qualification, reservation or adverse remark.  ",
+   "All the related party transactions are entered on arm’s ",
+   "remuneration not exceeding ` 4,00,00,000/- (Rupees ",
+   "Rahul Nachane: Mainly mark-to-market provisioning on FOREX and investments. "
+  ],
+  "reasoning": "Annual report shows no auditor or secretarial-audit qualifications and related-party dealings are described as arm's length with no materially significant transactions; expansion has been funded by internal accruals and modest debt (D/E 0.33) rather than equity. Minor points: a promoter-family whole-time director re-appointed with pay up to Rs4cr a year, earnings swings from MTM on treasury investments, and documents say nothing on pledging."
+ },
+ "summary": "NGL Fine-Chem is a mid-sized Indian maker of veterinary APIs (43 of its 45 APIs) and some formulations, selling to ~430 customers in 55+ countries including five of the top ten animal-health companies. After a 2023-25 downturn from customer destocking and Chinese price competition, FY26 revenue rose 36% to ~Rs501cr with EBITDA margin up to 14.5%, and H1 FY27 grew a further ~33% with margins of ~17-18%. The newly commissioned Rs210cr Tarapur greenfield plant and EU/US regulatory filings offer growth, but management expects near-term margin pressure from start-up costs and regulated-market revenue only by 2028-30.",
+ "red_flags": [
+  "Tarapur greenfield commissioned about a year late with capex rising from ~Rs160cr to Rs210cr",
+  "Inventory rose from Rs70cr to Rs118cr in H1 FY27 after a switch to make-to-stock; FY26 closed with only ~Rs2.8cr cash and borrowings rising to ~Rs122cr",
+  "Repeated slippage on EU customer onboarding and revenue targets; first USFDA inspection still pending",
+  "Structural pricing pressure from Chinese suppliers (80-85% share) and post-patent price erosion in key products such as fluralaner",
+  "Reported profits influenced by other income and mark-to-market gains/losses on forex and current investments"
+ ]
+}

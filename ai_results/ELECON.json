@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Chintan Shah: So we have basically, we have taken a price hike and also a bit of improvement of product mix.",
+   "EBITDA margin expanded by 140 basis points to 23.1%. Profit after tax grew 9.8% to INR96",
+   "this kind of business, our ability to transfer the price from immediate buying that we do, that",
+   "Operating Profit Margin 23.55 25.06 22.11 24.60"
+  ],
+  "reasoning": "Elecon earns 21-23% EBITDA margins in industrial gearboxes, passed steel inflation through with price hikes in Q2 FY27 and lifted Gear EBIT margin to 22%, supported by ~40% organised market share and specialised products. Consolidated operating margin still slipped from 24.6% to 22.1% in FY26, catalogue products and MHE projects pass costs through with a lag, and management chose not to chase domestic share to protect price, implying real competitive pressure."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "On a consolidated basis, FY '26 revenue may be lower by up to approximately 5 percentage and",
+   "While our performance for the year was below initial expectations, this was primarily due to",
+   "impairment of goodwill of INR102 crores, recognized as an exceptional item. We expect",
+   "As previously communicated, we will not be providing forward-looking guidance for FY27."
+  ],
+  "reasoning": "FY26 adjusted revenue grew only ~5% to Rs2,341cr after guidance was cut in January and still fell short, gear margins dipped, and the Benzlers-Radicon acquisition needed a Rs102cr goodwill write-down; FY27 guidance was withheld at first. Execution recovered in H1 FY27 (revenue +11%, Gear EBIT margin back to 22%, order books up 27-37%), and management is fairly candid, but the long-term Rs5,000cr FY30 target looks aspirational against this record."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Considering the industry research estimates, the Indian heavy-duty industrial gearbox market",
+   "will grow at approximately 8% CAGR through FY '30. Key drivers include capacity creation,",
+   "Demand from cement and power,",
+   "So we are having a very good traction"
+  ],
+  "reasoning": "Thermal power, steel and cement capacity additions, Navy shipbuilding (P-17B follow-on) and overseas demand from data-centre cooling and oil and gas support gearbox and material handling demand for several years. The domestic market itself is growing only ~8% a year, order timing is lumpy and dependent on project clearances, and defence orders are not expected until FY29."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "strong in the domestic market. As you know that nearly 40% of the organized market share is",
+   "increase from now on, which comes with an additional competitive scenario and compromising",
+   "Q2 overseas revenue increased 30.6% year-on-year to INR159 crores. H1 overseas revenue",
+   "Kaushik Patel: Yes, TRF was our competitor earlier. But now they have closed down their material handling"
+  ],
+  "reasoning": "Overseas revenue grew 26-31% and overseas orders ~35%, MHE won its first meaningful export orders, and a competitor (TRF) has exited material handling, showing share gains abroad and in MHE. In the core domestic gear market Elecon is holding a ~40% organised share rather than gaining, and domestic revenue has been stagnant."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "During the year, Mr. Narasimhan Raghunathan resigned and",
+   "effective from April 23, 2025 and hence has been reclassified as",
+   "unrealised mark-to-market gains from",
+   "has released the collateral security for both fund-based and non-fund-based working capital"
+  ],
+  "reasoning": "Balance sheet is clean (net cash ~Rs700cr, rating outlook upgraded to AA Positive, lender collateral released) and management separates one-offs in its adjusted numbers. Cautions: the CFO resigned in January 2026, FY26 reported profit was flattered by an Rs80cr unrealised gain from reclassifying the stake in group company Eimco Elecon from associate to fair-value investment, offset by a Rs102cr goodwill impairment on the overseas acquisition, and receivables have risen."
+ },
+ "summary": "Elecon Engineering is India's leading industrial gearbox maker (about 40% of the organised domestic market) with a material handling equipment division and overseas operations under the Benzlers-Radicon brands. FY26 was weak, with adjusted revenue up only ~5% to Rs2,341cr, cut guidance, margin compression and a Rs102cr goodwill impairment, but H1 FY27 recovered to 11% growth with 22-23% EBITDA margins, order books up 27-37% and fast export growth. The outlook rests on domestic power, steel and cement capex, export expansion toward a 50% overseas mix by FY30, and Navy orders, against lumpy project execution.",
+ "red_flags": [
+  "FY26 guidance cut in January 2026 and still missed; FY27 guidance initially withheld",
+  "Rs102cr goodwill impairment on the Benzlers-Radicon acquisition",
+  "FY26 profit included an Rs80cr unrealised mark-to-market gain from reclassifying the group company Eimco Elecon stake, plus arbitration one-offs",
+  "CFO resigned effective January 31, 2026",
+  "Receivables rose (debtor turnover down to 3.55x from 4.21x); domestic gear demand stagnant and capacity utilisation ~60%",
+  "Aspirational Rs5,000cr FY30 revenue target partly relies on unspecified overseas acquisitions"
+ ]
+}

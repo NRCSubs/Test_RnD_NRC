@@ -1,0 +1,56 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "The raw material costs have been trending significantly higher during the year. We have taken a price increase and may have to take more if the situation demands.",
+   "Net profit after tax as a percentage of net sales in 2025-26 is 10.5% as against 10.3% in 2024-25.",
+   "We expect the competition to remain intense, but your brand’s strength has continued to improve."
+  ],
+  "reasoning": "A price increase was taken against sharply higher raw material costs and net margin still edged up to 10.5%, suggesting a strong brand can pass through costs. Evidence is limited to brief MD&A statements with no volume or gross margin data, so confidence is low."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "We have also commenced commercial operations at our fourth factory in India at A-3, Sathariya Industrial Development Area, Jaunpur District, Uttar Pradesh, in the month of June 2025.",
+   "Your Company has launched 44 new products during the year.",
+   "The net profit after tax on average shareholders’ funds/net worth is 32% (in 2024-25: 32%)."
+  ],
+  "reasoning": "Consistent ~32% return on net worth, a new factory commissioned and steady new product launches point to disciplined execution, though no explicit guidance exists to test delivery against. New launches fell from 58 to 44 despite a stated plan to increase them."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "The industry structure is very competitive with both small-scale and organized sector units.",
+   "The raw material costs were very high during the year and importing was not economical."
+  ],
+  "reasoning": "Kitchenware is a mature, competitive category; the documents mention no specific structural or policy demand drivers. Middle score with low confidence."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "your brand’s strength has continued to improve in both pressure cookers and cookware.",
+   "Your Company has successfully launched two models of Induction Cooktops, one a dual hob and the other a single hob, as well as an energy efficient gas stove",
+   "we have successfully launched our first electrical kitchen product, the Smart Electronic Kettle."
+  ],
+  "reasoning": "Entry into adjacent categories (kettles, induction cooktops, gas stoves) widens the addressable market, but there are no share figures or growth-versus-industry data. Claims of brand strength are qualitative only."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "In our judgment, the Company has adequate financial and administrative systems and controls and an effective internal audit function.",
+   "Cash and cash equivalents plus balances with banks on deposit accounts as on March 31, 2026, were Rs.189.09 crores (previous year: Rs.191.21 crores)."
+  ],
+  "reasoning": "Conservative balance sheet with large cash and falling debt, and no signs of dilution or adverse remarks in the excerpts. The MD&A excerpts do not cover related-party transactions, pledging or auditor reports, so confidence is low."
+ },
+ "summary": "Hawkins Cookers is a leading Indian pressure cooker and cookware brand that is extending into gas stoves, induction cooktops and kitchen electricals, with a fourth factory commissioned in Uttar Pradesh in June 2025. It earns about 10.5% net margins and a steady ~32% return on net worth, holds about Rs189cr of cash, and took price increases to offset rising raw material costs in FY26. The outlook depends on the success of new categories in an intensely competitive kitchenware market; the brief MD&A gives little detail on volumes or market share.",
+ "red_flags": [
+  "Raw material costs trending significantly higher, with management flagging further price increases may be needed",
+  "New product launches fell to 44 in FY26 from 58 in FY25 despite stated plans to increase them",
+  "Disclosure in the MD&A is very brief, with no segment, volume or market share data"
+ ]
+}

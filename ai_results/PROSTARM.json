@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "registering robust year-on-year growth of 82%. This performance was primarily driven by ",
+   "healthy order execution during the quarter. Our EBITDA stood at INR 9 crores, declining by ",
+   "has impacted the bottom line because of the fixed price tariff-based contract that we execute. ",
+   "There will be some drop in the margin, earlier, we were very, very confident of maintaining very "
+  ],
+  "reasoning": "Prostarm largely imports and customises UPS/BESS equipment and wins tender-based, fixed-price contracts, so freight, forex and Chinese cell price increases have squeezed margins: EBITDA fell from ~13% in FY25 to 12% in FY26 and 7.8% in Q2 FY27 even as revenue rose 82%. Management admits it is now taking lower-margin orders to keep billing going."
+ },
+ "management_execution": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "of the Q4, otherwise we would have billed and would have achieved around INR430 crores ",
+   "For the full year, operating revenue stood at INR386 crores, reflecting a growth of approximately ",
+   "Management: Yes, yes. What was 12% to 13% margin would be maintained over the over by the end of this ",
+   "Coming to working capital, the working capital cycle stood at 192 days as of H1 FY27, "
+  ],
+  "reasoning": "FY26 revenue of Rs386cr (+10%) missed the ~Rs430cr guidance, margin guidance of 12-15% has been repeatedly missed (7.8% in Q2 FY27, now 'above 11%'), and promised operating-cash-flow improvement has not arrived with the working capital cycle rising to 192 days. On the positive side, the Jhajjar BESS and Bakrol UPS plants were commissioned and H1 FY27 revenue grew 62%."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "company's growth. India's battery storage market is expected to grow more than eightfold ",
+   "expected to increase from approximately 1,150 megawatts in December 2024 to around 2,100 ",
+   "Electricity, Bihar State Power and Karnataka Power Transmission Corporation. "
+  ],
+  "reasoning": "Battery energy storage, renewable integration and data-centre build-out are strong structural demand drivers for BESS and UPS, backed by utility tenders and government policy. The utility BESS market is, however, beset by aggressive below-cost bidding, Chinese export restrictions and cell-price volatility."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "stood at approximately INR 1,121 crores spread across 97 ongoing projects. Government ",
+   "order worth INR 854 crores, order book carrying an annual rental of INR 62 crores over a period ",
+   "number, right, for between FY25 to FY26, growth is very negligible, only 9%, right? It is quite ",
+   "low as compared to the industry, as well as compared to your previous guidance. So, see what "
+  ],
+  "reasoning": "The order book has grown to Rs1,121cr, mostly from one Rs854cr BESS developer project, and new BESS customers have been added, but there are no market-share data and an analyst noted FY26 growth lagged peers. Share gains in a crowded, China-dependent market are unproven."
+ },
+ "governance": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "Offering (IPO) of 1,60,00,000 Equity Shares (“Equity ",
+   "Siddharth: Okay. And sir you are also like issuing some convertible warrants around INR 43 odd crores. ",
+   "There would not be dilution but if we do some major expansion or some major capex ",
+   "Management: Sir, average receivable days are something around, sir, 100 -- as per me, if I remove the one "
+  ],
+  "reasoning": "The auditors report no qualifications and related-party transactions are described as arm's length, but the company issued ~Rs43cr of convertible warrants for working capital within about a year of a Rs168cr IPO and leaves the door open to further dilution. Very long receivable days (~178 days and higher), large unbilled single-month September billing and a shift to not naming customers weaken confidence in earnings quality."
+ },
+ "summary": "Prostarm Info Systems is a recently listed (June 2025) Indian supplier of UPS, power-conditioning products, solar EPC and battery energy storage systems, now moving from importing and customising equipment to its own BESS (Jhajjar) and UPS (Bakrol) plants. Revenue grew only 10% in FY26 but 62% in H1 FY27, while EBITDA margin fell to ~8% because of low-margin third-party orders, freight, forex and start-up costs, and the working capital cycle stretched to ~192 days. The ~Rs1,121cr order book, dominated by a Rs854cr BESS developer project with 12-year rental income, gives visibility, but profitability and cash conversion remain unproven.",
+ "red_flags": [
+  "Repeated misses on revenue and margin guidance (FY26 ~Rs430cr guided vs Rs386cr; 12-15% EBITDA guided vs 7.8% in Q2 FY27)",
+  "Working capital cycle of ~192 days with receivable days of ~178+ and negative operating cash flow",
+  "Equity dilution through ~Rs43cr convertible warrants shortly after the Rs168cr IPO, with further dilution not ruled out",
+  "Order book concentrated in one Rs854cr BESS developer project, adding balance-sheet and execution risk",
+  "Heavy dependence on Chinese cells/components exposed to export restrictions, freight and forex",
+  "Large September billing spike inflated half-year receivables; management stopped naming new customers"
+ ]
+}

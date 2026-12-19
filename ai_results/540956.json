@@ -1,0 +1,52 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "bhatiamobile.com/policies/"
+  ],
+  "reasoning": "The documents are directors'-report boilerplate (the MD&A annexure itself is not included); there is no data on margins or pricing for this mobile retailer. Middle score, low confidence."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "was disclosed in the subsequent quarter. The Company has taken steps to ensure consistency in disclosure"
+  ],
+  "reasoning": "No guidance, operating results or capex information in the documents; nothing to judge execution beyond routine compliance. Middle score, low confidence."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "The Company believes that technological obsolescence is a reality. Only progressive research and"
+  ],
+  "reasoning": "No industry discussion is included; mobile and electronics retail demand trends cannot be assessed from the documents."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "bhatiamobile.com/policies/"
+  ],
+  "reasoning": "No store count, revenue or share data in the documents."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "against\tthe\tCompany\traising\ta\ttax\tdemand\tof\tRs.\t5,71,472.\tThe\tCompany\tfiled\tan\tappeal\tagainst\tthe\tsaid",
+   "The\tCompany\thad\tallotted\t50,00,000\tequity\tshares\ton\tMarch\t09,\t2026\tto\tpersons\tbelonging\tto\tthe\tpromoter",
+   "filed\t on\t March\t 11,\t 2026\t inadvertently\t did\t not\t include\t the\t premium\t component\t in\t the\t transaction\t value.",
+   "Due to typographical error, the number of independent directors attending the Stakeholders"
+  ],
+  "reasoning": "Secretarial auditor flagged repeated minor disclosure lapses (an undisclosed GST litigation, an understated promoter allotment value, misstated committee attendance) and the company allotted 50 lakh shares to the promoter group in March 2026. No fraud reported, no IBC proceedings, and statutory auditor rotating at term end; issues are small but recurring."
+ },
+ "summary": "Bhatia Communications & Retail is a Surat-based mobile phone and electronics retailer. The documents supplied are only the statutory sections of the directors' report, with no business, financial or industry discussion, so its operating performance and outlook cannot be judged from them. Governance disclosures show a preferential allotment to the promoter group and a pattern of minor disclosure errors flagged by the secretarial auditor.",
+ "red_flags": [
+  "Secretarial auditor observations two years running: undisclosed GST litigation (Rs5.71 lakh demand) and an initially understated promoter-group allotment disclosure in FY26; misstated committee attendance in FY25",
+  "Preferential allotment of 50,00,000 equity shares to promoter group persons on 9 March 2026 (dilution)",
+  "R&D spend described as not significant despite claims of continuous innovation",
+  "MD&A annexure not included in the documents; no operating data available"
+ ]
+}

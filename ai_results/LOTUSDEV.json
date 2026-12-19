@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "to INR107 crores from INR50 crores. Our EBITDA margin remained healthy at 39.90%. ",
+   "velocity. We have got better pricing, you know, premium pricing policy. So, all this five ",
+   "Anand Pandit:  Almost all the projects, I would say. All the projects. ",
+   "have risen by approximately 7%, while labor costs have increased by around 5%. On an "
+  ],
+  "reasoning": "EBITDA margins of 36-40% (FY26 36.5%, Q2 FY27 39.9%) in Mumbai ultra-luxury redevelopment, management claims price appreciation across all projects, and a 7% input-cost rise translates to only ~1% of project cost. Prabhadevi at premium pricing has seen no pre-sales yet and real-estate margins also reflect cheap redevelopment land and revenue-recognition timing, so pricing power is good but not proven through a downturn."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "For the full year ended March 2026, we achieved pre-sales of INR1,157 crores, in line with our ",
+   "Rakesh Gupta: Pre-sales I said that we have guided that INR1,100 to INR1,300 crores was our guidance number, ",
+   "for a lot of projects, and they've been shifted for like one, one year. So, if you could just please ",
+   "Collection for the year ended March '26 stood at INR376 crores. EBITDA stood at INR281 "
+  ],
+  "reasoning": "FY26 pre-sales of Rs1,157cr landed at the low end of the Rs1,100-1,300cr guide and H1 FY27 pre-sales of Rs879cr put the Rs1,800-2,000cr FY27 guide within reach, with projects historically completed in 2.5-3.5 years. However, collections are lagging badly (Rs376cr on Rs1,157cr FY26 pre-sales, Rs60cr in Q2 FY27), operating cash flow timing is unclear, two project timelines slipped about a year and Sky Plaza moved from H1 to H2 FY27."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "priced above INR10 crores reached a record of over INR18,500 crores, while prime residential ",
+   "where Lotus has built its capability. ",
+   "the repo rate by 25 basis points to 5.5%, its first increase since early 2023. While this is likely ",
+   "Demand in Mumbai’s ultra-luxury segment remains anchored by end users rather than by "
+  ],
+  "reasoning": "Mumbai luxury housing is at record sales with prime prices up 6.2% and land scarcity makes society redevelopment the main supply route, which suits Lotus's model. Real estate is cyclical, the RBI has started raising rates, and the tailwind is concentrated in one city's luxury micro-markets."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "pre-sales stood at INR879 crores, up 176% year-on-year. ",
+   "neighborhoods. With these additions, our ongoing and upcoming pipeline now comprises 24 ",
+   "Celestia, that is within six months of launch, we have got 36% sales. And Trident also, within ",
+   "Mohit Surana: Sir, congratulations on the great set of numbers. You have been outperforming the numbers "
+  ],
+  "reasoning": "Pre-sales grew 137% in FY26 and 176% in H1 FY27, far faster than the Mumbai market, the pipeline expanded to 24 projects (~Rs20,000cr GDV) and the company entered new micro-markets (Bandra, Prabhadevi, Shivaji Park) and luxury commercial. Growth is off a small base and no share figures are given, so evidence of durable share gain is indirect."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "for FY26. In line with its long-term growth vision, the promoter group has voluntarily waived ",
+   "of approximately INR732 crores after issue expenses, of which INR550 crores earmarked for ",
+   "addition, our estimated project-level surplus stands at approximately INR9,500 crores over the ",
+   "realization, cost, and other relevant assumptions. It is important to distinguish this projected "
+  ],
+  "reasoning": "Recently listed (2025 IPO) with net cash, transparent IPO-fund utilisation updates and promoters waiving FY26 dividend; documents do not cover related-party dealings, pledging or auditor remarks. Heavy emphasis on projected project surpluses and pre-sales over cash collections, and promoter-led Chairman/MD, keep this at a cautious middle score."
+ },
+ "summary": "Sri Lotus Developers is a Mumbai ultra-luxury and luxury-commercial developer focused on society redevelopment in Juhu, Versova, Andheri, Bandra and Prabhadevi, listed in 2025 and net cash after its IPO. FY26 pre-sales grew 137% to Rs1,157cr (in line with guidance) with revenue of Rs769cr at a 36.5% EBITDA margin, and H1 FY27 pre-sales of Rs879cr keep the Rs1,800-2,000cr FY27 guide on track. The outlook depends on launching four projects worth Rs3,500-4,000cr GDV in H2 FY27 and converting pre-sales into collections as projects pass construction milestones.",
+ "red_flags": [
+  "Collections far behind pre-sales: Rs376cr collected in FY26 against Rs1,157cr pre-sales, and only Rs60cr in Q2 FY27",
+  "Net cash fell from Rs697cr (March 2026) to Rs494cr (September 2026) as business development and upfront approval fees consumed cash; operating cash flow positivity not guided",
+  "Launch timelines slipping: two upcoming projects pushed out about a year and Sky Plaza moved from H1 to H2 FY27",
+  "Prabhadevi (Rs800cr GDV) launch has contributed no pre-sales so far at premium pricing",
+  "Single-city, single-segment concentration in Mumbai luxury real estate as interest rates start rising",
+  "Management leans on projected project-level surpluses (Rs8,500-9,500cr) that are not accounting profits or cash"
+ ]
+}

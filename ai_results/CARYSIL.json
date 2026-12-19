@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Yes, I think we already have increased 5% price, but if",
+   "Chirag Parekh: I can just tell you range approximately it was I think between 15% to 20%.",
+   "Anand Sharma: So, Vaidik, this margin expansion came mainly from the raw material price, imported raw",
+   "So we are probably the lowest cost producer in premium category of branded sinks and now also"
+  ],
+  "reasoning": "Gross margins of ~54% and a recent 5% price increase show some ability to pass through MMA and freight costs, and FY26 EBITDA margin rose to 19.9%. But much of FY26's margin gain came from cheaper imported MMA, the company competes as the low-cost supplier to powerful retailers (IKEA, Lowe's, Home Depot), and it had to give 15-20% discounts to US customers to absorb tariffs, so pricing power is moderate."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Chirag Parekh: Yeah. Good question. I think this margin, unfortunately, we probably have missed our target",
+   "crores in FY25, reflecting strong growth of 30%, while EBITDA margin improved to 19.9% as",
+   "Limited, our subsidiary company, has commenced additional stainless-steel sink manufacturing",
+   "Sorry. It was no, no, sorry. I would like to clarify. Finally, I did clarify, it is quarter 4 FY27."
+  ],
+  "reasoning": "FY26 delivered 14% income growth (slightly below the 15-20% guide) with margins inside the 18-20% band, and the stainless-steel capacity came on stream as promised; management is candid about Q2 FY27's margin miss. Execution is weakened by long-running UK Surfaces decline, a delayed appliance launch, the group CFO's exit, and statements on timelines and targets that are sometimes loose or shifting."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "happy to understand that the bilateral trade tariff between India and the US agreed for the tariff",
+   "Second, I've always been saying that most of our",
+   "will definitely improve. And I think it should be all set for 2027 because by March, the BIS, you",
+   "So I think as you said, the UK is now -- has been -- is passing through a bit of rough time."
+  ],
+  "reasoning": "India's FTAs (UK, EU, Australia), the US tariff cut from 50% to 18%, weakness among European sink makers and BIS rules restricting appliance imports all favour an Indian exporter of quartz and steel sinks. End-markets are tied to soft UK/European housing and volatile freight and tariffs, so the tailwinds are real but uneven."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "focused on Quartz Sink. The company continues to gradually expand its presence across other",
+   "So for example, we have developed about 15 new customers in the last 3 quarters, which are big",
+   "We've extended our partnership with Home",
+   "So our business grew by 30% in the first half, and India contributed 21% of our revenue versus 19%"
+  ],
+  "reasoning": "Quartz sink volumes grew ~21% in FY26, stainless steel ~50% in Q4 on new OEM supply to Hafele and Kohler, and the company added Home Depot, Amazon US, Hafele in Australasia and 15 UK customers while European rivals weaken, all consistent with share gains. Surfaces are losing ground and share claims are management assertions without third-party data."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "` 125 Crore fund raised through QIP",
+   "We share a great relationship, but there are also personal challenges with him, so we cannot",
+   "businesses. From the balance sheet perspective, gross debt stood at INR270 crores as on 31",
+   "(%) 11.10 15.09 (26.47) Increase in shareholders' equity"
+  ],
+  "reasoning": "No auditor qualifications, pledging or unusual write-offs appear in the documents, and fund-raising was a disclosed Rs125cr QIP used for capex. Points of caution are the abrupt exit of the long-serving executive director and group CFO, a founder-chairman-centric style with promotional commentary, rising gross debt (Rs270cr) and standalone ROE falling to ~11% after dilution."
+ },
+ "summary": "Carysil is a Bhavnagar-based maker of quartz (composite granite) and stainless-steel kitchen sinks, exporting mainly to large retailers and OEMs such as IKEA, Lowe's, Home Depot, Hafele and Kohler, with UK/US subsidiaries and a growing Indian brand business in faucets and appliances. FY26 consolidated income grew 14% to Rs932cr with EBITDA margin up to 19.9%, and H1 FY27 revenue grew 15% with margins pressured by freight and raw material costs. Growth depends on new quartz and steel capacity coming online by end-FY27, tariff and FTA developments, the Indian brand push toward Rs500cr, and turning around the weak UK surfaces unit.",
+ "red_flags": [
+  "Executive director and group CFO resigned in 2026; replacement not yet named",
+  "Revenue growth of 14% in FY26 below the 15-20% guidance; consolidated EBITDA margin fell to 19.4% in Q2 FY27",
+  "Heavy dependence on a few large export customers and US tariff policy; 15-20% discounts were needed during the 50% tariff period",
+  "UK Surfaces subsidiary in decline (revenue down ~25% in H1 FY27)",
+  "Gross debt of Rs270cr plus ongoing capex; standalone ROE fell to 11.1% in FY25 after the QIP",
+  "Planned ramp-up of advertising to ~5% of India sales could weigh on margins if discount cuts do not offset it"
+ ]
+}

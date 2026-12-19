@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "So, in spite of certain price being passed to the consumer, yet we haven't seen",
+   "Gross margins improved to 35.1%, ",
+   "taking price correction of close to 3% just post Diwali. We increase MRP and price correction",
+   "close to 1.7% of gross margin hit when we have seen a gross margin. Largely what we"
+  ],
+  "reasoning": "Bikaji has repeatedly taken ~3% price hikes plus grammage cuts in FY27 (April, Q1 and post-Diwali) without visible volume loss, and FY26 gross margin rose 290bp to 35.1% while EBITDA margin rose 120bp. Part of FY26's gain came from softer edible oil and PLI support (~150bp of EBITDA), and festive-season pricing lags still cost about 1.7pt of standalone gross margin in Q2 FY27, so pricing power is good but not dominant against Haldiram and regional players."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Manoj Verma: Yes. So, Shirish rightly said that 10.2% growth is not a good growth in that stuff. It will not be",
+   "EBITDA margin is 13.7%, upward of 120 basis points compared to last year. From a capacity perspective,",
+   "so delivered an overall volume growth of 7.7% and a top",
+   "We are looking at 17% plus growth at YTD level."
+  ],
+  "reasoning": "FY26 delivered ~14% revenue growth ex-PLI, 9.5% volume growth, margin expansion and the 3.5 lakh direct-outlet target, and THF retail doubled to over Rs100cr. However, the long-stated aim for focus markets to grow 1.3-1.5x core has repeatedly not been met, Western snacks guidance of 20%+ fell short (~7-8% in FY26), and labour disruption in Bikaner exposed single-location Bhujia supply risk."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "But certainly, this GST regime change would benefit the organized player",
+   "The organised sector is expected to capture more market share from",
+   "E-com Q-com has now became 3% of overall business,",
+   "the PLI of approximately INR50 Crores and next year it will not be there. So, at the EBITDA"
+  ],
+  "reasoning": "The cut in GST on namkeen to 5%, steady shift from unorganised to branded snacks and sweets, and fast growth in quick commerce and exports support the category for years. Offsets are the end of PLI incentives after FY27, volatile pulse/edible oil/packaging costs, and mature core markets growing ~13%."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Bikaji’s performance of whatever we are doing now is doing -- is ahead",
+   "Ethnic Snacks grew at 19.7% in this quarter.",
+   "So, we see a double-digit market share in next 3 to 5 years, maybe around 11%, 11.5% kind.",
+   "has added more than 40,000 direct outlets in FY26, taking the total"
+  ],
+  "reasoning": "Volume growth of 16% in Q4 FY26 and ~15% in snacks in Q2 FY27, direct outlet additions of 40,000+ a year, exports and e-commerce growing 50-75%, and management's claim of beating the category in focus states point to steady share gains, aided by GST pressure on small regional players. Share data are management assertions, focus-market growth has been uneven, and Western snacks hold only ~1.1% share."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "one thing which we have recently lost a Chairman on 23rd of April. This was a great",
+   "And there was 50 basis points some provision for doubtful debt, which we",
+   "30% stake, and we will be having 70% stake in our company in Bikaji Bakes, a separate company ",
+   "Rishabh Jain: This is including PLI."
+  ],
+  "reasoning": "The documents show no auditor qualifications, pledging or equity dilution, and management is fairly transparent on PLI inclusion and one-offs. Points to watch: founder-chairman's death in April 2026 and succession, a one-time doubtful-debt provision, and a growing web of subsidiaries and JVs (THF, Ariba, Bikaji Bakes, Nepal JV) that raise related-party and capital-allocation questions."
+ },
+ "summary": "Bikaji Foods is India's second-tier national ethnic snacks brand (Bikaneri bhujia, namkeen, packaged sweets, papad, Western snacks) with strong core markets in Rajasthan, Bihar and Assam, plus exports and a fast-growing premium sweets retail chain (THF). FY26 revenue reached Rs2,994cr with 9.5% volume growth and EBITDA margin of 13.7%, and H1 FY27 snacking grew ~20% helped by the GST cut and heavy advertising, with guidance of ~17% full-year growth and 13-13.5% EBITDA margin. The key questions are whether focus states and Western snacks can finally scale, and how margins hold once PLI incentives end and input costs stay volatile.",
+ "red_flags": [
+  "PLI incentives (~Rs50cr, ~150bp of EBITDA) end after FY27, creating a margin gap management expects to take 1.5-2 years to close",
+  "Focus-market and Western-snacks growth repeatedly below management's stated aspirations",
+  "Concentration of Bhujia production in Bikaner with migrant labour; Q1 FY27 production disrupted by Bengal elections",
+  "Founder chairman died in April 2026; one-off doubtful-debt provision taken in Q4 FY26",
+  "Growing set of subsidiaries and JVs (THF, Ariba Foods, Bikaji Bakes, Nepal JV), some loss-making or low-utilisation"
+ ]
+}

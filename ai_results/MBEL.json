@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "Keyur Shah Yes, so, Nirav, about gross margin, the H1 gross margin is about 32%. The margin has slightly ",
+   "currently largely with fixed order basis. So, all the price rise that had happened in Q2, the new ",
+   "absorb a part of the freight. So that is also helping us for the same. ",
+   "by 2% versus INR44 crores in Q4FY25. EBITDA margins stood at 11.9% compared to "
+  ],
+  "reasoning": "Largely fixed-price contracts mean steel price rises and war-driven freight hit margins before they can be repriced: gross margin fell 1.5-2 points in H1 FY27 and EBITDA margin slid from ~14% (Q4 FY25) to ~11-12%, with management declining to give margin guidance. Customers sharing part of the freight and better export margins show some, but limited, pricing leverage in a competitive PEB market."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "delivering our FY26 outlook. We expect the topline to be around INR1,250 crores with EBITDA ",
+   "INR1,259.7 crores in FY26, while Q4 FY26 revenue increased by 16% to INR363.7 crores. This ",
+   "production under Phase 1 of the Brownfield expansion at our PEB manufacturing facility in ",
+   "Sanand, Gujarat, effective October 26th, 2026. The expansion has added 20,000 metric tons of "
+  ],
+  "reasoning": "FY26 revenue of Rs1,260cr met the ~Rs1,250cr guide and H1 FY27 revenue grew 24% against a 25%+ full-year guide, while the IPO-funded Sanand expansion was commissioned roughly on schedule (guided end-Q1/early-Q2, delivered late October). EBITDA margin of ~12.5% in FY26 slightly missed the 12.75% guide and margins have since slipped further, with margin guidance withdrawn."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "buildings and the continuing shift from conventional construction methods towards faster, more ",
+   "growth over FY27, FY28 and FY29, driven by increasing adoption of AI, cloud services and ",
+   "For domestic, for Phenix, we have current inquiries in excess of 2.5 lakh tons. So that will be ",
+   "the export dispatches, and that's all firmed up and lined up. The duty is 25%, we don’t see any "
+  ],
+  "reasoning": "Structural shift from conventional construction to pre-engineered steel buildings, plus demand from data centres, warehousing, railways and manufacturing capex, supports multi-year growth. US tariffs of 25%, slower order conversion over two quarters, freight and steel volatility temper the export side."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Malav Patel: See we are already at about 10% to 12% market share?.  It is already, it is already in double ",
+   "our market share increases from 12% to 15% and thereon. And with that our capacity will reach ",
+   " And then Proflex we want to maintain our predominant market share of 75%, and if the Agri ",
+   "During Q3 FY26, we secured the single largest export order to date valued at INR212 crores "
+  ],
+  "reasoning": "Revenue growth of 24-27% with a 10-12% share of organised domestic PEB, a dominant ~75% share in Proflex self-supported roofing, a record Rs212cr US export order and first hyperscaler data-centre and high-rise orders indicate share gains. Share figures are management estimates and capacity additions are needed to lift share further."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   " Out of the net IPO proceeds of INR259.32 crores, INR155.27 crores have been utilized so ",
+   "far. That is, 60% of the funds have been utilized as on 30th September 2026. During the ",
+   "MANAGEMENT: MR. CHIRAG PATEL – JOINT MANAGING DIRECTOR  ",
+   "avoid giving you any guidance as far as that goes. But growth, as far as top-line growth, I have "
+  ],
+  "reasoning": "Recently listed company with regular disclosure of IPO-fund utilisation; the documents do not cover related-party transactions, pledging or auditor remarks. Promoter-family joint MDs and the withdrawal of margin guidance amid volatility keep this at a cautious middle score."
+ },
+ "summary": "M&B Engineering makes pre-engineered steel buildings and structural steel (Phenix) and self-supported roofing (Proflex) from plants in Sanand and Cheyyar, with growing exports to North America. FY26 revenue grew 27% to Rs1,260cr in line with guidance, and H1 FY27 revenue rose 24% to Rs676cr with an order book of Rs1,109cr, though EBITDA margins have compressed to ~11-12% on steel and freight costs. Capacity is rising from 104,000 to 154,000 tpa by Q3 FY28 and new data-centre, high-rise and European/West Coast export opportunities underpin a 20%+ CAGR target, with margin recovery the key uncertainty.",
+ "red_flags": [
+  "EBITDA margin compressed from ~14% in Q4 FY25 to ~11-12% in FY26-H1 FY27; EBITDA grew only 12% in H1 FY27 versus 24% revenue growth",
+  "Fixed-price contracts expose margins to steel and freight spikes; management has withdrawn margin guidance",
+  "Slower conversion of inquiries to orders over two quarters and 25% US tariffs on exports",
+  "Cheyyar plant utilisation only 55-60% while new capacity is being added",
+  "40% of IPO proceeds still to be deployed"
+ ]
+}

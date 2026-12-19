@@ -1,0 +1,54 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "no foreign exchange earnings and outgoing during the year under review."
+  ],
+  "reasoning": "Documents are directors'-report boilerplate and an empty SEBI prospectus page; nothing on yarn pricing or margins. Middle score, low confidence."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Ratings Previous Ratings Rating Action Complexity Indicator",
+   "IVR BBB/Stable [IVR Triple",
+   "B with Stable Outlook] Upgraded Simple"
+  ],
+  "reasoning": "The only performance signal is a credit-rating upgrade (long-term IVR BBB to BBB+, short-term A3 to A2) with long-term facilities reduced from Rs57.26 cr to Rs51.15 cr, suggesting improving financial health. No guidance, capacity or results data, so low confidence."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "no foreign exchange earnings and outgoing during the year under review."
+  ],
+  "reasoning": "No industry discussion; the company is a purely domestic textile spinner with no exports. Middle score, low confidence."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "During the financial year under review, the Company did not undertake any mergers,"
+  ],
+  "reasoning": "No information on customers, volumes or share."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "The Auditors' Report does not contain any qualification, reservation,",
+   "Explanation/Comments from Board for CARO Report Comments: The Company is in",
+   "process of the transfer of unspent CSR amount into “Unspent CSR account of F.Y.2025-26”. The",
+   "Report does not contain any qualifications, reservations or"
+  ],
+  "reasoning": "Unqualified statutory and cost audit reports and a rating upgrade, but the CARO report flags unspent CSR not yet transferred, the secretarial audit has unspecified exceptions ('except as disclosed in the report'), and the statutory and secretarial auditors are both being replaced. A SEBI prospectus filing in July 2026 indicates a new or migrated listing with little public track record."
+ },
+ "summary": "Aastha Spintex is a Gujarat-based textile spinning company with no export earnings that appears to have filed a final prospectus with SEBI in July 2026. The documents give no business, financial or industry discussion; the only signals are a credit-rating upgrade to IVR BBB+/A2 and a cut in long-term bank facilities. The outlook cannot be judged from the material provided.",
+ "red_flags": [
+  "CARO remark on unspent CSR amount not yet transferred to the Unspent CSR account",
+  "Secretarial audit report clean only 'except as disclosed in the report' (exceptions not shown in the excerpt)",
+  "Statutory auditor and secretarial auditor both changing for FY27",
+  "Recently filed prospectus; MD&A not included and the prospectus document is only a web navigation page, so no operating data is available"
+ ]
+}
