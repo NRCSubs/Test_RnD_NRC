@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "It will be compared because we are just keeping the fixed margins. Whatever the cost comes, we just keep the margins fixed on.",
+   "EBITDA margin stood at 29.48% while diluted EPS improved to INR10.74",
+   "B2B will try to squeeze you by saying, okay the thing is okay what price you will charge.",
+   "And so the EBITDA margin fell to 27.8% from 29% last year."
+  ],
+  "reasoning": "Reported EBITDA margins near 28-33% look rich for jewellery, and management claims cost-plus pricing on handcrafted Polki. However, ~78-80% of sales are B2B, where buyers squeeze prices, and management refused to split gold versus volume, so pricing power is unproven."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "Diwali will be tough because what is happening is, the structure is ready.",
+   "Meanwhile, the development of our flagship store in Jaipur is progressing well, with construction completed and interior work currently underway.",
+   "See, actually achievable growth rate is always dreamt. I think so. It's just about your dream.",
+   "our capacity utilization was around 31% in FY26."
+  ],
+  "reasoning": "Revenue grew ~34% in FY26 and ~29% in H1 FY27, but Q4 FY26 sales fell year on year and the Jaipur flagship timeline has slipped repeatedly (Diwali, then November, then still in interiors). Capacity utilisation is ~31%, and management declines to give data-based guidance."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "India has around 70 to 80 lakhs weddings happening every year, everybody of us know this.",
+   "The Indian jewelry market is witnessing an encouraging shift in consumer preferences.",
+   "luxury jewellery segment was a bit affected due to escalation in the war from January to March."
+  ],
+  "reasoning": "Bridal and premiumisation demand for handcrafted Polki jewellery is a real driver, and the shift from unorganised to organised jewellers helps. Market sizing is back-of-envelope, and high gold prices and geopolitics have caused volatility."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Our active customer base increased from 96 to 274 customers.",
+   "your sales are actually reduced from 60 crores last quarter to 43 crores in this this year.",
+   "So we -- this year we are targeting it as the stores will be coming in the end of year."
+  ],
+  "reasoning": "Customer count nearly tripled and revenue grew ~30%+, but Q4 FY26 sales fell while organised peers grew strongly. There is no share data, and retail expansion has not started yet."
+ },
+ "governance": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "During the year the company has accepted borrowings from its Directors and his/their relatives",
+   "in the books we have INR169 crores of, inventory.",
+   "and the remaining is the general corporate purpose proceeds based on the management of the business requirement.",
+   "This particular thing we can inform you on email."
+  ],
+  "reasoning": "Promoter-family loans of ~₹20 crore were repaid during the year, inventory of ₹169 crore is roughly 10 months of sales and mostly finished goods, and IPO-proceed use is vague. Management could not give basic disclosures such as customer concentration or a gold/stone split on the calls."
+ },
+ "summary": "Advit Jewels (Rambhajo) is a Jaipur-based, recently listed SME maker of handcrafted Kundan-Polki bridal jewellery that sells ~80% B2B and is now pushing into B2C through a 30,000-35,000 sq ft Jaipur flagship, a Delhi store and franchises. FY26 revenue grew ~34% to ₹167 crore at ~29% EBITDA margin, and H1 FY27 revenue rose ~29% to ₹94.5 crore, but Q4 FY26 was weak and inventory has swelled to ₹169 crore. The outlook depends on a retail rollout that is delayed and still being defined, led by promoters who are reluctant to give quantified guidance or disclosures.",
+ "red_flags": [
+  "Inventory of ₹169 crore vs ₹94.5 crore H1 revenue (~10+ months), mostly finished goods, rising ₹27.7 crore in Q2",
+  "Large borrowings from directors and their relatives (~₹20 crore) repaid in the year; related-party funding history",
+  "Jaipur flagship store timeline has slipped repeatedly (Diwali → November → year-end)",
+  "Q4 FY26 sales fell YoY (~₹60 crore to ₹43 crore) while peers grew",
+  "Capacity utilisation ~31%",
+  "Management avoids quantified guidance and could not provide customer-concentration data",
+  "IPO proceeds partly parked for 'general corporate purpose' with vague deployment",
+  "Reported KPI of product count cut from 21 to 10 by reclassification"
+ ]
+}

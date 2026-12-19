@@ -1,0 +1,66 @@
+{
+  "pricing_power": {
+    "score": 7,
+    "confidence": "medium",
+    "quotes": [
+      "Wherever there were no long-term contracts, we passed on.",
+      "our products are used in a very small quantity, typically 0.1% to 0.5%.",
+      "So because of this situation, all the customers have agreed that they will take all the risk for",
+      "EBITDA margin for the FY '26 stood at 20.4%."
+    ],
+    "reasoning": "The additives are a tiny, approval-locked share of customer cost, so most input and freight inflation is passed on, and EBITDA has held near the guided 18-20%+ through cycles. Annual contracts did force the company to absorb some raw-material spikes, however, and consolidated EBITDA margin slid from 25.2% (FY24) to 22.6% (FY25) and 20.4% (FY26)."
+  },
+  "management_execution": {
+    "score": 5,
+    "confidence": "medium",
+    "quotes": [
+      "As previously mentioned, construction will commence soon and is expected to be completed",
+      "able to start at least in the second half of 2028.",
+      "going to be flat, absolutely flat because I cannot add any additional capacity.",
+      "one year, they said that, sorry, we can't give you the land."
+    ],
+    "reasoning": "The balance sheet is conservative and debt-free with ~₹1,150 cr cash, and management is candid that growth will be flat. But capacity has been effectively frozen since Patalganga (2022): the Gujarat land fell through, and JNPA commissioning has slipped from the FY26-27 implied in 2024 to H2 FY28, leaving several years of stagnant volumes."
+  },
+  "tailwinds": {
+    "score": 6,
+    "confidence": "medium",
+    "quotes": [
+      "in India it is a little bit higher, maybe 8% to 10%.",
+      "And people now want everything based on the safe chemistry, green chemistry.",
+      "So I believe that palm oil prices will continue to increase",
+      "Of course, the cost will definitely -- it will impact the cost, but there is no other way because"
+    ],
+    "reasoning": "There are durable structural drivers: substitution of petrochemical inputs with bio-based additives, clean-label regulation, China+1 sourcing and Indian end-market growth of ~8-10% (5-6% globally). Offsetting these, palm-oil diversion to biodiesel, freight disruption and US tariffs are real near-term headwinds."
+  },
+  "market_share_gain": {
+    "score": 3,
+    "confidence": "medium",
+    "quotes": [
+      "I cannot take any big account, new account till",
+      "And the export customers, we explained them very well. We convince them",
+      "year 2026. The revenues from the operation is up by 4.3% amounting to INR 2,365 crores from",
+      "comparatively much smaller and much younger compared to them."
+    ],
+    "reasoning": "With every plant full, the company is turning away new accounts and rationing export customers, so revenue grew only 4.3% in FY26, mostly from price, and management guides flat volumes until FY28. Share gains depend on JNPA, the US plant and the Malaysian acquisition, none of which yet contributes."
+  },
+  "governance": {
+    "score": 6,
+    "confidence": "medium",
+    "quotes": [
+      "Of the proposed 80% stake, 50% will be acquired from Smoothex Chemicals Private Limited, a",
+      "promoter group entity",
+      "Net Profit/(Loss) after Tax 34,637.57 37,866.25 41,707.40 41,049.64",
+      "It is not in the interest of the company."
+    ],
+    "reasoning": "There is no debt, dilution or pledging in the documents, and the board meets independence norms. Negatives: the ₹83 cr Malaysian acquisition buys largely from a promoter-group entity; the board has five promoter-family executive directors; investors get only one call a year and little detail on capex or capacity; and the annual reports contain sloppy figures (FY25 standalone PAT shown as ₹37,866 lakh vs ₹38,966 lakh, and standalone PAT presented alongside consolidated revenue in the FY26 MD&A)."
+  },
+  "summary": "Fine Organic is India's largest maker of oleochemical-based specialty additives (food emulsifiers, polymer, personal-care and feed additives), with ~57% of revenue from exports, sticky approval-led customer relationships and a debt-free balance sheet holding ~₹1,150 cr cash. All plants are full, so FY26 revenue grew just 4.3% to ₹2,365 cr while EBITDA margin compressed to 20.4% on raw-material inflation, and management guides flat volumes until the ₹700-750 cr JNPA SEZ plant starts in H2 FY28. Further growth depends on JNPA, a US plant whose capex is not yet disclosed, and the Malaysian OFM acquisition, so the next two years carry execution risk and little earnings growth.",
+  "red_flags": [
+    "Related-party acquisition: 50% of the 80% Oleofine (Malaysia) stake is bought from Smoothex Chemicals, a promoter-group entity",
+    "Capacity expansion repeatedly delayed (Gujarat land cancelled; JNPA commissioning slipped to H2 FY28), with management guiding flat volumes until then",
+    "EBITDA margin declining for three straight years (25.2% to 22.6% to 20.4%) as raw-material costs rise",
+    "Inconsistent figures in the annual reports (FY25 standalone PAT ₹37,866 lakh vs ₹38,966 lakh; retained-earnings closing balance differs between table and text)",
+    "Limited disclosure: one earnings call a year, and management declines to give capex for the US plant or capacity and revenue potential for new plants",
+    "Employee costs up ~15% in FY26 against 4% revenue growth"
+  ]
+}
