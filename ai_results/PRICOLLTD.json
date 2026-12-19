@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "P.M. Ganesh: See, Preet, it is something like this. See, we have indexed with our customer as pass-through ",
+   "competition will undercut us. So, 12.5-13% margin is what I have always maintained is the ",
+   "impact is so huge that they cannot pass on the entire thing to the end customer who is the ",
+   "to continue for at least a few quarters before it is getting normalized. And that is the reason "
+  ],
+  "reasoning": "Contracts index raw material and forex costs with a quarter or half-year lag, so ordinary cost swings are largely recovered. But management says it cannot fully recover the first-time PCB, memory and labour cost increases (an estimated 1-2% EBITDA hit). It also caps its own margin at 12.5-13% because competitors would otherwise undercut it. This is a typical auto-component supplier dealing with powerful OEMs, not a business with real pricing power."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "yes, 2022, I had given a guidance that for FY26, we will hit the INR 4000 crore mark with about ",
+   "a debt equity ratio of less than 1:1. I am happy to note we have hit that mark, but with next to ",
+   "in my earlier call, so that is one area where we failed to deliver. And our goal is to take it to ",
+   "to cater to the new businesses from customers that didn't exist before. So, we are well on track "
+  ],
+  "reasoning": "Management met its 2022 target of about Rs4,000cr revenue in FY26 with near-zero net debt, grew ACFMS about 30% as guided, says P3L (the acquired polymer business) is on track to double, and grew H1 FY27 revenue 30%. Management openly admits the export target was missed (7% of revenue vs 20% aimed). The sudden sale of the core DICVS business shortly after talking about finding a partner, and EBITDA margins slipping to about 11.6%, keep the score below 8."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "very robust. And you would have seen two-wheeler has recorded the highest growth ever in ",
+   "34.34%. In terms of industry outlook, demand continues to be robust, but the resumption of ",
+   "growth of the company, we do believe that there will be softening of earnings and slowing of "
+  ],
+  "reasoning": "Two-wheeler volumes are very strong (about 35% growth in Q2 FY27), and electronics content per vehicle is rising as buyers move to TFT clusters, digital PV clusters and connected-vehicle features. Offsetting this, the West Asia crisis has caused a weak rupee, sharp increases in polymer, aluminium, memory and freight costs, and policy-driven wage hikes. Management itself warned of slowing auto demand."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "market share by volume and increased our market share by value. Competition has always ",
+   "TATA cars are coming out with Pricol’s clusters and we are increasing our market share with ",
+   "industry during the first Q1 has grown by about 23% and the PRICOL has grown by 28%. That ",
+   "P.M. Ganesh: I think market share, definitely we have not lost. And we have gained some market share "
+  ],
+  "reasoning": "Pricol grew 28% vs 23% for two-wheelers in Q1 FY27 and about 35% in Q2. It supplies clusters on 75-80% of Tata cars, has won new Honda business in polymers, and an external study found it held share by volume and gained by value in clusters. An analyst pointed to new competitors entering at the largest OEM, and the share claims come from management."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "shareholders' questions with regard to the proposed stake sale of promoter holding in the yet-",
+   "have listed and gotten a fair value because you have already seen the stock market reaction on ",
+   "Vikram Mohan: I am sorry, I am bound by contract not to reveal certain number and I will not be able to do it. ",
+   "regrouped to borrowing. That is the borrowing which you can see in the short-term borrowing. "
+  ],
+  "reasoning": "The Mohan family agreed to sell its entire stake in the soon-to-be-demerged core DICVS business (about 60% of revenue) to Warburg Pincus for Rs1,663cr, before the entity lists. The stock reaction suggested minority holders were unhappy with the valuation, and management withheld key details citing contract terms. The CMD will step down from that business. The board is promoter-family heavy. On the positive side, there is little net debt, no equity dilution and the dividend is conservative; the bill-discounting reclassification came from a regulatory change."
+ },
+ "summary": "Pricol makes two-wheeler and car instrument clusters and connected-vehicle electronics (DICVS, about 60% of revenue), fuel and water pumps and actuation products (ACFMS, about 20%) and polymer components (P3L, about 20%). FY26 revenue rose 51% to just under Rs4,000cr at a 12.4% EBITDA margin, and H1 FY27 grew about 30%. The promoters are demerging DICVS and selling their whole stake in it to Warburg Pincus, which leaves Pricol Ltd as an ACFMS-plus-polymer business with a large Rs700cr capex programme. Near-term margins are squeezed by West Asia-driven input and currency costs that can only partly be passed on.",
+ "red_flags": [
+  "Promoter family selling its entire stake in the soon-to-be-demerged core DICVS business to Warburg Pincus before listing; analysts said minority shareholders were unhappy with the valuation and key terms were not disclosed",
+  "EBITDA margin squeezed to about 11.6-11.8% as first-time PCB, memory, labour and freight cost increases can only partly be recovered from OEMs",
+  "Large Rs700cr capex cycle plus fresh debt planned for the remaining ACFMS and polymer businesses; polymer capacity is running at about 100% utilisation",
+  "Export target of 20% of revenue missed (about 7%)",
+  "Customer and vendor bill discounting reclassified from payables into borrowings after a regulatory change"
+ ]
+}

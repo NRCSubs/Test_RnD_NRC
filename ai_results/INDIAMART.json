@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Dinesh Chandra Agarwal: Earlier, it was Rs. 3,000 plus tax on a monthly basis. And Rs.",
+   "28,500 plus tax on an annual basis. Now it is Rs. 4,000 plus tax",
+   "ARPU grew by 8% and ARPU of top 10% suppliers grew by",
+   "reflecting net decline of 1,850 suppliers during the"
+  ],
+  "reasoning": "As India's dominant B2B classifieds platform IndiaMART has raised ARPU at ~9% CAGR (8% in FY26, 11% for the top 10%), pushed through a ~33% Silver-tier price hike, and runs 33-37% EBITDA margins with upfront collections. But the hike visibly cost volume: gross additions fell and Silver churn rose, so paying suppliers declined for several quarters. Pricing power is strong at the Gold/Platinum end and weaker in the entry tier."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "around April, May, June. So one more quarter of maybe",
+   "we know that last two years we have been flatter on the total customer",
+   "ago, that until 4-5 quarters, we were actually thinking that it is",
+   "IndiaMART, we have been guiding long-term 33% margin."
+  ],
+  "reasoning": "Management delivers on its margin (33%+) and ARPU (6-8%) guidance, generates strong cash, returns capital and is unusually candid about product blind spots and misdiagnosis. But the core growth problem is unresolved: paying suppliers have been flat for two years, the promised recovery in gross additions by April-June 2026 did not happen (net declines of 1,850 and 615 in the next two quarters), and roughly Rs750cr put into investee companies has produced mostly loss-making associates."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "increasingly transition toward online discovery, digital",
+   "With over 79 Mn enterprises employing over 328 Mn persons,",
+   "we have lost about 10% to 15% from the best ever highs. Now,"
+  ],
+  "reasoning": "MSME formalisation (Udyam and GST registrations), digital adoption and government digitisation programmes are long-term tailwinds for B2B discovery and accounting software. These are offset by a real structural threat from AI search and LLM answers diverting Google traffic, which management says has cut unique business enquiries 10-15% from their peak."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "CAGR – 8%      YoY – 1%",
+   "we know that last two years we have been flatter on the total customer",
+   "the cloud side. But Tally remains the market leader with more",
+   "Revenue for the year grew by 81% to `  1,191 Mn and Deferred"
+  ],
+  "reasoning": "IndiaMART is already the clear leader in Indian B2B classifieds, but paying suppliers grew only 1% in FY26 and have since declined, while enquiries and active buyers are falling, so there is no evidence of gaining share in the core business. BUSY is growing fast (~44% normalised revenue growth, ~45K new licences a year) but remains small against Tally's stated 60-70% share."
+ },
+ "governance": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "So we are not. 100% of our expense are expensed out, whether it is in",
+   "Stock Options allotted during the Financial Year",
+   "135 crores. This includes onetime fair valuation gain of about",
+   "On the BUSY, I think we had made some accounting changes, which"
+  ],
+  "reasoning": "Conservative accounting (no capitalisation of software or manpower cost), minimal dilution (55,000 ESOP-trust shares in FY26), large dividends (Rs 60/share including a special dividend) and no internal-control weaknesses reported. Minor concerns: other income relies on one-off fair-value gains (Rs82cr Baldor revaluation) and volatile treasury MTM, associates lost ~Rs548mn in FY26, BUSY billing-methodology changes distort reported growth, and the company stopped disclosing total traffic data."
+ },
+ "summary": "IndiaMART InterMESH runs India's largest B2B online classifieds marketplace (about 220K paying suppliers, 230mn registered buyers), monetised through upfront subscriptions, plus the BUSY accounting software business and a portfolio of minority SaaS, logistics and fintech investments. FY26 consolidated revenue grew 13% with ~34% EBITDA margins and strong cash generation, but net profit fell 14% because of lower treasury income and associate losses, and growth now comes almost entirely from ARPU rather than supplier additions. The outlook depends on fixing Silver-tier churn to restart supplier growth, defending buyer traffic against AI-led search, and scaling BUSY and new credit facilitation, with an ample Rs 3,200cr+ cash pile as a buffer.",
+ "red_flags": [
+  "Paying supplier count flat for two years and declining in Q4 FY26, Q1 FY27 and Q2 FY27 after the Silver price hike; management's expected recovery did not materialise",
+  "Unique business enquiries and active buyers down 10-15% from peak as AI search and LLMs divert traffic; total traffic disclosure discontinued",
+  "Consolidated net profit fell 14% in FY26; earnings depend on volatile treasury MTM (negative other income in Q4 FY26 and Q2 FY27) and one-off fair-value gains such as Rs82cr on Baldor",
+  "About Rs750cr deployed across 13 strategic investments, mostly loss-making associates (share of associate losses ~Rs548mn in FY26)",
+  "BUSY growth figures muddied by billing-methodology and payout-structure changes (81% reported revenue growth vs ~44% normalised)",
+  "Elevated margins partly reflect deliberately reduced customer-acquisition spending, which management says will rise when churn improves"
+ ]
+}

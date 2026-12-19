@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Gross Margin 58.17% 56.90%",
+   "EBITDA Margin (excl. other income) 16.91% 16.98%",
+   "Industry through its brand “ROLON”.",
+   "fluctuations in raw material prices, and evolving geopolitical landscape"
+  ],
+  "reasoning": "Gross margin has risen steadily (54.8% FY24 to 58.2% FY26) and EBITDA margin has held around 17% through raw-material volatility, consistent with a branded (ROLON) chain business with some pass-through ability. However, PAT margin slipped from 12.2% to 11.1% and the MD&A gives no explicit evidence of price increases, so confidence is low."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "of 19.39% over previous financial year 2024-25",
+   "Net profit after Tax of the Company also improved to ` 31,874.29",
+   "Fixed Assets (Plant & Machinery) 92,901.04 68,843.87",
+   "Interest Coverage Ratio (Ratio) 13.00 21.76"
+  ],
+  "reasoning": "Steady, conservatively financed growth (FY25 revenue +9.9%, FY26 income +19.4%) with debt/equity at 0.06 and RoCE near 20%, but heavy capex (P&M up ~35% in FY26 after ~40% in FY25) has not yet lifted returns, with RoE/RoCE drifting down and PAT growing only 5.5%. The MD&A contains no guidance, so delivery versus promises cannot be assessed."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Government of India’s Production Linked Incentive (PLI) scheme are seen as key enablers for boosting the country’s",
+   "The increase in market share of EV Segment offers a challenging",
+   "short-term cuts in GST rates",
+   "trade and tariff wars which may lead to instability and volatile"
+  ],
+  "reasoning": "Auto demand in India (helped by GST cuts and rural consumption) supports the replacement and OEM chain business, but the MD&A only cites generic macro drivers. EV adoption is described as a 'challenging' opportunity, as EVs reduce engine timing-chain content, so the structural tailwind is mixed."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "LGB has continued to generate market growth and improved profitability.",
+   "Transmission 2,30,975.23",
+   "Metal Forming 76,587.39",
+   "increase our presence throughout the region as we grow with new and existing products and"
+  ],
+  "reasoning": "FY26 segment sales grew ~19% (transmission +16%, metal forming +30%), likely ahead of two-wheeler industry growth, but the documents give no share figures, customer wins or competitor comparison. A middle score with low confidence."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "` 3,14,403.77 lakhs against ` 2,63,351.54 Lakhs in the previous financial year 2024-25",
+   "employees in the Company stands at 2,242.",
+   "The Company has engaged a reputable external firm to support the Internal Audit function for",
+   "Debt Equity Ratio (Ratio) 0.06 0.05"
+  ],
+  "reasoning": "Low leverage and an outsourced internal audit function are positives, and no auditor qualifications appear in the excerpts, but the MD&A is boilerplate and silent on related-party dealings and pledging. The FY26 headline growth compares FY26 total income with FY25 revenue from operations, a mildly flattering presentation."
+ },
+ "summary": "L.G. Balakrishnan & Bros is a Coimbatore-based maker of automotive transmission chains, sprockets and tensioners under the ROLON brand, plus fine-blanked and machined metal-formed parts. FY26 revenue grew about 19% with gross margin expanding to 58%, but PAT rose only 5.5% as employee and other costs rose and returns eased under a heavy capex programme. The outlook rests on Indian two-wheeler and auto demand and new products, with EV adoption a long-term risk to engine-chain content and tariff uncertainty a near-term risk.",
+ "red_flags": [
+  "PAT growth (5.5%) far lagged topline growth (19.4%) in FY26, with PBT margin falling from 16.3% to 14.9%",
+  "FY26 MD&A compares current-year total income with prior-year revenue from operations, overstating like-for-like growth",
+  "Plant and machinery rose ~35% in FY26 and ~40% in FY25 while RoE/RoCE drifted down and interest coverage fell from 21.8x to 13.0x",
+  "Permanent headcount reported down from 2,948 to 2,242 while employee cost/revenue rose, unexplained in the MD&A",
+  "EV transition threatens engine timing-chain content, acknowledged only as a 'challenging' opportunity"
+ ]
+}

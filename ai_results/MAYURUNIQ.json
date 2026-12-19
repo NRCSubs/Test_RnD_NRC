@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "customer. And we have got, we have got price increases in the past also, which you have seen",
+   "So obviously, we have not taken a price increase in the export market but you also have to look",
+   "practical rise is raised because we are not in a monopoly business and in automotive it takes",
+   "sustainable margin will be 25 plus 1% or 2%. But last quarter, it was abnormally high because"
+  ],
+  "reasoning": "Mayur has held roughly 25% EBITDA margins with gross margins of 52-57%, passed through the 2020-22 PVC spike, and FY26 realisation grew ~15% on ~5% volume growth helped by an export/auto mix with dollar-fixed prices. But management admits it did not take export OEM price increases through the 2026 raw-material and freight spike, faces price competition in footwear and retail furnishing, and concedes it is 'not in a monopoly business'."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Arun Bagaria: It is happening now, maybe we are just giving a conservative figure, but it is happening above",
+   "line. But instead of putting it in South India, we have found space in an existing facility only.",
+   "and all. But still we are operating at 25% capacity utilization. And to get the breakeven, we need",
+   "there is an increase of 28.44% in the financial year"
+  ],
+  "reasoning": "Delivery has been decent: consolidated PAT rose 22% in FY25 and 28% in FY26, auto exports rose from Rs194cr to Rs290cr, and margins stayed at or above the 25% guide. Against that, growth guidance keeps drifting (export 20%+ cut to 15-20%; topline 15% then 10-12% then 10-15%), the South India and overseas plants have been 'under evaluation' for years and the South plant was replaced by a brownfield line, the PU plant runs at ~25% utilisation below breakeven, and explanations of numbers on calls are often confused or contradictory."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "supplying for them in the South African market right now. So the impact of zero duty, it will",
+   "their de-risking policies. So it's a very positive sentiment. Cannot comment that, how much",
+   "Vinod Sharma: Basically, market is not responding well in U.S. for last 2 quarters. And the customers are not"
+  ],
+  "reasoning": "The India-EU FTA, rupee depreciation, customer de-risking from China and rising leather-substitute content in Indian and global auto seating are genuine tailwinds. These are offset by a weak US auto market (the largest export destination), tariff uncertainty, West Asia freight and raw-material shocks, and cheap Chinese imports and price competition in domestic footwear."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Vinod Kumar Sharma: Please note down. Auto exports for the current year INR 290 Cr., and last year it was INR 194",
+   "on other models also. So suppose, earlier, we were supplying materials for 2 models. Now they",
+   "Mercedes-Benz and BMW. And they are currently buying from South Africa. We are",
+   "Domestic business is really growing. Our Footwear business is not growing because of local"
+  ],
+  "reasoning": "Clear wallet-share gains with US OEMs (Ford and Chrysler orders expanding from two to five models) and supply to BMW and Mercedes in South Africa drove ~50% growth in auto exports in FY26. Domestic business grew only ~4% in value and ~2% in volume, well below Indian auto production growth, footwear is losing to local price competition and the PU venture has not won volume."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "was not passed on the basis of remuneration part and the [perquisites 0:29:06]. So we'll revise",
+   "And this quarter, we tried to reduce our dispatches to U.S. and forced our warehouse to clear",
+   "Arun Bagaria: This year export is 386 and last year it was 285 and I am telling you the numbers on standard",
+   "the Buy-Back offer of 5,00,000 (Five Lakhs) fully paid-"
+  ],
+  "reasoning": "Shareholder-friendly capital returns (Rs40cr buyback in FY25, dividend raised to Rs6/share), CARE AA rating, no debt and related-party dealings described as arm's length with subsidiaries. Concerns: shareholders rejected a succession/remuneration resolution at the AGM, standalone results swing with dispatches to US subsidiary warehouses (making standalone growth and export claims unreliable), the Q4 FY26 margin was explained differently in successive calls, and the MD&A text on profit drivers is copied verbatim year to year."
+ },
+ "summary": "Mayur Uniquoters is India's leading maker of PVC synthetic leather for auto OEMs, the auto aftermarket, footwear and furnishing, with fast-growing exports to US OEMs (Ford, Chrysler) and to BMW and Mercedes in South Africa through overseas subsidiaries. FY26 consolidated PAT rose 28% on roughly 15% value growth and 25%+ EBITDA margins driven by export mix, and H1 FY27 grew about 18-25% with PAT up ~40%. The outlook depends on US auto demand and export ramp-ups, a ~5 lakh metre brownfield line due around early 2027 and a long-delayed overseas plant decision, while domestic footwear and the loss-making PU unit remain weak.",
+ "red_flags": [
+  "Shareholders rejected an AGM resolution on succession/remuneration; third-generation promoter family members joining the business",
+  "Standalone versus consolidated revenue swings with dispatches to US subsidiary warehouses (Q4 FY26 standalone +22% vs consolidated +9%; Q2 FY27 standalone +6% vs consolidated +18%), and quoted export growth figures (35% standalone vs ~13% computed by an analyst) conflict",
+  "Q4 FY26 margin spike attributed to operations and mix in the May call but called a 'onetime' forex effect in the August call; forex gains (~Rs30cr in FY26) and treasury fair-value swings are material to other income",
+  "PU plant at ~25% utilisation and below its ~40% breakeven after years of operation",
+  "Growth guidance repeatedly revised and overseas/South India capex plans deferred for years",
+  "MD&A explanation of profit drivers copied word-for-word between FY25 and FY26 annual reports",
+  "Concentration in a few US auto OEM customers amid a weak US car market and tariff risk"
+ ]
+}

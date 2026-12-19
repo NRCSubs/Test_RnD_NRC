@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "to move from setting up a unit to receiving regular orders. This raises the barrier to entry and",
+   "we are increasing our pricing as far as the gas and oil price increases and the steel",
+   "Our EBITDA margin was 29.81% and improvement of 313 basis points year-on-year",
+   "But yes, Wagon and the whole type of coaches, there is a competition."
+  ],
+  "reasoning": "EBITDA margin widened from ~21% to 26.8% in FY26 and ~30% in Q2 FY27, helped by the higher-margin air-spring mix and RDSO approval barriers that limit new entrants. But revenue comes from frequent competitive railway tenders, cost increases can only be built into future bids, and management expects a 1-2% margin hit from steel/oil/gas inflation."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "rose 39.22% to ₹322.06 crore, and the Company",
+   "surpassed the gross sales target of approximately",
+   "crores gross revenue of at least Rs. 450 crores. We continue to push hard on",
+   "Trade receivable came down to Rs. 42.97"
+  ],
+  "reasoning": "Frontier beat its FY25 and FY26 gross revenue guidance (FY26 revenue +39%, PAT +77%), built the air-spring business from 2022 to ~250 coaches a month, and funds capex internally while operating cash flow and receivables improved in H1 FY27. The FY27 Rs500cr gross target has been softened to Rs450-500cr after Q1 supply disruption, and FIBA commercialisation has been slow."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "The Indian Railways growth story is well-funded and multi-tiered in nature. We are",
+   "Our springs continue to be fitted on Vande Bharat Express. Tenders for 4,000 wagons",
+   "be no problem for as far as LHB coaches demands are concerned. And in the",
+   "corridor progress is little slow and they don't have tracks to run more trains for"
+  ],
+  "reasoning": "Indian Railways' push on LHB coach conversion, Vande Bharat, wagon procurement and locomotives directly drives demand for coil springs, air springs and forgings. The tailwind is policy-driven and concentrated in one customer whose tender timing can slip (wagon tender delays, slow freight-corridor progress), and LHB demand may taper after about three years."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Revenue from operations for the 2nd Quarter came in at Rs. 99.73 crores up by 20.54%",
+   "Air spring manufacturing began in 2022 and scaled through",
+   "competition where air springs are concerned and springs for Vande Bharat and spring",
+   "We are approved in Vande Bharat in all the"
+  ],
+  "reasoning": "Revenue growth of 39% in FY26 and ~20% in Q2 FY27 is well ahead of the railway freight and capex growth cited, and the company has won a meaningful position in LHB air springs and all Vande Bharat variants. No share figures are disclosed, and part of the growth reflects the overall railway procurement cycle rather than displacing competitors."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "with Frontier Alloy Steels Limited and in this regard to",
+   "Vishpa Rail Equipments Private Limited and in this",
+   "not contain any qualification, reservation or adverse remark",
+   "with related parties are on arms’ length basis. During the year,"
+  ],
+  "reasoning": "Auditors' reports carry no qualification or adverse remark, borrowings are negligible and there is no sign of dilution. However, shareholders were asked to approve material related-party transactions of up to Rs35cr with Frontier Alloy Steels (also a customer channel) and Rs20cr with Vishpa Rail Equipments, and the company is family-run (MD and WTD/CFO are both Bhatias)."
+ },
+ "summary": "Frontier Springs makes coil springs, LHB air springs (with a European technology partner) and forgings mainly for Indian Railways and wagon/coach builders. FY26 revenue rose 39% to Rs322cr with PAT up 77% and EBITDA margin at 26.8%, and after a supply-hit Q1, Q2 FY27 grew 21% with ~30% margins. Management guides Rs450-500cr gross revenue for FY27, at least 20% growth in FY28, a new Rs30cr railway product project and FIBA brake-system orders, all dependent on continued railway spending.",
+ "red_flags": [
+  "Heavy dependence on Indian Railways and its tender timing; a single government customer ecosystem",
+  "FY27 gross revenue guidance softened from Rs500cr to Rs450-500cr after Q1 raw material/supply disruption",
+  "Material related-party transaction approvals with related parties Frontier Alloy Steels (Rs35cr) and Vishpa Rail Equipments (Rs20cr)",
+  "Air spring business depends on imported bellows from a single partner (ContiTech); Q1 FY27 shipments were delayed",
+  "Input-cost inflation (steel, oil, gas) can be passed on only through future tenders, risking 1-2% margin compression",
+  "Guidance quoted in gross revenue rather than net revenue, which makes growth comparisons less clear"
+ ]
+}

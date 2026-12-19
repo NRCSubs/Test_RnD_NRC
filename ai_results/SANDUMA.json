@@ -1,0 +1,63 @@
+{
+ "pricing_power": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "Bahirji Ghorpade: Yes. Entire sales are through e-auction systems.",
+   "Realisation per tonne of manganese ore was ₹6,486 in FY26, as compared to ₹8,090 in the previous year.",
+   "Realisation per tonne of iron ore was ₹3,128 in FY26, as compared to ₹3,510 in the previous year.",
+   "Realisation per tonne of ferroalloys was ₹66,464 in FY26, as compared to ₹68,464 in the previous year."
+  ],
+  "reasoning": "Sandur is a commodity price-taker: all ore is sold through the court-supervised e-auction, and FY26 realisations fell about 20% for manganese ore, 11% for iron ore and 3% each for ferroalloys and steel. High mining margins (about 43% standalone operating margin) reflect low-cost captive mines and volume, not the ability to set prices."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "by 11 November 2024, within the originally committed timeline of 7 months.",
+   "SMIORE prepaid and redeemed Non-Convertible Debentures (NCDs) worth ₹423 crore in March, ahead of their maturity date, and achieved standalone net debt-free status as of 31 March 2026.",
+   "EBITDA per tonne of steel was ₹8,645 in FY26, compared to ₹5,201 in FY25, an increase of 66% YoY.",
+   "Bahirji Ghorpade: See the internal timeline is challenging, but maybe it may take another year is what we"
+  ],
+  "reasoning": "Recent delivery is good. Production limits for both ores were raised to the full allowed levels and FY26 output was a record. The Arjas Steel acquisition (about Rs3,000cr EV) closed within the promised 7 months and lifted steel EBITDA per tonne 66%. The Rs450cr NCDs were largely prepaid early. Older promises slipped, though: in 2021 the third ferroalloy furnace was 'another year' away, yet only 2 of 3 furnaces ran in FY26, and the planned greenfield steel plant became an acquisition instead."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "The Government of India is targeting an increase in the country’s steel capacity to 300 MT per annum by 2030.",
+   "India’s imposition of safeguard duties on certain steel imports for a three-year period, which has helped firm up domestic market realisations.",
+   "the year-to-date average spot price for 44% grade manganese ore from China was down 22% in October 2025 against the 2024 annual average,"
+  ],
+  "reasoning": "Indian steel output is growing about 10% a year toward a 300 MT capacity target, and safeguard duties support domestic steel realisations, which helps iron ore, manganese and Arjas special steel. Against this, global steel output is shrinking, manganese and iron ore prices fell, mining volumes are capped by court-set limits, and the West Asia conflict adds cost volatility."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Manganese ore production during FY26 was the highest ever in the Company’s history, at 5.89 Lakh Tonnes (LT) as compared to 5.12 LT in FY25, registering growth of 15% Year on Year (YoY),",
+   "estimated production stood at 3.58 MT in FY2025-26, a decrease of about 5.81% over the previous year.",
+   "which has reinforced our position as India’s second largest manganese ore miner",
+   "consolidated sales volume stood at 4.06 LT, compared to 3.64 LT in FY25, registering a growth of 12% YoY."
+  ],
+  "reasoning": "Manganese ore output rose 15% while national output fell about 6%, iron ore output rose 14% against a flat national total, and Arjas steel volumes rose 12%. So Sandur did gain share in FY26. But the gains came from step-ups in regulator-approved production limits, which are now fully used, so further gains are capped. The documents give no share data for steel."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "operations, or being wrongfully implicated in the mining scam of 2011. But we have only",
+   "Hon'ble Supreme Court’s binding suspension because of investigations into the mining activities that had taken place earlier.",
+   "SMIORE’s gross standalone debt-to-equity ratio improved to 0.11 in FY26 from 0.40 in FY25,"
+  ],
+  "reasoning": "The documents raise no auditor qualifications or pledging and show a conservative balance sheet, with debt prepaid and no equity dilution. However, the company is controlled by the Ghorpade family with the MD from the family. It has a history of Supreme Court-ordered suspension over the region's 2011 illegal-mining investigations, which management says wrongly implicated it, and a historically low dividend payout. The extracts give little detail on related-party transactions, so confidence is low."
+ },
+ "summary": "Sandur Manganese & Iron Ores (SMIORE) is a Karnataka merchant miner of manganese and iron ore that has integrated into ferroalloys, coke and waste-heat power, and, through the acquisition of Arjas Steel, into special bar quality steel. FY26 saw record ore output after the production-limit expansions, consolidated EBITDA of Rs1,252cr (+45%) and PAT of Rs658cr, and standalone net-debt-free status, even though ore realisations fell. Growth from here depends on Arjas Steel expanding volumes and product mix and on commodity prices, because mining volumes are now at regulator-approved caps.",
+ "red_flags": [
+  "All ore sales are through a court-supervised e-auction; realisations fell 11-20% in FY26, leaving earnings exposed to commodity prices",
+  "Mining volumes capped by Supreme Court-linked production limits, now fully used, which limits further organic mining growth; mining lease historically valid only until 2033",
+  "History of Supreme Court suspension over the region's 2011 illegal-mining investigations",
+  "Ferroalloy plant still runs only 2 of 3 furnaces years after a 2021 promise to ramp up within about a year",
+  "Large debt-funded Arjas Steel acquisition (~Rs3,000cr EV) moves the company into cyclical steel"
+ ]
+}

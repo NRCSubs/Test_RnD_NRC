@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "there are 10%-20% contracts which are on fixed price basis. So, that gets impacted, but 80%-",
+   "90% of our contracts have the price variation clause. So, we are protected on that front.",
+   "Management: I mean, since last 4 years or so, we have kind of maintained these margins, margin range.",
+   "give some more color on why this quarter your gross margins fell from 20% plus to 16%-"
+  ],
+  "reasoning": "Price-variation clauses on 80-90% of contracts pass metal costs through and EBITDA margins have held in a 10-11% band for about four years, which is protection rather than pricing power. As a B2B cable maker supplying utilities and EPC players, it has little premium positioning, and gross margin fell sharply in Q2 FY27 on mix."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "grew by 31% Y-o-Y to INR712 crores as compared with INR543 crores in H1 FY26.",
+   "Revenue from operations in FY 2025-26 grew by 17% as",
+   "you're on track to commission it in Q2 FY26. And you also mentioned that you can set up new",
+   "capacities within 9 to 18 months, but here there has been delay of around 15 months since"
+  ],
+  "reasoning": "Value growth has roughly matched the ~20% long-term guide (FY26 +17%, H1 FY27 +31%), the 10-11% margin guide has held, and finance cost and receivables are well controlled. However, the ~INR45cr new e-beam plant slipped about 15 months from its original Q2 FY26 target, citing approvals, imported machinery and AERB compliance."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "Sustained government focus on power distribution reforms",
+   "Industry estimates project the Indian wire and cable market to",
+   "The outlook for the power infrastructure sector remains encouraging, driven by investments in",
+   "Because the entire budget is value-based, not volume-based. So, the business or the market"
+  ],
+  "reasoning": "Power transmission and distribution capex, RDSS, renewables integration, railway electrification and data centres give multi-year demand visibility for HT/LT cables, with the industry projected to grow 12-14% a year. Exports are a longer-term option but currently held back by freight, insurance and tariff issues."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Rs.35-40,000 crores, and we are doing around 3-4% market share of this B2B market.",
+   "grow at a CAGR of 12–14%. With a healthy order book,",
+   "compared to FY 2024-25 and around 56% as compared to FY",
+   "Piyush Sevaldasani: No, I was asking about order book. Order book also has grown only by 11%. So that looks"
+  ],
+  "reasoning": "Revenue growth of 17-31% is running ahead of the 12-14% industry estimate, implying modest share gains in a fragmented B2B market where Dynamic has ~3-4% share, plus a new entry into the US. However, volume growth was only ~6% in Q2 FY27, order book growth has been modest, and no external share data is given."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "no materially signiﬁcant related party transaction made",
+   "Since the Company does not have any Subsidiary",
+   "Equity Shares  by way of a preferential issue in the"
+  ],
+  "reasoning": "A simple single-entity structure with no subsidiaries, no materially significant related-party transactions disclosed, a CRISIL A/Stable rating and promoter holding of ~68% held by the Mangal family. A 2024 preferential issue of about 22 lakh shares at Rs436 caused modest dilution; the excerpts show no auditor qualifications or pledging, but evidence is limited."
+ },
+ "summary": "Dynamic Cables is a Jaipur-based B2B maker of HT and LT power cables and conductors, selling mainly to private EPC/industrial customers, with government and export sales making up the rest. It grew revenue 17% in FY26 and 31% in H1 FY27 at steady ~10-11% EBITDA margins, helped by power T&D and renewable capex and metal price pass-through. A delayed ~INR45cr e-beam plant has now been installed and should add ~INR250cr of revenue potential over 3-4 quarters, supporting management's ~20% long-term growth guide.",
+ "red_flags": [
+  "New plant commissioning delayed by about 15 months versus the original Q2 FY26 target",
+  "Volume growth only ~6% in Q2 FY27; much of the revenue growth comes from commodity price inflation",
+  "Gross margin fell from 20%+ to 16-17% in Q2 FY27, explained only as product/order mix",
+  "Order book growth (~11-18%) lagging revenue growth, and exports disrupted by freight/insurance and tariff issues",
+  "Thin pricing power: 10-20% of contracts are fixed-price and exposed to commodity volatility"
+ ]
+}

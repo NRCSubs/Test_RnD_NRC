@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "high",
+  "quotes": [
+   "a marginal decline of 0.70%, attributable to a price reduction of Rs. 4 per kg imple-",
+   "extent of cost increases cannot always be immediately passed on through price increases, creating",
+   "The PBT stood at 6.03% on total income during Q2 FY27 as compared to about 7.03%",
+   "It is not like\njust because the raw material prices have increased, so we keep increasing the prices of the feed."
+  ],
+  "reasoning": "Despite a ~51-53% share of shrimp feed, Avanti could not protect margins when fish meal and soymeal prices surged. Feed PBT margin fell from ~15-17% to ~6-7% in H1 FY27, as price increases lagged and were constrained by farmer affordability and Andhra Pradesh government oversight of feed pricing. It cut prices by Rs4/kg in April 2025, which also shows that pricing is set with farmer economics in mind rather than at will."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "It is estimated that the feed sales during FY26 would be around",
+   "that the exports during FY26 would be around 16,500 MT.",
+   "placing further \nexpansion of shrimp feed and processing capacity on hold during the year",
+   "Upon completion of the detailed project report and receipts of necessary government approval,"
+  ],
+  "reasoning": "Volume estimates have been met or beaten: FY26 feed sales of 5.62 lakh MT against a ~5.55 lakh MT estimate, and exports of ~16,976 MT against ~16,500 MT. The processing arm handled the US tariff shock well by passing tariff costs to customers and diversifying markets. On the other side, the company holds large idle cash, wrote down its Patikari Power associate, put expansion on hold, and the pet-food project is still pre-construction with modest revenue."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "India's seafood exports touched a record Rs. 73,890.46 crore (US$",
+   "Following the reduction of the U.S. reciprocal tariff to 18% in February 2026, and the conclusion of",
+   "India's shrimp industry is currently in a paradoxical situation. The sector has never been so",
+   "The combination of higher input costs, supply side constraints and fears of further"
+  ],
+  "reasoning": "Demand drivers are supportive: record Indian shrimp exports, the US reciprocal tariff cut and IEEPA refunds, the India-EU FTA and UK CETA, and growth in value-added products. But Indian shrimp production has been flat at ~8-9 lakh MT for years, and feed inflation (fish-meal exports, El Nino), US anti-dumping/CVD duties and squeezed farmer economics weigh on the feed industry."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "The Company's estimated market share remains approximately 51% to 53% of the Indian shrimp",
+   "to five years has been quite stagnant in this division, around the 1%, 2% mark?",
+   "and 6.9% by volume. Your company's shrimp exports during the FY26 was 16,976 MTs as compared to"
+  ],
+  "reasoning": "Feed share is dominant but flat at ~51-53%, with feed volumes growing ~1% in FY26. Processed-shrimp export volumes grew ~20% against ~7% for Indian frozen shrimp exports, but this division's national share has stayed at ~1-2%. Net evidence shows a stable leader rather than one gaining share."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "total consolidated borrowings stood at approximately Rs. 10.46 crore as",
+   "representing an impairment provision on its investment in Patikari Power Pri-",
+   "we did put an appeal, but we made a provision for that.",
+   "long-standing collaboration with Thai Union have enabled it to build a trusted and differenti-"
+  ],
+  "reasoning": "The company is debt-free with steady dividends and conservative accounting: it provided for the higher US anti-dumping duty despite appealing it, and impaired the power associate openly. The documents show no auditor qualifications, pledging or dilution. Points to watch are low payout relative to a large idle cash pile, a small loss-making hatchery segment, and limited disclosure on related-party dealings with the Thai Union-partnered subsidiaries (not covered in the excerpts)."
+ },
+ "summary": "Avanti Feeds is India's dominant shrimp-feed maker (~51-53% share, ~5.6 lakh MT a year) with a 60%-owned shrimp processing and export subsidiary run with Thai Union, plus a nascent pet-food business. FY26 consolidated PBT rose ~20% on stable feed margins and a sharp turnaround in processed-shrimp exports, but H1 FY27 PBT nearly halved as fish-meal and soymeal prices spiked and feed price increases lagged. The outlook depends on raw-material normalisation, the pace of further feed price increases allowed by farmer economics, and export gains from lower US tariffs and new FTAs.",
+ "red_flags": [
+  "Feed PBT margin collapsed from ~15-17% to ~6-7% in H1 FY27; consolidated H1 FY27 PBT down ~47% YoY",
+  "Feed pricing constrained by farmer affordability and Andhra Pradesh government oversight, limiting pass-through",
+  "Higher US anti-dumping duty rate (revised to 5.53%) and exposure to CVD reviews; US tariff refunds (~USD 15-20mn) uncertain in timing",
+  "Rs12.97cr impairment on Patikari Power associate; loss-making hatchery segment",
+  "Capacity expansion put on hold; large cash balance with no clear deployment plan",
+  "Pet-food facility still awaiting approvals and design finalisation; current revenue negligible"
+ ]
+}

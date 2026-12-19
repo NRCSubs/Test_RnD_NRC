@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "EBITDA margin improved meaningfully to 15.1% from",
+   "a dominant approximately 85% market share in this category.",
+   "EBITDA Margin (%) 16.23% 14.1% 15.52% 13.5%",
+   "disruption of the Strait of Hormuz created near-term headwinds"
+  ],
+  "reasoning": "Dominant share in parabolic springs and a growing aftermarket business give some pricing leverage, and consolidated EBITDA margin recovered from 13.5% to about 15.5% in FY26 despite steel and logistics headwinds. But the bulk of revenue is sold to a handful of CV OEMs with strong bargaining power, margins fell in the FY25 downturn, and there is no explicit evidence of price increases sticking."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "completion and is expected to be ready by Q4 of FY 2025-26.",
+   "Adityapur, Jharkhand:- Parabolic leaf spring plant",
+   "Return on Capital Employed (RoCE) of 36% (net of bill discounting)",
+   "2025–26, tracking toward the Lakshya target of 40% ."
+  ],
+  "reasoning": "Plants guided for FY26 (Adityapur parabolic springs, Indore U-bolts and leaf springs) started during the year, capex is funded internally with no long-term debt, RoCE rose to 36% and dividend payout is ~43-46% as promised. Offsets: the new-markets share slipped from ~23% to ~22% despite the 40% target, the five-year plan was rebranded from Lakshya 50XT to Lakshya RISE 5000, and headline FY26 figures in the MD&A differ from the Directors' Report table."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "strongest performance in seven years in FY 2025-26. According",
+   "the landmark GST 2.0 reforms",
+   "OEMs accelerating the transition from conventional leaf",
+   "The Commercial Vehicles (CVs) segment experienced a slight"
+  ],
+  "reasoning": "FY26 saw record CV production (~11.75 lakh units, +13%) on GST 2.0, infrastructure spending and a shift to higher-GVW trucks, while the structural move to parabolic springs, air suspension and lift axles raises content per vehicle. The CV cycle is inherently volatile (FY25 production fell 1.2%), so the durability of the tailwind is uncertain."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "we hold a dominant 85% market share in this category.",
+   "Motors Limited Ltd; Now supply commenced to Mahindra &",
+   "Aftermarket India sales grew by 14% year-on-year",
+   "consolidated revenue of Rs 2427 crore, EBITDA of Rs 331 crore"
+  ],
+  "reasoning": "JAI already holds ~85% of parabolic springs, is adding customers for stabiliser bars and slipper suspensions, and aftermarket grew 13-14% two years running. But consolidated revenue fell 6.5% in FY25 against a 1.2% industry decline and rose ~15% in FY26 against ~13% production growth, so there is little evidence of outgrowing the CV industry overall."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "with the Company’s subsidiaries and, other than remuneration, no",
+   "EBITDA of Rs. 394 crore, and PBT of Rs. 320 crore in FY 2025-26,",
+   "PBT 346.73 284.34 331.63 255.75",
+   "2025 | ICRA AA-(Positive) — reaffirmed | Zero"
+  ],
+  "reasoning": "Related-party dealings are limited to subsidiaries plus promoter remuneration, dilution is limited to small ESOP allotments, and an external firm (Protiviti) runs concurrent internal audits. Deductions for sloppy disclosure: FY26 EBITDA/PBT figures differ between the MD&A and Directors' Report, the credit-rating actions are described inconsistently, and the company suffered a ransomware incident affecting accounting software."
+ },
+ "summary": "Jamna Auto Industries is India's largest maker of leaf and parabolic springs for commercial vehicles (about 85% share in parabolics), diversifying into lift axles, trailer and air suspensions, allied aftermarket parts and exports. After a 6.5% revenue decline in FY25, FY26 revenue rose ~15% to Rs 2,612 crore with EBITDA margin up to ~15.5% and RoCE of 36%, riding a record CV production year. The outlook depends on the CV cycle and on new integrated-suspension, axle and rubber projects and new-market revenue, which has so far stalled near 22% of sales against a 40% target.",
+ "red_flags": [
+  "FY26 consolidated EBITDA and PBT differ between the MD&A (Rs 394cr / Rs 320cr) and the Directors' Report table (Rs 405cr / Rs 332cr); FY25 standalone EBITDA is also restated between reports",
+  "Credit-rating actions are reported inconsistently (CARE shown as 'Reaffirmed' in one table and 'upgraded December 2025' in another; ICRA shown as both upgraded to AA and AA- reaffirmed)",
+  "Consolidated inventory days rose from ~51 to ~73 in FY26 and finance cost nearly tripled to Rs 13cr even as reported debt/equity fell to 0.01",
+  "New-markets (aftermarket + export) share slipped from ~23% to ~22% despite a 40% target, and the five-year plan was renamed mid-course",
+  "High dependence on the cyclical CV industry; FY25 revenue fell faster than industry",
+  "Ransomware incident affected IT systems including accounting software"
+ ]
+}

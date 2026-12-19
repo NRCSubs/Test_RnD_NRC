@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "we implemented MRP increases of",
+   "much resistance to the price increase so far.",
+   "Nikhil Aggarwal: And the volume has grown in spite of the price hike.",
+   "Our gross margins were at 53.5% in FY26 versus 52.3% in FY25 and improvement of"
+  ],
+  "reasoning": "Campus took an ~8% across-the-board MRP increase in April 2026 to offset raw-material and minimum-wage inflation, and Q1 FY27 volumes still grew ~12%. EBITDA margin held at ~16% and management says it will not roll prices back. FY26 gross margin rose 120bp and ASP 7% on premiumisation (sneakers, women). It still competes in a value-heavy, promotion-intensive segment against global and D2C brands."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "overall A&P expense for the entire year to still end up at around 8.5%, same as last year.",
+   "EBITDA rose from H258.2 crore to H314.7 crore, up 21.9%,",
+   "these units are delivering an approximately 2 lakhs average monthly output, which is likely to",
+   "No guidance, unfortunately. But we will definitely endeavor to stay within the range we have"
+  ],
+  "reasoning": "FY26 was solid: revenue +11%, EBITDA +22%, net working capital improved, and the new premium-upper plants (Paonta Sahib, Pantnagar) were commissioned and are ramping. But growth remains low double-digit, management gives no formal guidance, EBO expansion has been paused to fix unit economics, low price points were left uncovered (management admitted gaps), and the CFO resigned in July 2026."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "so far been slower to broaden than the sector expected,",
+   "diversification than by a market-wide tailwind; a fuller",
+   "rationalisation on footwear priced below H2,500 is",
+   "grow at a CAGR of approximately 12.39% through"
+  ],
+  "reasoning": "Structural drivers are real: branded-footwear formalisation, BIS quality-control orders limiting cheap imports, GST cut to 5% on footwear under Rs2,500, and growing fitness and sneaker culture. But management's own MD&A says industry demand has been slower to broaden than expected and that Campus's growth comes more from category diversification than from a market-wide tailwind."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "industry has grown last year beyond 7% to 8%, you know, at most. And us growing at about",
+   "12%, we think we have definitely gained market share. So there is some bit of consolidation",
+   "honestly, a detailed study on market share",
+   "know, has grown by almost 40%. So yes, some share of that credibility, we will have to credit"
+  ],
+  "reasoning": "~12% growth against management's estimate of 7-8% industry growth, a sneaker portfolio that roughly doubled, women's revenue up sharply, and record distributor orders suggest modest share gains. Management admits it has not done a detailed share study, and growth below Rs1,500 price points has shrunk."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "are no observations (including any qualification, reservation,",
+   "Chhabra had resigned from the position of Chief Financial",
+   "Stock Option Plan 2021-Vision Pool",
+   "It is a technical accounting thing. The Pantnagar facility which we acquired, technically it is on"
+  ],
+  "reasoning": "Statutory and secretarial auditors report no qualifications or fraud, the balance sheet is near debt-free, and dilution is limited to routine ESOP allotments. Points to watch are the CFO's resignation in July 2026 (Q1 FY27 call taken by a finance controller), a PE nominee director stepping down, and lease accounting of the Pantnagar land that inflates lease outflows. The documents do not cover related-party transactions or pledging."
+ },
+ "summary": "Campus Activewear is a leading Indian sports and athleisure footwear brand (~26mn pairs, Rs1,774cr FY26 revenue) with 8 in-house plants, ~29,000 retail touchpoints and a D2C/online channel at ~48% of sales. FY26 revenue rose 11% with EBITDA margin up ~145bp to 17.5% on premiumisation (sneakers, women's range), and Q1 FY27 grew 12% despite an 8% price hike and wage inflation. The outlook depends on new premium-upper capacity ramping up, apparel and the ELAN neo-casual extension, and a broader recovery in industry demand, against tough competition and input-cost volatility.",
+ "red_flags": [
+  "CFO Sanjay Chhabra resigned effective 7 July 2026",
+  "Revenue growth stuck in low double digits; management says industry demand has been slower to broaden than expected",
+  "Revenue below Rs1,500 price points has declined (~7% two-year CAGR decline per analyst), with management admitting gaps in economy price points",
+  "Accounting/business-model changes (online GT charges netted from sales, franchise shift to SOR) cloud like-for-like growth comparisons",
+  "Inventory build-up ahead of the festive season and higher working-capital borrowings during the year",
+  "EBO store expansion paused to fix retail unit economics"
+ ]
+}

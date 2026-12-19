@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "While there is a labour escalation clause in a few of our contracts, quite a few contracts don't",
+   "the glory days of 13% to 14% are or the teens, so to say, are",
+   "1QFY27, the company's EBITDA margin is 4.29% as compared to 8.59% in 1QFY26",
+   "all heavy material like cement, steel, raw material, the basic price of procurement is a pass-"
+  ],
+  "reasoning": "As an L1-bid civil/building EPC contractor, Ahluwalia takes prices rather than sets them. EBITDA margins have fallen from 13-14% historically to ~9.5% in FY26 and ~6% in H1 FY27. Escalation clauses (WPI-based for government, pass-through of steel/cement for private clients) do not cover sharp labour-cost increases, which the company could only submit as claims to clients."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "high",
+  "quotes": [
+   "No, more like anywhere between 10% to 15%. Margin projection is what I had given last time. It will be",
+   "are ruling out having a double-digit EBITDA margin.",
+   "I've been observing that you've been giving guidance on growth, on margins, etcetera,",
+   "we still have not received the notice to proceed from the"
+  ],
+  "reasoning": "Guidance has slipped repeatedly. FY26 growth was cut from 15-20% to 10-15% (actual 11.4%). The double-digit margin target for FY27 was dropped after a 4.3% Q1 that included a Rs29cr AIIMS Jammu bill reduction. Starts on the Gem & Jewellery Park, CSMT and DLF Dahlias projects kept slipping. Offsets: FY26 PAT rose 31% with margin up to 9.5%, order wins have been strong, Q2 FY27 recovered, and the company stays net-cash."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "We've taken an order inflow about INR18,000 crores. And so we are well stocked up and that",
+   "As I said earlier, Central Vista, which is our largest order win till date, there, we've already",
+   "So you're right, it's pretty much become a part of the annual calendar, especially the third quarter of the",
+   "It's actually a full-blown issue. It's not a lurking issue. And -- but again, the slight advantage of this"
+  ],
+  "reasoning": "Government institutional, hospital, airport and railway-station building plus premium private real estate give a deep demand pipeline. Industry headwinds offset part of this: chronic labour shortages, sharp NCR minimum-wage increases, yearly GRAP/NGT construction bans in NCR (~40-50% of the order book), and state payment delays."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "INR21,096.31 crores to be executed over the next 24 to 30 months. Total order inflow during",
+   "Keshav Garg: So if you see our order book has doubled over the past 2 years, but our revenues have grown at",
+   "would have done a peer comparison, we have done it. Not only now, last few quarters we're"
+  ],
+  "reasoning": "Strong bidding (Rs10,257cr inflow in FY26 and the Rs2,600cr+ Central Vista win) roughly doubled the order book, suggesting share gains in building EPC. Revenue has grown under 9% CAGR over two years, though, and the claim of outperforming peers is not quantified."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Gross borrowing is INR22 crores, approximately.",
+   "a cause of dispute, and now that the bill has been finalised, the dispute will be raised through an",
+   "Are you insinuating that I was aware and I",
+   "Net worth of the company has crossed INR2,000"
+  ],
+  "reasoning": "The company is net-cash (~Rs900cr cash, minimal debt) with no dilution, pledging or auditor remarks in the documents, and the FY26 annual-report extract is mostly boilerplate. Concerns are an analyst questioning whether the Q1 FY27 labour-cost hit was knowable at the prior call (management answered defensively), the late write-down of a disputed government bill now in arbitration, and large unbilled revenue (~Rs946cr) and mobilisation advances."
+ },
+ "summary": "Ahluwalia Contracts is a Delhi-based building and civil EPC contractor working on government institutional projects (Central Vista, AIIMS, airports, CSMT station redevelopment) and private real estate (DLF, Signature Global), with a ~Rs19,600-21,000cr order book (~4x revenue). FY26 revenue grew 11% and PAT 31% to Rs264cr, but H1 FY27 margins collapsed to ~6% on a disputed bill write-down, NCR labour-wage increases and election-related slowdowns. Management guides 15%+ revenue growth with ~7.5% EBITDA for FY27 and 15-20% growth with ~8.5-9% margins in FY28, but its track record against guidance is poor.",
+ "red_flags": [
+  "Repeated guidance misses on revenue growth and margins; double-digit EBITDA target abandoned for FY27",
+  "Q1 FY27 EBITDA margin of 4.29% included a Rs29cr reduction of the AIIMS Jammu final bill, now under arbitration",
+  "Large and rising unbilled revenue (Rs639cr to Rs946cr) and mobilisation advances (~Rs924cr, ~31% interest-bearing)",
+  "Heavy concentration (~40-50% of order book) in NCR, exposed to yearly GRAP/NGT construction bans and steep minimum-wage increases",
+  "Project execution delays: Gem & Jewellery Park (no notice to proceed), CSMT redesign, DLF Dahlias redesign",
+  "Payment stress from some state governments (Himachal Pradesh, Assam)",
+  "Capex intensity of ~Rs300cr a year is lowering return ratios without a matching margin gain so far"
+ ]
+}
