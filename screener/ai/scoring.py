@@ -83,9 +83,16 @@ def extract_mdna(text: str, limit: int = MAX_DOC_CHARS) -> str:
     return text[:limit]
 
 
+def is_useful(text: str) -> bool:
+    """Drop pages that are only website navigation (e.g. SEBI prospectus listing pages)."""
+    t = (text or "")[:20000].lower()
+    return len(text or "") > 3000 and not ("securities and exchange board of india" in t and "public issues" in t
+                                            and "management discussion" not in t)
+
+
 def build_prompt(name: str, docs: list[dict]) -> str:
     parts, used = [], 0
-    for d in docs:
+    for d in [x for x in docs if is_useful(x["text"])]:
         body = d["text"][:MAX_DOC_CHARS]
         if used + len(body) > MAX_INPUT_CHARS:
             body = body[:max(0, MAX_INPUT_CHARS - used)]

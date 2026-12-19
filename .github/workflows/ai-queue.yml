@@ -2,15 +2,13 @@ name: AI scoring hand-off
 on:
   workflow_dispatch:
     inputs:
+      action: { description: "export (queue companies) or import (load scores from the ai-scoring branch)", default: "export" }
       count: { description: "Companies to export", default: "20" }
-  push:
-    branches: [ai-scoring]
-    paths: ["ai_results/**"]
 permissions:
   contents: write
 jobs:
   export:
-    if: github.event_name == 'workflow_dispatch'
+    if: inputs.action == 'export'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -28,7 +26,7 @@ jobs:
           rm -rf ai_queue && mv /tmp/ai_queue ai_queue
           git add ai_queue && git commit -qm "Queue companies for AI scoring" && git push origin ai-scoring
   import:
-    if: github.event_name == 'push'
+    if: inputs.action == 'import'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
