@@ -1,0 +1,67 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Our prices for each customer would be different. We don't have a standardized pricing because it is not a commodity product that we are dealing in.",
+   "as the customer places in the order, the entire raw material which is required for it is hedged.",
+   "the EBITDA margin too improved from 9% to 9.3%.",
+   "Still, we have seen a Y-o-Y decline in gross margins."
+  ],
+  "reasoning": "Make-to-order specialty grades (80+ grades, 5,000 SKUs) with order-linked raw-material hedging let the company pass through scrap and nickel costs, and realisations rose on mix toward aerospace and duplex grades. But EBITDA margin is only ~9%, gross margin fell YoY in Q2, and the business is still largely stainless long products with a scrap-based cost structure."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "the quarter 2 revenue grew about 33% from year on year to INR360 crores.",
+   "We officially became the debt-free company in April.",
+   "H1 FY27 operating cash flows stood at approximately INR4.5 crores against the PAT of INR43.9 crores.",
+   "And that is why we've taken a little more time than expected, but it is soon to follow."
+  ],
+  "reasoning": "Revenue, EBITDA and PAT grew strongly (H1 FY27 PAT +80%) with plants at ~99% utilisation, and IPO money retired debt. Offsets: cash conversion was very weak as receivables nearly doubled, the seamless-pipe project funded by the IPO is delayed with Rs18.57cr unutilised, the 48,000t to 60,000t expansion has no track record yet, and figures given on the call were inconsistent (Q2 growth stated as both 17% and 33%)."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "about INR80 crores of orders are in the aerospace and the defense sector.",
+   "the industry is growing at about 15% every year",
+   "government has raised a few -- made sure there are a few barriers through which the seamless imports have come down dramatically.",
+   "preference for domestically produced steel in public procurement and appropriate trade protection measures such as import duties and anti-dumping safeguards"
+  ],
+  "reasoning": "Demand drivers are real: Make in India defence and aerospace sourcing, trade protection that favours domestic steel, oil and gas capex, and seamless-pipe import substitution. Stainless long products remain cyclical and tied to scrap and nickel prices, and much of the demand commentary on the call is anecdotal ('astonishing demand')."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Although our quantities have remained more or less the same, but it has made a major impact on our revenues and on our profitability.",
+   "because of the certification, we have been approved in the majority of the aerospace and defense industries",
+   "We have taken the route of directly going to the end-user base, which has ensured that our receivable timings have increased",
+   "We have over 370 different customers, and our approvals include the AS9100D"
+  ],
+  "reasoning": "Growth is coming from mix (new aerospace, defence and duplex grades and direct sales to OEMs such as BHEL and L&T), not from volume, because capacity is full. New certifications and end-user accounts point to share gains in niche grades, but no share or volume data is given."
+ },
+ "governance": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "The Company has ﬁled two applications for compounding of offences on a suo moto basis under Section 441 of the Companies Act, 2013",
+   "Surya Steel Center Managing Director’s & Whole-time Director’s Relative is Proprietor Sale",
+   "Loan and advances is not given to a related party. This has not been given to a related party; it is an inter-corporate deposit, and it carries interest.",
+   "Chairman & Managing Director 70.89:1"
+  ],
+  "reasoning": "Auditors report no qualifications and the company is now debt-free. However: offences under Section 203 (KMP appointment) had to be compounded; there are recurring sales and purchases with firms of promoter relatives and entities where the CEO is a director (one also shows interest income); a Rs34.5cr inter-corporate deposit was made while operating cash flow was only ~Rs4.5cr; the management team is family (the CEO is the CMD's son); CMD pay is ~71x the median employee; and promoters sold shares through the IPO's offer for sale."
+ },
+ "summary": "Rajputana Stainless is an integrated scrap-to-bar maker of stainless steel long products (48,000t melt capacity, 80+ grades) in Gujarat. It listed in March 2026, used the IPO to become debt-free, and FY26 PAT rose to Rs49.8cr; H1 FY27 revenue grew ~33% and PAT ~80% on a richer mix of aerospace, defence and duplex grades. The outlook depends on the 60,000t expansion due Q4 FY27, a delayed seamless-pipe project and captive solar and wind power cutting costs, with weak cash conversion and related-party dealings as the main concerns.",
+ "red_flags": [
+  "H1 FY27 operating cash flow of ~Rs4.5cr against PAT of Rs43.9cr; trade receivables rose from ~Rs137cr to ~Rs232cr",
+  "Rs34.5cr inter-corporate deposit given in H1 FY27 while operating cash flow was minimal",
+  "Related-party sales and purchases with firms owned by promoter relatives and with companies where the CEO is a director (including interest income)",
+  "Two compounding applications for violations of Section 383A/203 (KMP appointment) settled with the Regional Director in 2025",
+  "IPO proceeds for the seamless-pipe plant (Rs18.57cr) still unutilised and the project delayed",
+  "Inconsistent figures given on the earnings call (Q2 revenue growth stated as both 17% and 33%; debtors quoted differently)",
+  "Capacity already ~99% utilised, so near-term volume growth depends on an expansion that has not yet been delivered"
+ ]
+}

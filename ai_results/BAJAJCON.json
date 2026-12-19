@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "and 60% for the full year, registering a significant improvement of around 650 basis points",
+   "In this round, we are approximately taking a 5% increase in consumer price, which will be split",
+   "we try and do is we try and pass on the absolute cost rather than trying to protect percentage",
+   "Consumption 43,206.16 43,183.91 0.05%"
+  ],
+  "reasoning": "Standalone sales rose 16.5% in FY26 with flat material consumption, lifting gross margin ~650bp to 60%, and the company has since taken successive price increases and ml-age cuts during West Asia-driven input inflation while still reporting double-digit unit volume growth in Almond Drops. Gross margin did slip sequentially (63% to ~60%) as costs spiked, and FY25 showed weakness, so pricing is strong but not unlimited."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "to highlight that we have ended this year delivering a net revenue of INR1,153 crores at a growth",
+   "EBITDA 22,886.65 13,627.73 67.94%",
+   "In this quarter, we have also come close to completing our immediate objectives under the",
+   "which had seen in the past few years a sluggish performance. And over the last 6, 8 quarters,"
+  ],
+  "reasoning": "After a weak FY25 (standalone sales -2.5%, EBITDA -16%), the team delivered a clear turnaround: FY26 consolidated revenue +21% (partly the Banjara's acquisition), standalone EBITDA +68%, H1 FY27 revenue +28%, and the Aarohan distribution programme was completed broadly as planned. Management avoids formal guidance, which limits testing delivery, and part of the growth reflects the GST cut and acquisition."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "This is a category of ours where we operate which has a 91% plus penetration, which means",
+   "with the GST tailwind largely behind us and commodity inflation has come",
+   "On the overall margin front, this quarter witnessed continued volatility in key raw material prices"
+  ],
+  "reasoning": "Hair oil is a mature, near-universally penetrated category where growth comes from premiumisation, distribution and share rather than structural demand; the GST rate cut gave a one-off boost now in the base. Input-cost inflation from the West Asia conflict and rural demand uncertainty are current headwinds, partly offset by fast-growing organised and quick-commerce channels."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "noted that we have gained volume market share, and we continue to be on an upward trajectory,",
+   "volume market share gains on the brand on a quarterly as well as a MAT basis. Our consolidated",
+   "We've been able to add over 1 lakh outlets, a 1,000-plus distribution points, and have been able",
+   "Naveen Pandey: So Vivek we have a less than 10% market share in our category. So a less than 10% category"
+  ],
+  "reasoning": "Management reports volume share gains for Almond Drops on quarterly and MAT bases, double-digit unit volume growth ahead of the category, and direct reach expanded by over 1 lakh outlets, with a large runway as direct distribution is only ~50-60% of peers'. Share data are management assertions without third-party figures, and international (Bangladesh) remains patchy."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "The total amount utilised for the Buyback was INR 18,660",
+   "The total amount utilized in the Buyback was INR 16,649",
+   "Peepul Capital Fund III LLC, Vishal Personal Care Private",
+   "Debt Equity Ratio NA NA NA"
+  ],
+  "reasoning": "Debt-free with consecutive tender-offer buybacks (Rs166cr in FY25, Rs187cr in FY26) returning cash rather than diluting, and the Banjara's acquisition was bought from a private-equity seller rather than a promoter entity. The supplied excerpts do not cover promoter pledging, auditor remarks or related-party detail, so confidence is low."
+ },
+ "summary": "Bajaj Consumer Care sells Bajaj Almond Drops hair oil (its core brand), coconut and amla oils, and since 2025 the Banjara's personal-care portfolio from the Vishal Personal Care acquisition, mainly in India with Nepal and Bangladesh operations. FY26 was a turnaround year with revenue up 21% to Rs1,153cr, gross margin up ~650bp to 60% and EBITDA of Rs224cr, and H1 FY27 revenue grew a further 28% on double-digit unit volume growth, distribution expansion (Project Aarohan) and price increases. The outlook hinges on passing through West Asia-driven raw-material inflation without hurting demand in a mature, highly penetrated category, and on scaling the growth portfolio beyond Almond Drops.",
+ "red_flags": [
+  "Heavy dependence on a single brand (Almond Drops) in a mature, ~91%-penetrated hair-oil category",
+  "Raw-material inflation from the West Asia conflict is compressing gross margins sequentially; further price hikes and ml-age cuts could test volumes",
+  "Part of FY26 growth came from the Banjara's acquisition and a one-off GST rate cut, flattering organic comparisons",
+  "Management declines to give guidance or split price versus volume, limiting verification; Q2 FY27 transcript contains inconsistent figures",
+  "Shift of Guwahati production to a third-party facility changes cost and inventory comparability"
+ ]
+}

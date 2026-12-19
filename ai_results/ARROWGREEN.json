@@ -1,0 +1,60 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Total income 16,470 20,602 20,904 24,861",
+   "expenses 6,346 8,774 7,311 9,361",
+   "Amortization expenses, 8,774 5,743 9,361 4,894"
+  ],
+  "reasoning": "Standalone operating profit before interest and depreciation is a very high ~38-43% of total income, which suggests niche or premium products, but the documents give no product, pricing or input-cost discussion. The margin fell from ~43% to ~39% as income dropped about 20% in FY26, so there is no evidence of pricing resilience; middle score with low confidence."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "Profit After Tax 4,249 6,190 4,739 6,301",
+   "Profit After Tax. 6,190 3,930 6,301 2,933",
+   "Your Directors have recommended a Dividend of  50% on 1,50,87,938 Equity Shares of the face value of Rs. 10/- i.e. Rs.5/- per equity"
+  ],
+  "reasoning": "Results are volatile: standalone PAT rose 58% in FY25 then fell 31% in FY26 (consolidated income down 16%), and the documents contain no guidance, capacity plans or explanation of the decline to judge delivery against. Dividend was raised from Rs4 to Rs5 despite lower profit and the balance sheet carries almost no finance cost."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Arrow Secure Technology  Private Limited (WOS of the Company)",
+   "Advance Secure Products B.V. (Subsidiary of Arrow Green Technologies (UK) Limited)",
+   "Foreign Exchange earnings –  Rs.1331 Lakhs (previous year Rs. 610 Lakhs)"
+  ],
+  "reasoning": "The supplied text is only the Board's report; the MD&A itself is referenced but not included, so industry and policy drivers are not described. Subsidiary names point to security/secure-products and pharma businesses, but no demand drivers can be verified; neutral score."
+ },
+ "market_share_gain": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "Total income 16,470 20,602 20,904 24,861",
+   "Total income 20,602 13,785 24,861 15,111",
+   "Foreign Exchange earnings –  Rs.1331 Lakhs (previous year Rs. 610 Lakhs)"
+  ],
+  "reasoning": "Income jumped ~49% standalone in FY25 but fell ~20% in FY26, a lumpy pattern more consistent with order-driven revenue than steady share gains; export earnings doubled in FY26 off a small base. No market share, client or competitor data is given."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "auditors report do not contain any qualification, adverse remarks.",
+   "During the year under review, the Company has not issued any",
+   "qualification, reservation, adverse remark or disclaimer. The said Report is annexed to this Board's Report as ANNEXURE I.",
+   "not exceeding 2,25,000 (Two Lakhs"
+  ],
+  "reasoning": "Clean statutory and secretarial audit reports, no share issuance, no deposits and a modest ESOP pool (~1.5% of shares) with a reputable auditor. Board and management are promoter-family led (CMD and Jt MD both Patels) and related-party and pledge data are not in the excerpts, so confidence is low."
+ },
+ "summary": "Arrow Greentech is a small promoter-led company with Indian, UK and Netherlands subsidiaries apparently in secure/security products, plus a pharma subsidiary; the documents supplied are Board's reports and do not describe the business in detail. Financially it is highly profitable and essentially debt-free, but results are lumpy: FY25 income and profit surged, then FY26 standalone income fell ~20% and PAT ~31%. With no MD&A commentary or concalls, the outlook cannot be judged from these documents beyond the volatility of earnings.",
+ "red_flags": [
+  "FY26 standalone total income fell ~20% and PAT ~31% with no explanation in the supplied documents",
+  "Highly volatile year-to-year earnings suggest lumpy, order-dependent revenue",
+  "Documents supplied lack the actual MD&A discussion, so business quality and outlook are largely unverifiable",
+  "Promoter-family dominated management (Chairman & MD and Jt. MD from the same family)"
+ ]
+}

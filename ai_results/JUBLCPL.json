@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "The Gross Margin went up marginally from 43.3% in the previous ﬁnancial year to 44.1% in FY2024-25, as realisations improved in all businesses except LATEX.",
+   "The Chemical business recorded high double-digit growth in terms of value due to higher demand and input costs that were passed on to the customers.",
+   "The primary challenge for this business line is the low consumer involvement and high price sensitivity, which necessitates dependence on channels and inﬂuencers to drive sales.",
+   "This dynamic creates persistent pricing pressures."
+  ],
+  "reasoning": "Gross margin edged up 80bp and realisations improved in most businesses, and chemicals passed input costs through. But management itself describes the adhesives consumer as highly price-sensitive, latex margins were squeezed by input and freight costs, and food polymers/latex face Chinese and European price competition; overall EBITDA margin is still only ~9.4%."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "resulting in a growth of 24.6% due to market share gained in all businesses and high double-digit growth in the Agri Products business.",
+   "Debt-Equity Ratio decreased largely due to an increase in Shareholders’ Equity and a decrease in borrowings.",
+   "volume growth for the latex business was lower than expected during FY2024-25",
+   "The Company was able to narrow down the loss due to the return of sales growth and improved realisations."
+  ],
+  "reasoning": "FY25 delivered 24.6% revenue growth, 35.7% EBITDA growth, debt/equity cut from 0.62 to 0.17 and completion of the group restructuring and listing. However there is no explicit guidance to test, latex volumes missed internal expectations, the P&K fertiliser segment is still loss-making, and the FY26 document supplied contains no operating commentary."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Based Subsidy (NBS) Scheme, which will make SSP affordable for farmers to use, promoting widespread adoption.",
+   "The Indian wood adhesives market is experiencing strong growth, driven by increasing construction activity, a booming furniture industry",
+   "The sale of sugary chewing gum is declining due to consumers’ preference for sugar-free confectionery.",
+   "The Indian Automotive sector is likely to deliver muted growth in FY2025-26"
+  ],
+  "reasoning": "Wood adhesives (~7% market CAGR, real estate/housing) and SSP (subsidy support, push to reduce phosphatic imports) have reasonable policy and demand drivers. Offsetting these, food polymers serve a structurally declining sugary-gum market, latex depends on muted auto/global tyre demand, and SSP demand is monsoon- and subsidy-dependent."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "It increased the global market share in this segment through its regular customers, which, along with an improved customer mix, helped to increase the sales volume during the reported year.",
+   "has been able to include some new customers in Japan, Mexico, and Europe.",
+   "The company’s strategic expansion into new states has signiﬁcantly boosted business growth for the segment in FY2024-25, growing 54.5% over the previous ﬁnancial year.",
+   "digit revenue growth despite weak consumer demand and increased competition."
+  ],
+  "reasoning": "Agri grew 54.5% versus ~9% national fertiliser sales growth, food polymers gained global share and new customers, and consumer products grew double digits in a weak market. Claims are mostly qualitative (no share figures beyond leadership statements), and agri growth was partly driven by a shortage of competing phosphatic fertilisers."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "No material RPTs were entered into during FY 2025-26 by the Company as defined in the Policy on Materiality of Related Party Transactions",
+   "a provision made for one-off ex gratia payment to the legal heir of the deceased CEO & Managing Director of the Company.",
+   "pursuant to Composite Scheme of Arrangement between HSSS Investment Holding Private Limited (“Amalgamating Company 1”), KBHB Investment Holding Private Limited",
+   "No significant or material orders have been passed by the Regulators or Courts or Tribunal impacting the going concern"
+  ],
+  "reasoning": "Standard disclosures show RPTs at arm's length with no material RPTs, statutory auditors confirming internal controls, and a Big Four internal auditor. The 2024 composite scheme folded promoter investment holding companies into the listed entity, the FY24 exceptional item mixed an NBS subsidy write-down with an ex gratia payment to the late CEO's heir, and there was senior turnover (WTD and company secretary); pledging and auditor remarks are not covered."
+ },
+ "summary": "Jubilant Agri & Consumer Products (Jubilant Bhartia group) makes woodworking adhesives and finishes (Jivanjor, Charmwood), food polymers (PVAc/ester gum for chewing gum, #2 globally), VP/SBR latex for tyre cord (#2 globally) and SSP fertilisers (Ramban), listed separately in February 2025 after a group restructuring. FY25 revenue grew 24.6% to Rs15.6bn with EBITDA up 36% to Rs1.48bn (9.4% margin) and debt sharply reduced, helped by a 54% jump in agri revenue and share gains in food polymers. The outlook rests on adhesives brand building and SSP policy support, against structurally weak gum demand, muted auto/latex demand, a still loss-making fertiliser segment and thin documentation for FY26.",
+ "red_flags": [
+  "P&K fertiliser segment remained loss-making in FY25 (segment result -Rs110m) and depends on the government Nutrient Based Subsidy regime",
+  "FY24 exceptional charge of Rs335m combined a write-down of NBS subsidy receivable with an ex gratia payment to the legal heir of the deceased CEO & MD",
+  "Composite scheme amalgamated promoter investment holding companies into the listed company; ESOP issuance of ~0.97m shares pending",
+  "Low consolidated EBITDA margin (~9.4%) and latex/food polymer exposure to Chinese competition and declining sugary-gum demand",
+  "FY2026 document provided is only a directors'-report extract with no financial or business commentary"
+ ]
+}

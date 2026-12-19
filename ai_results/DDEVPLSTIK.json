@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Rajesh Kothari: Yes. See, we are able to pass-through the price increases, which means we are able to maintain",
+   "the month of March, also, we were able to pass on the increase to a great extent. And in",
+   "same time. So it is mainly pass-on business. We are a transparent supplier to most of the",
+   "achieved close to INR17,000, which is one of the highest numbers as compared to the previous"
+  ],
+  "reasoning": "Ddev passed the 2026 Middle East raw-material spike through to customers and has held EBITDA per tonne in a Rs14,000-17,000 band (about Rs17,000 in Q2 FY27, partly a temporary war-risk premium in exports), helped by approval-based entry barriers in XLPE. It is still a cost-plus compounding business with EBITDA margins of only about 9-11% and competition from unorganised players and imports in PVC, so pricing power is about stable unit spreads rather than the ability to raise prices."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "10%-12% CAGR basis, demonstrating shared commitment, resilience, and ambition to become",
+   "guidance of 10% to 15% volume growth. But in the first half, we've done only 1% to 2% volume",
+   "approximately INR3.16 lakh. Overall utilization has dropped to 63% from 81% in last year. So",
+   "may get delayed by a couple of quarters from here. And specifically to your question, to start"
+  ],
+  "reasoning": "FY26 met guidance (revenue +13% against 10-12%, 11% EBITDA margin, PAT Rs202cr) and capacity additions in PVC/HFFR and the 48,000 t Bhiwadi XLPE plant were commissioned on plan and funded internally. However, H1 FY27 volumes grew only 1-2% against a 10-15% guide, utilisation fell to 63%, the upgraded Rs3,800cr revenue guide is price-driven, and the BESS diversification has already slipped as the plant is relocated and awaits state incentives."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "in private capital expenditure, particularly in data centers and power transmission and",
+   "US$21.2 billion in 2025 and is expected to grow at about",
+   "increasingly stringent fire-safety and performance",
+   "remains the most widely utilized compound across the cable sector, with surging demand driven"
+  ],
+  "reasoning": "Wire and cable demand is supported by transmission and distribution capex, data centres, renewables, housing and new cable entrants (Adani, UltraTech), while stricter fire-safety standards favour HFFR and specialty XLPE compounds. These are broad, multi-year drivers, though the business is exposed to petrochemical price cycles and export freight disruption."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "we already command an impressive more than 33% market share. XLPE compounds are gaining",
+   "segments, including a market share of 50% in the Sioplas market and a leading presence in the",
+   "contribution has risen from approx 25% in the previous fiscal year to 29% for half yearly FY27,",
+   "customers for those new products, our market share, our share with those customers is growing."
+  ],
+  "reasoning": "Ddev is the largest Indian XLPE compounder (over one-third share, 50% in Sioplas), is gaining wallet share as HFFR approvals come through, and is expanding exports to 29% of sales. FY26 volume growth was in line with or slightly above the cable market, and H1 FY27 volumes were nearly flat, so recent share gains rest mainly on new products and geographies."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "(b)  Sweat Equity: The Company has not issued any",
+   "Employees Stock option plan: The Company has not",
+   "We are pleased to propose a final dividend of INR1.25 per share for financial year 2026 as a",
+   "a subsidiary company of Bbigplas Poly Private Limited"
+  ],
+  "reasoning": "There is no equity dilution, ESOPs or buyback activity, expansion is self-funded, dividends are paid and net debt is minimal; promoters hold about 75% through Bbigplas Poly. The documents give no related-party, pledge or auditor detail, and the move into BESS (initially assembling imported Chinese cells at 6-8% margins) is a capital-allocation concern for an unrelated new business, so the score stays moderate with low confidence."
+ },
+ "summary": "Ddev Plastiks is India's largest polymer compounder (XLPE, PVC, HFFR and other cable compounds) with about 3.16 lakh tonnes of capacity, serving wire and cable makers in India and increasingly abroad (29% exports). FY26 delivered 13% revenue growth with an 11% EBITDA margin, and FY27 revenue guidance was raised to Rs3,800cr on higher raw-material prices, though H1 volumes were nearly flat and utilisation fell after large capacity additions. The core business is supported by strong T&D, data-centre and renewables demand, while a planned 5 GW BESS venture brings execution and capital-allocation risk.",
+ "red_flags": [
+  "H1 FY27 volume growth of only 1-2% against a 10-15% guide; the upgraded FY27 revenue guidance is price-driven, not volume-driven",
+  "Capacity utilisation fell from 81% to about 63% after large capacity additions; the new XLPE plant ran at only 25-30%",
+  "Diversification into BESS, an unrelated low-margin (6-8% EBITDA) assembly business using imported Chinese cells, already delayed by relocation and wait for state incentives",
+  "Recent EBITDA per tonne flattered by a temporary export 'war risk premium' that management says is not sustainable",
+  "Exposure to volatile petrochemical raw-material prices and Middle East freight and transit disruption"
+ ]
+}

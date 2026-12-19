@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "Standard business, we can do price increases based on finalization of our commodity price increase with our vendors. That takes time and then the price increase, so the recovery typically takes six to nine months to happen.",
+   "all our orders except the nuclear business are fixed-term contracts.",
+   "So in all the segments which we compete today are fiercely competitive, and so there is always a pressure on margins on these things.",
+   "Valves segment has come down in terms of the EBIT margins, it's only 2.9%"
+  ],
+  "reasoning": "The standard dealer/OEM business and aftermarket can pass on cost increases with a 3-9 month lag, and the KSB brand/technology supports niche engineered products. But project orders are fixed-price, management caps its own EBITDA ambition at 13-14%, gross margin fell from ~54% to ~43-44% over 2017-24, and margins contracted in 2026 while peer Kirloskar expanded margins."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "You can see 17% CAGR revenue growth.",
+   "Yeah, basically we did not achieve our planned sales, I would say. A major thing if you saw overall sales, we hardly grew 2% to 3% over the last.",
+   "We expected this to happen in this year, but it may not happen in this year, a very small portion may happen this year.",
+   "The fourth or fifth shed in Sinnar, which got delayed a bit, that will be also commissioned by March 2026."
+  ],
+  "reasoning": "Long record of steady compounding (17% revenue and 22% PAT CAGR, debt-free, ROCE ~23%, rising dividends) and management is candid about misses. But nuclear pump revenue has slipped repeatedly across calls (testing still incomplete in Nov 2026), CY26 growth fell well short of the double-digit goal in H1, capacity sheds slipped and margins compressed."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "the Government has mandated an additional minimum 80 GW of coal-based capacity by 2031-32.",
+   "The enactment of the SHANTI Act has revolutionized the sector by permitting private participation",
+   "Government initiatives such as Jal Jeevan Mission, AMRUT and Smart Cities are generating significant demand for pumps in water distribution, sanitation and sewage treatment projects.",
+   "I think data center business looks promising."
+  ],
+  "reasoning": "Thermal supercritical build-out, nuclear expansion (including private participation), water/wastewater programmes, refinery/petrochemical capex, data centres and localisation of imported pumps give broad, multi-year demand. Offsets are policy-timed segments (KUSUM solar slowed for 6-9 months, nuclear tendering timelines) and an industry growing only ~6-7% a year on market-research estimates."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "For the primary reason of long-term growth and sustainability and to increase our market share continuously, which we are growing. You can see that on our order intake.",
+   "we have grown at a CAGR of close to 50% and we see this growth continuing even for the future as well.",
+   "For the utility business, 800 megawatts supercritical business, whatever the plants are coming, 50% share of the private sector.",
+   "it has been in our opinion diluted to an extent to accommodate new players also."
+  ],
+  "reasoning": "Order intake grew at an 18% CAGR versus a ~6% market, with exports compounding at 22%, firefighting at ~50% and new entries into boiler circulation pumps, mining, marine and data centres, at a claimed 10-11% overall share. However the incumbent nuclear position is being opened to Kirloskar and Flowserve under relaxed qualification, and in 2026 a listed peer reported share gains while KSB's sales stalled."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "The oﬃce of Managing Director is held by a nominee of Canadian Kay Pump Ltd., the Company’s major shareholder.",
+   "Debt Equity Ratio 0 0 0 0 0",
+   "Yes. I would say it has to be from a related party transaction.",
+   "we are also having a high receivable, I think more than ₹100 crores there."
+  ],
+  "reasoning": "MNC-subsidiary with a debt-free balance sheet, no equity dilution, steadily rising dividends and a board of experienced independents; no adverse auditor remarks are visible. Deductions for meaningful related-party flows with the German parent (exports, intercompany sourcing, technology) whose pricing is not detailed, and rising receivable days (83 to 103) including >Rs100cr stuck in government solar receivables."
+ },
+ "summary": "KSB Ltd is the Indian listed arm of Germany's KSB Group, making standard and engineered pumps, valves (SICCA) and aftermarket services, with a debt-free balance sheet, ~Rs2,700cr revenue and a ~Rs2,860cr order book including nuclear primary-cycle pumps. It has compounded revenue ~17% a year, but growth stalled in H1 CY26 because nuclear pump testing at NPCIL keeps slipping, solar (KUSUM) orders paused and commodity/gas-driven cost inflation hit fixed-price contracts, pushing valve EBIT margins to ~3%. The medium-term outlook is supported by thermal, nuclear, water, refinery and data-centre capex and export wins via the parent, but competition is fierce, management targets only 13-14% EBITDA, and its nuclear exclusivity is being diluted.",
+ "red_flags": [
+  "Repeated slippage of nuclear pump revenue: first-pump 500-hour testing at NPCIL still not completed as of Nov 2026 after being expected in earlier years",
+  "New NPCIL reactor-coolant-pump tender relaxes qualification criteria, bringing in Kirloskar Brothers and Flowserve against KSB's prior near-exclusive position",
+  "Margin compression in 2026 (valves EBIT ~2.9%) with fixed-price project contracts expected to weigh until at least Q1 CY27",
+  "Receivable days up from 83 to 103 and inventory days up to 179; more than Rs100cr of solar-scheme receivables outstanding from government agencies",
+  "Meaningful related-party business with the German parent (exports, intercompany supply) whose terms are not detailed"
+ ]
+}

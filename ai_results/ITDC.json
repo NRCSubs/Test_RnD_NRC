@@ -1,0 +1,63 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "The Direct Foreign Exchange",
+   "`10.90 crore against",
+   "`15.40 crore in the previous"
+  ],
+  "reasoning": "The only document is a boilerplate Directors' Report excerpt that points to an MD&A annexure not included; it says nothing about room tariffs, occupancy or margins. Middle score with low confidence; the only data point, foreign exchange earnings falling from Rs15.40cr to Rs10.90cr, hints at weaker foreign guest demand."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "The operation of Hotel unit at Puri is",
+   "closed since March, 2004.  Process",
+   "have been closed w.e.f. 29.03.2018.",
+   "The Hotel project at",
+   "Anandpur Sahib is incomplete."
+  ],
+  "reasoning": "No guidance or capex delivery evidence is available, but the excerpt shows long-running unresolved items: the Puri hotel closed since 2004, Ranchi since 2018, and the Anandpur Sahib project still incomplete, with all subsidiaries stuck in drawn-out disinvestment processes approved years ago (IMG approvals of 2018). That points to slow execution, typical of a PSU."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "ITDC is a Government Company",
+   "under the administrative control of",
+   "Ministry of Tourism. The functional"
+  ],
+  "reasoning": "The documents give no industry or demand commentary. Indian hospitality has broad demand drivers, but nothing in the provided text substantiates them, so the score stays in the middle with low confidence."
+ },
+ "market_share_gain": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "has four subsidiary Companies, viz.",
+   "All the",
+   "subsidiary companies are under",
+   "disinvestment process, the status"
+  ],
+  "reasoning": "No share, client-win or expansion data is provided; the visible portfolio is shrinking (subsidiary hotels closed or being disinvested) and forex earnings fell, which gives no evidence of share gains."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Dr. Manan Kaushal, Independent",
+   "Director ceased to be director",
+   "w.e.f. 24.01.2025.",
+   "exempted Government Companies"
+  ],
+  "reasoning": "As a Government of India company there is no promoter pledging or dilution risk, MSE procurement exceeds targets and independence declarations were received. However, both independent directors ceased in January 2025 leaving the board thin on independents for a period, board evaluation relies on ministry exemptions, and no auditor remarks or related-party detail are included in the excerpt."
+ },
+ "summary": "India Tourism Development Corporation is a Ministry of Tourism-controlled PSU that runs Ashok Group hotels (including The Ashok, New Delhi) and related tourism services, with four hotel subsidiaries that are closed, incomplete or under disinvestment. The only document provided is a boilerplate Directors' Report extract (procurement, Hindi usage, board changes, subsidiaries) that refers to an MD&A annexure not included, so there is almost no operating or financial evidence. The outlook cannot be judged from these documents beyond noting lower foreign exchange earnings in FY25 and slow progress on resolving legacy subsidiary assets.",
+ "red_flags": [
+  "Documents provided are boilerplate; the actual MD&A (Annexure-I) is not included, so scores rest on very thin evidence",
+  "Subsidiary hotels at Puri (closed since 2004) and Ranchi (closed since 2018) and the incomplete Anandpur Sahib project remain unresolved despite disinvestment approvals dating to 2018",
+  "Direct foreign exchange earnings fell from Rs15.40cr in FY24 to Rs10.90cr in FY25",
+  "Both independent directors ceased office on 24.01.2025, leaving the board short of independent directors until a re-appointment in April 2025"
+ ]
+}

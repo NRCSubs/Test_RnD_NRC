@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Operating Profit Margin % 17.97 15.89 Due to increase in profits.",
+   "strategic decisions to optimize profitability while managing limited feedstock availability.",
+   "In Asia, competition remains intense, from producers in Korea, Japan, and China.",
+   "These factors, coupled with monthly raw material price fluctuations and foreign exchange volatility, add to financial risk"
+  ],
+  "reasoning": "As the largest domestic PIB producer it held operating margins in a 16-18% band through feedstock volatility, and FY26 margin rose ~210bp on only 2.4% revenue growth, suggesting some ability to price. But it is a commodity-linked polymer facing Asian import competition, FY25 margin fell with volumes, and there is no explicit discussion of price increases."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "During FY 2025-26, the Company achieved a total production of 39,163 MT, marking the second-highest production in its history.",
+   "This performance was achieved despite significant constraints in feedstock availability during Q4.",
+   "The Company is actively evaluating strategic initiatives including expansion into value - added PIB derivatives, capacity augmentation",
+   "Current Ratio Times 2.34 3.14 Due to redemption of investments, for purchase of land."
+  ],
+  "reasoning": "Operations are steady (90% utilisation, near-continuous running, PAT up 10% in FY26, near-zero leverage), and the plant was kept running through a Q4 feedstock squeeze. However revenue has been flat for three years (Rs596cr FY24, Rs577cr FY25, Rs591cr FY26), expansion and derivatives plans remain at the 'evaluating' stage after a land purchase, and no guidance is given to test delivery."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "Domestic consumption has grown steadily at 4% year-over-year, and a trend expected to continue",
+   "The long-term outlook for the business remains positive, supported by strong domestic demand fundamentals and the continued focus on import substitution.",
+   "reduced availability of feedstock from Government Refinery sources, due to prioritization of LPG supply to domestic towards the end of the year",
+   "The automotive sector’s rise in electric vehicles (EVs) sales has led to a reduction but not elimination in PIB usage in electric vehicles."
+  ],
+  "reasoning": "Management itself projects only ~4% PIB demand growth, with some import-substitution and lubricant-additive investment in India as support. Against that, EV adoption is a structural drag on lubricant/fuel additive PIB, feedstock depends on refinery C4 streams that policy can divert to LPG, and EU CBAM is an emerging export hurdle."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "is the largest domestic producer of Polyisobutylene in India, currently meeting majority of the country’s requirement",
+   "We have responded proactively by increasing our export activities and converting previously opportunistic market exposures into long-term customer commitments.",
+   "notably expanding its footprint in China, and Southeast Asia.",
+   "Operating Profit Margin % 15.89 17.29 Due to decrease in Sales volume."
+  ],
+  "reasoning": "KPL already supplies most domestic PIB demand and is pushing exports (China, SE Asia) and new uses (masterbatch, cosmetics), but production (40.8k MT FY24, 38.0k FY25, 39.2k FY26) and revenue are flat, so there is no numerical evidence of growing faster than the ~4% market."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Mr.  Arjun B. Kothari Managing Director 75.97:1",
+   "inadvertently sold 2,000 equity shares  during the notional trading window closure period",
+   "thereby violating Code of Conduct for Prevention of Insider Trading",
+   "During the period under review, the Company has complied with the provisions of the Act, Rules, Regulations, Guidelines, Standards, etc. mentioned above."
+  ],
+  "reasoning": "Secretarial audit is clean apart from a minor independent-director trading-window violation that was reported to NSE; balance sheet is conservative with no dilution. Promoter-family control is concentrated (mother as Chairperson, son as MD), and the MD's pay of Rs6.6cr (76x median, up from 54x despite 'no increase') is about 9% of PAT; RPTs, pledging and auditor remarks are not covered in the extracts."
+ },
+ "summary": "Kothari Petrochemicals is India's largest domestic producer of polyisobutylene (48,000 TPA at Manali, Chennai), supplying lubricant/fuel additive makers, adhesives and sealants, and growing exports to China and Southeast Asia. Revenue has been flat at about Rs580-600cr for three years, but FY26 PAT rose 10% to Rs72cr with operating margin up to 18% and minimal debt, despite a Q4 feedstock squeeze when refinery C4 streams were diverted to LPG. Growth depends on still-unannounced capacity augmentation and value-added PIB derivatives in a market management expects to grow only ~4% a year, with EV adoption and feedstock access as structural risks.",
+ "red_flags": [
+  "Dependence on government refinery C4 feedstock that was curtailed in Q4 FY26 when LPG streams were prioritised for domestic supply",
+  "Flat revenue and production for three years; expansion plans still at evaluation stage",
+  "Managing Director (promoter family) remuneration of Rs6.6cr, ~76x median employee pay and roughly 9% of PAT, rising from 54x the prior year",
+  "Independent director violated insider-trading code by selling shares during a trading-window closure (warning letter, reported to NSE)",
+  "Structural demand risk to lubricant/fuel-additive PIB from EV adoption"
+ ]
+}
