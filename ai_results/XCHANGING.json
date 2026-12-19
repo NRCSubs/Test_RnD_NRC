@@ -1,0 +1,62 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "During the financial year ended March 31, 2026, the",
+   "total revenue of the Company in Indian currency amounted to Rs. 16,769.59 Lakhs compared to",
+   "Rs. 14,434.13 Lakhs during the previous year ended March"
+  ],
+  "reasoning": "The documents are Board's Report boilerplate with no discussion of pricing, margins or contract terms; the only data point is that the US subsidiary grew revenue ~16% and profit ~47% in FY26, which hints at improving margins but cannot be attributed to pricing. Middle score with low confidence."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "amounted to Rs. 3,933.52 Lakhs compared to Rs. 2,667.19",
+   "of Rs 2 per equity share (face value of Rs 10 each)",
+   "of Rs 4 per equity share (including special dividend of",
+   "Nexplicit Infotech India Private Limited, a step-down"
+  ],
+  "reasoning": "No guidance, capex or strategy is discussed, so delivery against promises cannot be judged. Subsidiary profits rose and the company keeps paying dividends (including a special dividend for FY24), but a dormant step-down subsidiary has remained under liquidation for years."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "There has",
+   "been no material change in the nature of the business of the",
+   "Company and its subsidiaries."
+  ],
+  "reasoning": "The provided excerpts contain no industry or demand commentary for this DXC-controlled IT services/insurance-processing business. Scored at the middle with low confidence."
+ },
+ "market_share_gain": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "total revenue of the Company in Indian currency was Rs.",
+   "1567 Lakhs against Rs. 1874 Lakhs during the previous year",
+   "of the Company in Indian currency amounted to Rs. 16,769.59 Lakhs compared to"
+  ],
+  "reasoning": "No client wins, share data or new markets are disclosed; the business largely services the parent group. The US subsidiary grew while the Singapore subsidiary shrank in FY25 before partly recovering in FY26, giving no evidence of share gains."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "contain any qualifications, reservations or adverse",
+   "All related party transactions that were",
+   "entered into during the financial year were on an arm’s length",
+   "Mr. Nachiket Vibhakar"
+  ],
+  "reasoning": "Clean auditor (Deloitte) and secretarial audit reports, no dilution and no ESOPs, but the company is a captive of DXC with related-party dealings with the parent and high turnover of key personnel (MD/CEO change and two company-secretary changes within FY25). No pledging or write-off issues visible in the excerpts."
+ },
+ "summary": "Xchanging Solutions is a listed subsidiary of DXC Technology providing IT and business-process services (largely insurance-related), mainly through its US and Singapore subsidiaries. FY26 subsidiary results show the US unit growing revenue to Rs167.7cr from Rs144.3cr and profit to Rs39.3cr from Rs26.7cr, and the company maintained a Rs2 per share dividend. The documents supplied are Board's Report boilerplate without MD&A or concall content, so the outlook cannot be assessed beyond continued dependence on the parent group.",
+ "red_flags": [
+  "Documents provided contain no real MD&A or management commentary, limiting visibility into strategy and outlook",
+  "Controlled by DXC Technology; business and related-party dealings are dependent on the parent group",
+  "Frequent KMP turnover: MD & CEO resigned in March 2025 and the company secretary changed twice between October 2024 and February 2025",
+  "Step-down subsidiary Nexplicit Infotech has been under liquidation for an extended period",
+  "Dividend cut from Rs4 (including Rs2 special) for FY24 to Rs2 for FY25 and FY26"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "For the full year, revenue from operations grew 11% to INR1,335 crores. EBITDA increased by",
+   "Similarly, our situation on share of business is extremely high and at most companies for the",
+   "and price increases to deal with this. All those three are happening.",
+   "Shreyans Gathani: Hi, good afternoon, ma'am. I had one question on the last quarter margin. So, we've never gotten"
+  ],
+  "reasoning": "EBITDA margin rose to 19.5% in FY26 from 18.3% and held at about 18% in H1 FY27 despite power, logistics and forex cost increases, with gross margins historically above 60%; co-designed needle and roller bearings with 60-100% share of business at key customers give switching costs. The Q4 FY26 gross-margin dip below 60% and rising other expenses show the pass-through is not instant."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Harshbeena Zaveri: Is your question why we did 19% when we said we would do 15%? Just for me to understand.",
+   "Industrial has grown at 48%. I promised 34%, but actually it is at 48%. Our exports",
+   "Our international business did grow over the previous year to a little over",
+   "So basically it's a total of INR270 crores. INR60 crores has already happened, another INR100"
+  ],
+  "reasoning": "H1 FY27 growth of 19% beat the ~15% guide and industrial beat its target, and FY26 delivered 19% EBITDA growth with margin expansion and lower inventory. But FY26 revenue growth was only 11% with international business up ~4% (management called it unsatisfying), capacity constraints are only now being addressed with a Rs270cr capex, and management repeatedly declines to give segment, export or capex breakdowns, which makes guidance hard to verify."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Commercial vehicles, two-wheelers continue to demonstrate resilient double-digit demand. I do",
+   "industrial gearboxes, switchgears, and power generation, these are all global and growing",
+   "This quarter, like others, we were impacted by sudden challenges that emerged",
+   "Our bearing content per vehicle and per product remains largely value neutral. That is our model,"
+  ],
+  "reasoning": "Domestic CV and two-wheeler demand is growing double digits, the company is EV-agnostic on bearing content, and industrial, aerospace and defence localisation add optional demand. Exports were hit by geopolitics, gas shortages and logistics disruptions, and automotive demand remains cyclical, so tailwinds are moderate rather than structural."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "We are 30% of global market share for truck, which matches our 30% of global market share",
+   "from growth of market share across segments, from sweating our capacities, and from",
+   "And new customers such as Siemens have been added, new aerospace wins include prestigious",
+   "I have highlighted to you that from January, the steerings of the new BMWs when they are"
+  ],
+  "reasoning": "Management claims share gains across segments, new platform wins (BMW steering via Magna), new industrial customers (Siemens) and aerospace orders at Mahant Tool Room, and H1 FY27 growth of 19% likely outpaces the auto industry. Share claims are unquantified apart from broad global-share assertions, and management declined to give nomination or win details, so confidence is low."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Your Company hereby affirms that no complaints were received during the year, under the Vigil Mechanism.",
+   "I'm sorry we do not share that information and often we are also not permitted to share with our",
+   "Please keep in mind that you should stop looking at our profit after tax. You want",
+   "SNL Bearings Limited (SNL), in which your Company holds 73.45 percent equity, has reported profit after tax of INR"
+  ],
+  "reasoning": "No auditor qualifications, dilution, pledging or problematic related-party transactions appear in the excerpts, and the subsidiary structure is disclosed. However disclosure on calls is poor: the MD declines to give export, segment, capex split or win details, urges investors to ignore PAT, and answers are promotional and sometimes evasive; the annual report MD&A excerpt is largely boilerplate."
+ },
+ "summary": "NRB Bearings is an Indian maker of needle, cylindrical and specialised roller bearings for two-wheelers, cars, CVs and tractors, with large export business to global tier-1s and a growing industrial, aerospace (Mahant Tool Room) and defence push. FY26 revenue grew 11% to Rs1,335cr with EBITDA margin up to 19.5%, and H1 FY27 growth accelerated to about 19% as brownfield capacity starts to come on stream under a ~Rs270cr capex plan. The outlook relies on capacity additions, the Unitec industrial JV (due April 2027) and export recovery, with management targeting 18-20% EBITDA margins and implying about Rs2,700cr revenue by FY31.",
+ "red_flags": [
+  "Management repeatedly declines to disclose export, aftermarket, segment, capex split and order-win details, limiting verifiability of claims",
+  "Highly promotional commentary with unquantified claims (e.g. 30% global share in trucks and two-wheelers)",
+  "FY26 international business grew only about 4% and aftermarket about 4%",
+  "Q4 FY26 gross margin dipped below 60%, attributed to forex; other expenses rising on power, logistics and fuel costs",
+  "Rising depreciation from Rs270cr capex will weigh on PAT; MD asks investors to focus on EBITDA rather than profit",
+  "Aerospace target (Mahant Tool Room Rs300cr by 2031) is from a base of about Rs2.5cr turnover"
+ ]
+}

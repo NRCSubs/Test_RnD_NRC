@@ -1,0 +1,63 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "The growth was across all product categories and driven by volume and price.",
+   "Material costs as a percentage of sales were comparable with the previous year as adjusted for product mix.",
+   "Continued surge in commodity prices along with increase in energy costs and a weaker Rupee in the last quarter posed significant challenges to profitability.",
+   "Softness in markets and underlying commodity prices through most of the year resulted in pressure on prices."
+  ],
+  "reasoning": "Through both a commodity downcycle (FY25) and a surge (FY26) material costs stayed roughly flat as a share of sales and operating profit held near 17% of revenue, implying costs are passed through in both directions. Management still lists pricing pressure as a key risk in a competitive market, so this is pass-through ability rather than strong premium pricing."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Revenue from operations grew by 9.80%.",
+   "Profit before tax was higher by 8.92% over the previous year",
+   "All business requirements were funded by internal cash generation and the Company continued to remain debt free.",
+   "Total Revenue 1,51,418 1,38,125 1,24,981 1,09,860 90,098"
+  ],
+  "reasoning": "Five years of steady growth (revenue ~Rs900cr to ~Rs1,514cr) with debt-free operations and high payouts suggest reliable, conservative execution. No guidance, capacity targets or concalls are provided, so delivery against promises cannot be tested."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "Overall growth and growth in industrial segments relevant to the Company remained muted with weakness overall in capital expenditure as well.",
+   "Overall fabrication segment showed low growth.",
+   "Service revenue streams continue to witness opportunities given the cost competitiveness and talent pool availability in India.",
+   "The short-term outlook remains challenging, and the medium-term outlook has multiple external dependencies to call."
+  ],
+  "reasoning": "Welding and cutting demand depends on the fabrication and capex cycle, which management describes as muted for two years running. Infrastructure, renewables and India-based GCC/R&D services offer some support, but there is no strong policy-driven tailwind."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "All key product categories performed well for us with a high degree of resilience to market headwinds.",
+   "We had good growth in exports of goods and services during the year to offset anemic market conditions domestically.",
+   "New product launches were well received in the markets and we also witnessed growth in exports"
+  ],
+  "reasoning": "Roughly 10% growth while the fabrication segment showed low growth hints at modest outperformance, helped by new products, distribution and exports. No market-share figures are given, and part of the growth comes from services and exports to group companies."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "related party as per the audited financial statements was Rs. 118.81 crores representing 9.56% of the total turnover",
+   "The Audit Committee accords its omnibus approval for such related party transactions on an annual basis.",
+   "There were no instances of fraud reported by the auditors of the Company under sub-section 12 of Section 143 of the Companies Act, 2013.",
+   "Dividend Payout Ratio 69% 69% 72% 88% 118%"
+  ],
+  "reasoning": "A debt-free subsidiary of US-listed ESAB Corporation, with high dividend payouts, no dilution and no auditor-reported fraud. The main concern is sizeable parent-group related-party business (exports to ESAB Europe near 10% of turnover, R&D/GCC services to related parties) whose pricing minorities cannot easily verify."
+ },
+ "summary": "ESAB India is the Indian listed subsidiary of US-listed ESAB Corporation, making welding consumables, equipment and cutting products and providing GCC/R&D services to group companies. FY26 revenue grew 9.8% to about Rs1,514cr and PBT 8.9%, with stable margins, a debt-free balance sheet and a ~69% payout ratio, despite muted domestic fabrication and capex demand. Management sees a challenging short-term outlook tied to West Asia, commodities and currency, with new products, exports, services and a capex revival as the growth levers.",
+ "red_flags": [
+  "Material related-party transactions with parent-group entities (ESAB Europe about 9.6% of turnover, plus EWAC and R&D/GCC services) under omnibus approvals",
+  "FY26 profit before tax includes an exceptional item of Rs17.26cr that is not explained in the MD&A excerpt",
+  "Growth relies increasingly on exports and services to group companies while domestic fabrication demand stays muted",
+  "No concall transcripts were provided, so management guidance and candour could not be assessed"
+ ]
+}

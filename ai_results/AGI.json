@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "we are able to pass on the price increases to many of our customer based on contracts. What we",
+   "On the pricing front, sales realization decreased by approximately Rs.450 per ton versus Q2 FY26",
+   "Whenever we are dealing in commoditized products, like even a glass also, where the price of the",
+   "realization improved significantly, increasing by around Rs.900 per ton versus Q2 FY26 and Rs.6,800 per ton as compared"
+  ],
+  "reasoning": "Formula-based contracts pass raw-material and fuel moves through with a one-quarter lag, keeping annual EBITDA margins in a fairly stable 22-25% band, and specialty glass realisations are rising. But management itself calls container glass commoditised, realisations fall with input costs, and temporary cost spikes are absorbed."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "of H 2,528.82 crore registering a growth of 5.40%. This",
+   "We had given a guidance of around 8% to 10% growth with the existing product mix and",
+   "increasing capacity to 1,900 tons per day, well",
+   "with internal accruals, all the CAPEX which has been done for revamping our existing furnaces and"
+  ],
+  "reasoning": "Capacity execution is good (container debottlenecking finished ahead of the March 2026 target, greenfield MP plant on schedule, ECB debt fully prepaid, past capex funded internally). However, FY26 revenue grew only 5.4% against an 8-10% guide, the 'temporary' working-capital build-up promised to normalise persisted into Q3, and the failed HNGIL acquisition consumed years and legal costs."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "case of beer, in case of India, the beer consumption is just 2 liters per capita per year. But wherever,",
+   "There is a big demand of the Aluminum beverage CAN market on the beer side and beverages",
+   "The new generation is drinking quite a less alcohol. The overall",
+   "Demand continues to be steady from high margin segments such as pharmaceutical, cosmetic, and"
+  ],
+  "reasoning": "Low per-capita beer and alco-bev consumption, premiumisation, a can supply-demand gap and sustainability-led shifts support long-run packaging demand, with India-EU/UK FTAs helping specialty exports. Near-term demand is weather-dependent, alcohol consumption is softening globally, and industry growth is mid-single digit."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "So the demand has not come actually to us. And",
+   "they were slightly lower by 2% compared to Q3 FY25. Capacity utilization remained strong at around",
+   "We are not going to lose on",
+   "we are exporting close to around 10%, 11% on the export side. And soon,"
+  ],
+  "reasoning": "Running at about 95% utilisation, container volumes are capacity-capped (Q3 volume down 2% year on year) and demand freed up by HNG furnace shutdowns went to other suppliers; losing the HNGIL bid to a rival removed a share-consolidation route. Specialty glass is winning international premium customers and exports, and the 2027 greenfield and can plants could add share later."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "report does not contain any qualifications, reservations or",
+   "the Company’s resolution plan to acquire HNGIL that had",
+   "Company does have shareholders approval to do a QIP transaction",
+   "FY'25, you are not being very upfront on"
+  ],
+  "reasoning": "Clean statutory and secretarial audit reports, rising dividends and deleveraging. Points of concern: a long, costly litigation over the HNGIL insolvency acquisition that the Supreme Court ruled against, analysts noting legal costs not being transparently disclosed, and an enabling QIP resolution of up to Rs800 crore that could dilute shareholders after the stock fell."
+ },
+ "summary": "AGI Greenpac is a leading Indian container and specialty glass packaging maker (about 90% of revenue) with smaller PET, caps and closures businesses, running at roughly 95% utilisation. FY26 standalone revenue grew 5.4% to Rs2,665 crore and PAT 9% to Rs352 crore, below its 8-10% growth guide, as beer demand was hit by weather and realisations tracked lower input costs. The next leg depends on a 500 TPD greenfield glass plant in Madhya Pradesh (March 2027) and a 1.6 billion-can aluminium plant in UP, a Rs1,100-1,200 crore capex year that may need debt or a QIP.",
+ "red_flags": [
+  "FY26 revenue growth of 5.4% missed the 8-10% guidance; Q3 FY26 EBITDA and volumes fell year on year",
+  "Working capital build-up described as temporary in Q2 had not normalised by Q3, lifting net debt",
+  "Supreme Court ruled against the company's HNGIL resolution plan; years of litigation, with analysts noting legal costs were not clearly disclosed",
+  "Enabling QIP resolution (reportedly Rs500-800 crore) could dilute equity, alongside a heavy Rs1,100-1,200 crore FY27 capex that will raise leverage",
+  "Diversification into aluminium cans (lower 17-19% margins) and outsourced filled-product retail is outside the core glass business"
+ ]
+}

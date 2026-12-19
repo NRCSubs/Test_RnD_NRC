@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "We have maintained EBITDA margins of approximately 35%, demonstrating the strength and consistency of our operating performance.",
+   "for DCR module, it is about INR21 to INR22 on a watt, and module is around like INR14 to INR15",
+   "See, one of our peers has quoted DCR module prices at INR17, sir.",
+   "we are able to get a differentiation based on our product qualities."
+  ],
+  "reasoning": "Margins of ~34-35% have held through steel, aluminium and silver inflation, and the company claims a quality premium in non-DCR modules. But much of the margin comes from the policy-created DCR price premium over imported cells, and peers are already bidding DCR modules well below current prices, so pricing power looks cyclical rather than durable."
+ },
+ "management_execution": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "Importantly, our performance has remained consistent with the guidance we provided",
+   "For FY2026, our revenue from operations stood at INR5,049 crores, registering a growth of 116% year-on-year.",
+   "Our cell manufacturing operations continued to perform strongly, achieving 89% effective capacity utilization",
+   "Finance cost during Q2 stood at approximately INR9.5 crores, as compared with INR55.2 crores in"
+  ],
+  "reasoning": "FY26 delivered 116% revenue and 140% EBITDA growth, H1 FY27 is tracking the upper end of the INR2,200-2,400cr EBITDA guidance, TOPCon cell lines run at ~89% utilisation, and IPO money cut debt sharply. The 6GW expansion is reported on schedule but not yet commissioned, and an analyst flagged capex per GW ~50% above recent industry levels."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "domestic module demand is running a pace that could translate into approximately 64% year-on-year growth for this year.",
+   "II for solar cell is an important step towards strengthening India's domestic manufacturing capabilities.",
+   "we have received capital subsidy for our earlier project from the State Government to the tune of 25%",
+   "Competition will increase, technology will evolve, trade rules will"
+  ],
+  "reasoning": "Record solar installations, ALMM-II for cells, DCR requirements under PM-KUSUM/Surya Ghar and state capex subsidies give strong policy-backed demand for domestic cells and modules. The tailwind is partly regulatory and could fade as large new domestic cell and module capacity comes online, which management itself acknowledges."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "solar module production increased by approximately 40% year-on-year to 952 megawatts",
+   "Solar cell production increased by approximately 61% to 513 megawatts",
+   "we are the first TOPCon cell manufacturers in the country.",
+   "our order book stood at approximately 10.4 gigawatts, supported by new order inflows of approximately 1.5 gigawatts"
+  ],
+  "reasoning": "A 10.4GW order book and early TOPCon cell capability are competitive advantages, and cell output grew roughly in line with the market. Module output growth (~40%) trailed the ~64% domestic demand growth cited by management, and no share data is given, so evidence of share gains is mixed."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "the revenue share for the largest customer has increased to 44% in Q2 versus 19% in FY26.",
+   "This is a ordinary course of business, so I think there is nothing much to deliberate into that.",
+   "This reflects the strengthening of our balance sheet following the deployment of IPO proceeds towards debt repayment.",
+   "As a listed company, governance remains central to how we operate."
+  ],
+  "reasoning": "IPO proceeds were used to repay debt as stated and leverage is low (net debt/equity ~0.12x), but the business is promoter-family run (founder CMD, son as CEO) and management brushed off a jump in largest-customer share to 44%. The annual report document supplied is only a SEBI listing page, so related-party, pledging and auditor information is unavailable."
+ },
+ "summary": "Emmvee Photovoltaic Power is a Bengaluru-based integrated solar module and TOPCon cell manufacturer that listed in late 2025, with FY26 revenue of INR5,049cr (+116%) at a ~34% EBITDA margin and H1 FY27 revenue up 45%. It is building a INR5,500cr 6GW integrated cell-and-module plant (modules by Dec-26, cells by Mar-27), taking capacity to ~16.3GW modules and 8.9GW cells, with ingot/wafer integration planned. The outlook is strong near-term on ALMM-II/DCR demand and a 10.4GW order book, but margins are exposed to the coming domestic capacity wave and falling DCR prices.",
+ "red_flags": [
+  "Largest customer rose to 44% of revenue in Q2 FY27 from 19% in FY26; management dismissed the concentration",
+  "Margins rely on the policy-driven DCR price premium; peers are quoting DCR modules at ~INR17/W versus INR21-22/W current pricing",
+  "Capex of INR5,500cr for 6GW (~INR9bn/GW) is about 50% above industry benchmarks cited by an analyst",
+  "Inventory of ~INR1,884cr including ~INR860cr finished goods, and creditor days cut from 64 to 25, raise working capital",
+  "Module utilisation only ~44% while large new capacity is being added into an industry facing oversupply",
+  "Annual report document is just a SEBI prospectus listing page, so no audited MD&A or governance disclosures were available"
+ ]
+}

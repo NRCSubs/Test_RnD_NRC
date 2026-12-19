@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "While pricing remains under pressure due to global",
+   "Operating Profit Margin (%) 8.28 7.97 4% -",
+   "COGS 5293.89 4139.54 28%",
+   "primarily serving the B2B segment. The"
+  ],
+  "reasoning": "A largely B2B generic formulator (92% formulations) with COGS at ~83% of sales and operating margins around 8%, in an industry facing Chinese oversupply. The small margin uptick is attributed to backward integration rather than any ability to raise prices."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "EBITDA 676.62 482.45 40%",
+   "commencing production of Pretilachlor",
+   "Inventory Turnover 3.33 5.6 -41% Decreased due to a significant increase in average inventory",
+   "There were no instances of deviation(s) or variation(s) in the utilisation of"
+  ],
+  "reasoning": "FY26 revenue grew 27% and EBITDA 40%, backward integration into Pretilachlor technical and PEDA was commissioned, IPO proceeds were used without deviation and the credit rating was upgraded. But there is no past guidance to test, inventory turnover nearly halved, and borrowings still rose despite the IPO."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "fertilizers) is expected to grow by 6–8% in",
+   "The Indian crop protection chemicals market is witnessing steady growth, driven by the increasing need",
+   "Normalisation of channel inventories across major",
+   "Reliance on imported"
+  ],
+  "reasoning": "Domestic agrochemical demand is steady but low-growth (industry seen growing 6-8% in FY27, crop protection market ~4% CAGR), helped by channel destocking ending and some import-substitution push for technicals. Global oversupply from China and weather dependence limit durability."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Revenue from Operations 6377.75 5022.6 27%",
+   "driven by higher sales volumes, increased",
+   "Domestic 97.7%",
+   "With more than 400 product registrations across"
+  ],
+  "reasoning": "27% revenue growth against a 6-8% industry implies share gains, driven by expanded 2,4-D capacity and volumes. There are no share figures or named client wins, exports are only 2.3% of sales and the base is a commoditised B2B market."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Company, 69.89% is held by the Promoter & Promoter Group",
+   "Prospectus dated October 04, 2025, in respect of the IPO of",
+   "been upgraded for the long-term bank facilities from BBB to",
+   "Total receivable 1962.41 1630.71 20%"
+  ],
+  "reasoning": "A recently listed company (October 2025 IPO) with 70% promoter holding, no reported deviation in IPO-proceeds use and a CARE upgrade to BBB+. The documents contain no auditor-remark, related-party or pledge detail (the DRHP text is only website navigation), and receivables of about 112 days of sales are high, so confidence is low."
+ },
+ "summary": "Advance Agrolife is a Jaipur-based, recently listed agrochemical company making mainly formulations (insecticides, fungicides, herbicides, PGRs) for B2B customers, almost entirely in India. FY26 revenue rose 27% to Rs638 crore and PAT 38% to Rs35 crore on expanded 2,4-D capacity and backward integration, with the October 2025 IPO cutting debt-to-equity to 0.32. Margins remain thin at about 8% operating, and the outlook depends on a fourth technical-grade plant in Jaipur and a modestly growing domestic market under Chinese pricing pressure.",
+ "red_flags": [
+  "Inventory turnover fell from 5.6 to 3.33 as inventory built up sharply ahead of 'anticipated business requirements'",
+  "Receivables of Rs196 crore (about 112 days of sales) and rising borrowings (Rs96 crore vs Rs79 crore) despite IPO proceeds",
+  "Thin operating margins (~8%) and heavy B2B formulation mix leave little pricing power",
+  "Return on net worth fell from 29% to 17% after the IPO equity infusion",
+  "Documents lack auditor-remark, related-party and pledge disclosures; the DRHP document is only website navigation text"
+ ]
+}

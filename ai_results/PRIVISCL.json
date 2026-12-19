@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "EBITDA margins achieved was 25.76% for FY 26 as against previous year's 22.35%. Profit after",
+   "volume growth, price increase and an improved product mix. This growth was supported by",
+   "Mahesh Babani: And I don't see any reason that we will not be able to pass on the price increase. We are confident",
+   "by paying 1% or 2% higher, Privi is a better supplier."
+  ],
+  "reasoning": "EBITDA margin expanded from 22.4% to 25.8% in FY26 and reached 27.5% in Q2 FY27 while FY26 volumes grew only 6.5% against 21.7% revenue growth, implying real price and mix gains, and management reports passing freight and input increases to customers. It is still a supplier to large fragrance houses on annual contracts, and the CMD concedes Privi is 'in the league' rather than the cheapest, so pricing is good but not dominant."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "INR2,582.92 crore as against INR2,121.84 crore achieved last year, indicating a growth of",
+   "to 54,000 metric tons per annum, representing an addition of 6,000 metric tons per annum. As",
+   "way above 22% or 23%. So does the management still hold that 20% guidance?",
+   "Sanjeev Patil: Yes, yes. You're right, Krish. We had given that guidance. So, it is waiting for some regulatory"
+  ],
+  "reasoning": "FY26 delivered 21.7% revenue growth against the ~20% guide with 40% EBITDA growth, the Phase 1 debottleneck to 54,000 TPA was completed by September 2026 as promised, working capital fell below 100 days and the Givaudan JV turned profitable. Misses include H1 FY27 growth of ~15% versus the 20% annual guide and Privi Fine Sciences, which was meant to reach Rs100cr turnover by FY25 but did about Rs68cr with a Rs34cr loss in FY26."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Mahesh Babani: See, our market's usage of aroma chemicals is increasing significantly. Lots of new things are",
+   "As we always maintain that 2/3 of our revenue, almost 70% of our revenue comes from non-",
+   "shaped by geopolitical uncertainty, changing trade flows and volatility in the input and logistic",
+   "And the second is the industry, especially in the camphor market, facing the demand-supply"
+  ],
+  "reasoning": "Aroma chemical demand is growing steadily with flavour and fragrance houses diversifying supply towards India, and Privi's mostly non-petroleum (crude sulphate turpentine) feedstock limits exposure to oil shocks. Offsets are global geopolitical and freight volatility and new domestic camphor capacity creating oversupply in one product line."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "a global market share of over 20%, reflecting both focus",
+   "42,389 metric tons, which indicates an increase of 6.5% over previous year's volumes achieved.",
+   "significant impact of that capacity utilization of almost 85% to 90% during that quarter for the",
+   "maltol, ethyl maltol, ethyl vanillate, that is Musty, and cyclopentanone along with other"
+  ],
+  "reasoning": "Privi claims over 20% global share across about ten key aroma molecules and is adding new molecules (maltol, ethyl maltol, cyclopentanone) and capacity tied to new annual contracts. But FY26 volume growth was only 6.5% with plants at 85-90% utilisation, so recent growth is more price and mix than clear share gain, and no peer comparison is given."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "a good block of promoter that had been sold. So if you would like to place any comments on",
+   "some leakages which disturbed the market, which we couldn't control because you have to -- it",
+   "the amalgamation of Privi Fine Sciences Private Limited",
+   "around INR34.28 crores of loss. So post-merger, we can see some effect on our consolidated"
+  ],
+  "reasoning": "The promoter sold a sizeable block (holding now about 63%), with management acknowledging deal 'leakages' that disturbed the market, and the listed company is absorbing Privi Fine Sciences and Privi Biotechnologies, entities where the CMD is a director and which are loss-making (Rs34cr loss on about Rs68cr revenue in FY26). Positives include a maiden interim dividend, improving cash conversion and no visible auditor issues, but merging promoter-linked loss-makers into the listed entity warrants caution."
+ },
+ "summary": "Privi Speciality Chemicals is a leading Indian aroma chemicals maker (pine-based and other molecules, 54,000 TPA capacity) supplying global flavour and fragrance houses, with a Givaudan manufacturing JV (PRIGIV). FY26 revenue rose 21.7% to Rs2,583cr and EBITDA margin expanded to 25.8%, with Q2 FY27 a record quarter at 27.5% margin, and management guides to 20% annual growth and a Rs5,000cr revenue / Rs1,000cr EBITDA vision by 2030. Delivery depends on filling new capacity under annual contracts, commissioning Phase 2 furfural-derivative molecules from H2 FY28, and integrating the loss-making Privi Fine Sciences merger, with net debt around Rs815cr.",
+ "red_flags": [
+  "Merger of promoter-linked, loss-making Privi Fine Sciences (Rs34cr loss on about Rs68cr revenue in FY26) and Privi Biotechnologies into the listed company",
+  "Large promoter block sale with acknowledged deal 'leakages' that disturbed the stock",
+  "Privi Fine Sciences missed its earlier Rs100cr-by-FY25 turnover target, blamed on regulatory approval delays",
+  "H1 FY27 revenue growth of about 15% trails the 20% annual guidance, requiring a much stronger H2",
+  "FY26 volume growth only 6.5%; growth relies heavily on price and mix",
+  "Net debt about Rs815cr (net debt/EBITDA 1.07x) with a further large capex programme; oversupply emerging in domestic camphor"
+ ]
+}

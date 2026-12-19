@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Whatever cost increases have happened, absolutely, we have passed on to the consumers.",
+   "Gross margins at 69.9% expanded by 130 basis points.",
+   "Arnab, almost out of 520 basis points, 400 basis point was purely RM cost, and balance was the",
+   "It is almost 25%-50% cheaper, depending on the product range."
+  ],
+  "reasoning": "Niche ayurvedic/OTC brands with dominant shares sustain ~70% gross margins and took ~5.5% price increases in FY27 while volumes grew strongly. However, Q2 FY27 gross margin still fell 520bp (400bp from raw materials), showing pricing lags input inflation, and new launches are priced at a discount to compete."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "For the full year FY '26, revenues stood at INR3,780 crores, a decline of 1%.",
+   "Domestic sales grew by 49%, driven by volume growth of 43%.",
+   "We will do INR800 plus crores this year, for sure.",
+   "we completed our share buyback worth INR281 crores last month to buy"
+  ],
+  "reasoning": "FY26 was weak (revenue -1%, EBITDA -6%) despite the double-digit ambition, though management attributed it to weather and West Asia rather than structure. H1 FY27 delivered 25% revenue growth (24% like-for-like in Q2), strategic-investment revenue guidance is being met or raised, and cash is returned via buybacks and dividends; offsetting this, H1 EBITDA grew only 15% and the strategic businesses still run at modest losses."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "because you rightly said that now the GST is at 5%, we are confident that the brand should get",
+   "the unorganized trade, which because of the disruptions and costs going",
+   "QuickCom now accounts for around 15% of our digital sales.",
+   "particularly in south and west, where we have seen significantly less rainfall and drought-like situations"
+  ],
+  "reasoning": "GST cuts to 5%, unorganised hair-oil players becoming unviable, and the shift to quick commerce and modern trade help organised FMCG. Demand remains exposed to weather-driven seasonality (summer portfolio fell 22% in Q4 FY26), uneven rural demand and West Asia disruption to international sales."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Smart And Handsome Creams increased Volume Market Share by 390 bps with a share of 74.0%",
+   "Navratna Cool Talc and Dermicool increased their volume market share by 140 bps",
+   "On a like-to-like basis, we grew by an impressive 73% and contributed approximately 26% of our domestic business.",
+   "And I must call out 7 Oils in One, which continued its remarkable run and nearly doubled its"
+  ],
+  "reasoning": "Volume share gains are reported across key niches (Navratna, BoroPlus antiseptic, Smart and Handsome), and like-for-like domestic volume growth of 26% in Q2 FY27 is well ahead of typical FMCG peers, though partly a low GST-disrupted base. Kesh King and male grooming lost ground in FY26, and some gains reflect industry-wide unorganised-to-organised shifts."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "The Board has also approved the first interim dividend of INR5 per share",
+   "we consciously reduced our receivables by over INR100 crores during the year",
+   "Profit after tax stood at INR144 crores, lower by 3%, and that is largely due to the normalization"
+  ],
+  "reasoning": "Capital is returned through buybacks (no dilution) and dividends, receivables were cut to clean up channel inventory, and the tax-rate normalisation is explained openly. The documents do not cover promoter pledging, related-party dealings or auditor remarks, and a string of acquisitions (Axiom, IncNut, TMC buyout) adds integration and goodwill risk, so confidence is low."
+ },
+ "summary": "Emami is an Indian FMCG maker of ayurvedic and niche personal and healthcare brands (Navratna, BoroPlus, Zandu, Kesh King, Smart and Handsome) with ~70% gross margins, plus a growing portfolio of acquired digital-first brands (The Man Company, Brillare, Axiom, IncNut). After a flat FY26 hurt by a weak summer and West Asia disruption, growth rebounded sharply in H1 FY27 (revenue +25%, Q2 domestic volume +26% like-for-like) helped by GST cuts, channel shifts and a low base. Management guides 18-20% growth for H2 FY27 and INR800-850cr from strategic brands, while input inflation, higher A&P spend and a rising tax rate are compressing margins and EPS growth.",
+ "red_flags": [
+  "Q2 FY27 gross margin fell 520bp and PAT declined 3% despite 36% revenue growth, as input costs and mix diluted margins and tax incentives phased out",
+  "FY26 revenue declined 1% and EBITDA 6%, showing heavy dependence on weather-sensitive summer and winter portfolios",
+  "Acquired strategic brands (TMC, Brillare, Axiom, IncNut) are loss-making or low-margin and Axiom required ~INR500cr; further acquisitions are planned",
+  "International business hit by West Asia conflict, with some OTC shipments to GCC still blocked",
+  "Part of the H1 FY27 growth comes from a low base distorted by GST 2.0 disruption a year earlier"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "Yes, almost all projects more than 100 crores we have got price escalation. Less than 100",
+   "suppliers are asking for increased costs. And we are negotiating very hard.",
+   "So, in this quarter, we had a bit of a pressure, and our margins went down to 19%.",
+   "EBITDA Margin (%) 38.34% 39.23% 34.53% 35.63% 33.34%"
+  ],
+  "reasoning": "A government-tender water EPC contractor has little true pricing power; margins have drifted down from ~39% to 33% over three years and fell to ~19% in Q4 FY26 when pipe (polymer) costs rose. Escalation clauses cover only contracts above Rs100cr, so smaller jobs absorb input inflation."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "During the year, our revenue from operations increased to Rs. 2,503.8 million",
+   "But I guess the order book was missed that margin.",
+   "Return on Capital Employed (%) 47.60% 16.40% 10.20%",
+   "Right now, we don't have exact numbers, sir. It may vary from position to position. But we will"
+  ],
+  "reasoning": "FY26 revenue grew 23% off a FY25 base that had declined, but the Rs1,000-1,200cr order-book target was missed, Q3-Q4 execution slowed, and margin guidance was cut on the call from ~30% to 25%. IPO cash went largely into inventory (inventory turnover 0.71x) and ROCE collapsed to ~10%; management answers to analysts on order-book drops and figures were vague."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "allocation for the Jal Jeevan Mission has increased by nearly 300 per cent in 2026-27 (BE)",
+   "our project mix is Jal Jivan Mission and Amrut 2 scheme and also under Swachh Bharat",
+   "And in the last six months, we couldn't get the new tenders floated.",
+   "the government will be aggressively doing the payment from the July end or August first week."
+  ],
+  "reasoning": "Water security spending (JJM, AMRUT 2.0, Swachh Bharat STPs, Atal Bhujal) is a large, durable structural driver. It is tempered by heavy dependence on Karnataka state budgets, where tendering stalled and payments slowed around the change of government."
+ },
+ "market_share_gain": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "orders worth `1,062.90 Million in December 2025",
+   "Approximately 80% to 85% of our active project portfolio remains concentrated in Karnataka",
+   "We saw many targets and one or two projects were shortlisted in Madhya Pradesh and Orissa.",
+   "Outstanding Order Book (` Million) 7,277.76 6,143.79 +18.46%"
+  ],
+  "reasoning": "Order book grew ~18% with a sizeable KUIDFC win, but it fell QoQ from ~Rs841cr to Rs728cr and the promised expansion into other states has not produced any orders yet. No share data versus peers; growth is broadly in line with the state capex cycle."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "JNS Infra Projects Private Limited, a related party pursuant",
+   "The Monitoring Agency reported no deviations from the disclosed objects.",
+   "I will just tell my audit people to give the exact figure and I will furnish the information to PR",
+   "Probably you are correct. Anyway, I will tell my people to furnish correct information to PR"
+  ],
+  "reasoning": "IPO proceeds used per stated objects with no deviation and the balance sheet is near debt-free, but shareholder approval is sought for related-party contracts with JNS Infra of up to Rs700mn a year (over a quarter of revenue). Management could not reconcile the QoQ order-book drop or revenue figures on the call, and inventory/other assets of ~Rs300cr tie up most of the IPO money."
+ },
+ "summary": "Denta Water and Infra Solutions is a Karnataka-focused water EPC contractor (groundwater recharge, lift irrigation, drinking water and STPs) that listed in January 2025 and reported FY26 revenue of Rs250cr (+23%) with a 33% EBITDA margin. The Rs728cr order book (~2.9x sales) and higher JJM/AMRUT allocations support management's 20-25% FY27 revenue growth target, but Q4 margins fell to ~19% and margin guidance was lowered to ~25%. The outlook depends on new state tenders, timely government payments and converting a large IPO-funded inventory build into revenue.",
+ "red_flags": [
+  "Q4 FY26 EBITDA margin fell to ~19% and FY27 margin guidance was cut on the call to ~25% from a 33%+ track record",
+  "Related-party contracts with JNS Infra Projects of up to Rs700mn proposed for FY27, large relative to Rs250cr revenue",
+  "IPO proceeds largely parked in inventory and other assets (~Rs295cr flagged by an analyst); inventory turnover 0.71x and ROCE down to ~10%",
+  "Order book fell from ~Rs841cr (Dec-25) to Rs728cr (Mar-26) and management could not explain the gap; Rs1,000-1,200cr order-book target missed",
+  "80-85% of projects concentrated in Karnataka government clients; payments and tendering stalled during political transition",
+  "Nov 2026 concall document was empty, so the latest quarter could not be assessed"
+ ]
+}

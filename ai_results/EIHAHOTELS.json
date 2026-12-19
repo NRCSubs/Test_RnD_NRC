@@ -1,0 +1,52 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "elevated fuel and energy prices may have an impact on operating costs.",
+   "increase in fuel prices may influence airline capacity, airfares and travel patterns,"
+  ],
+  "reasoning": "The documents provided are only directors' report boilerplate; they contain no data on room rates, occupancy or margins, so pricing power cannot be assessed beyond a neutral score."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "The Board recommends a Dividend of Rs. 3.5 (35%) per equity share for FY 2025-26",
+   "The management has undertaken appropriate risk mitigation measures, including prudent cost management"
+  ],
+  "reasoning": "No guidance, capex or performance figures are disclosed in the excerpts; a stable Rs3.5 dividend across two years is the only tangible signal. Neutral score with low confidence."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Operation Sindoor in Quarter 1 and continuing geopolitical tensions and conflict in the West Asia region in Quarter 4",
+   "could, in turn, affect inbound foreign tourism and corporate travel, particularly during the historic peak period of H2."
+  ],
+  "reasoning": "The only industry commentary is cautionary, pointing to geopolitical disruption and fuel-driven airfare risk to inbound and corporate travel in FY27. Structural Indian hotel demand drivers are not discussed in the documents."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "There has been no change in the nature of the Company’s business operations and affairs during FY 2025-26."
+  ],
+  "reasoning": "No share, RevPAR-versus-peer or new-property data is provided; neutral score."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "the Company recognised an incremental obligation of Rs. 32.82 Million towards increased employee benefit liabilities relating to past service.",
+   "the Company capitalized its reserves and allotted bonus shares in the ratio of 1:1 on 14th August 2024.",
+   "There are no material changes affecting the financial position of the Company after the closure of FY 2025-26"
+  ],
+  "reasoning": "Routine board rotations, a 1:1 bonus (no economic dilution) and a clearly explained Labour Code exceptional charge are the only governance-relevant items; no auditor remarks, pledging or related-party details are visible. Slightly above neutral with low confidence because the evidence is thin."
+ },
+ "summary": "EIH Associated Hotels, an Oberoi group hotel company, is represented here only by directors' report boilerplate, which covers dividends, board changes and a Labour Code exceptional charge of Rs32.8mn rather than operating performance. Management flags FY27 risks from West Asia conflict and higher fuel prices that could hit inbound foreign tourism and corporate travel in the peak H2 season. The documents carry too little business detail for a confident view of pricing, execution or market position.",
+ "red_flags": [
+  "Management warns that West Asia conflict and higher fuel prices may hurt inbound foreign tourism and corporate travel in the FY27 peak season",
+  "Documents provided are boilerplate directors' report text with no MD&A operating data or concall transcripts, so scores rest on very thin evidence"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "But as we are selling the goods as per the market price, there is no cost-plus or pass-on, pass-",
+   "the prices were being charged by us in par with the landed cost of imports",
+   "Our anti-dumping duty, which is there against China and Vietnam,",
+   "We have recently taken steps to raise the fuel surcharge to offset this."
+  ],
+  "reasoning": "Solar glass is priced at parity with landed imports, so realisations depend on anti-dumping duty protection and a domestic supply gap rather than brand; only a war-related fuel surcharge was passed on, and it was partly rolled back, while soda ash and imported dolomite increases had to be absorbed. EBITDA margins of ~30-34% are healthy but dipped to 30.4% in Q2 FY27, showing limited ability to pass through costs."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "a provision has been made for INR325.91 crores towards",
+   "Board has decided to increase the project cost by INR150 crores",
+   "Yes, we are on track to fire the furnaces in February and March respectively. There are 2",
+   "Sales on a standalone basis for 9 months in this financial year at INR1,097 crores, showing an increase of"
+  ],
+  "reasoning": "The domestic turnaround has been strong (9M FY26 sales +40%, EBITDA +235%), and the 60% expansion is fully funded and has stayed on its stated January-March 2027 commissioning schedule. Against this, the German acquisition (GMB/Geosphere) ended in insolvency with a ~Rs326cr write-off, the expansion budget rose by Rs150cr (about 15%), and Q2 FY27 output fell during furnace maintenance."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "high",
+  "quotes": [
+   "Currently, imports occupy about 70% share of the consumption of about 62 gigawatts, leaving",
+   "The module manufacturing capacity on the support by way of PLI, BCD, and ALMM-I has",
+   "Solar manufacturing continues to show strong growth on the",
+   "Present solar glass capacity in the country, 2,600 tons per day, that is to say 18 gigawatts."
+  ],
+  "reasoning": "Indian module and cell capacity is expanding rapidly under PLI, BCD and ALMM, with domestic solar glass supply of ~18GW against ~62GW of demand, and anti-dumping duties on Chinese and Vietnamese glass run until December 2029. The risk is that ~33GW of new domestic glass capacity, much of it captive, is due by March 2027, which could narrow the supply gap."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "the company does not foresee any challenges in selling the additional production",
+   "Now, since we are the largest player, we have been the first mover, we have",
+   "companies, majority of which is for captive consumption to be commissioned by March 2027,",
+   "additional customers whom we have not been able to supply so far because of the limited capacity"
+  ],
+  "reasoning": "Borosil is India's largest solar glass maker but has been capacity-constrained, with flat solar glass volumes; the 60% expansion should lift its share of domestic consumption from FY28. At the same time competitors and integrated module makers are adding ~33GW of mostly captive capacity, so its share of domestic supply could fall, and the documents give no share figures."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "There was a delay of 17 days in submission of the",
+   "₹1,00,300 each (inclusive of GST), which have since been",
+   "We did preferential issue of warrants",
+   "At the moment, in the foreseeable future there's no dilution."
+  ],
+  "reasoning": "The failed German subsidiaries led to a large write-off, a late filing of consolidated results and exchange penalties, and a later insolvency filing by the holding entity after a German bank demanded repayment of a capital subsidy. Equity was diluted through promoter preferential equity and warrants (some warrant deposits forfeited), but management says no further dilution is planned, and the documents show no pledging or adverse audit remarks."
+ },
+ "summary": "Borosil Renewables is India's largest solar glass manufacturer and benefits from anti-dumping duties and a large domestic supply gap as module and cell capacity grows under ALMM and PLI. Standalone revenue and EBITDA have recovered strongly (EBITDA margin ~30-34%), and a fully funded 60% capacity expansion (Rs1,100cr) is due to be commissioned in Q4 FY27, followed by rebuilds of the two older furnaces in H1 FY28. Key watchpoints are duty-dependent pricing, energy-cost pass-through, new domestic competition and how management deploys cash after its costly failed German venture.",
+ "red_flags": [
+  "Rs325.91cr provision and later write-off of the German subsidiaries GMB and Geosphere after both entered insolvency",
+  "17-day delay in filing consolidated results for June 2025, with BSE and NSE penalties",
+  "Expansion budget raised by Rs150cr to about Rs1,100cr (scope additions and the rupee's fall)",
+  "Pricing depends on anti-dumping duties and landed import prices; there is no contractual pass-through except an ad hoc fuel surcharge",
+  "Equity dilution through preferential equity and warrants; some warrant deposits forfeited",
+  "Furnaces 1 and 2 need 75-day rebuild shutdowns each, likely in H1 FY28"
+ ]
+}

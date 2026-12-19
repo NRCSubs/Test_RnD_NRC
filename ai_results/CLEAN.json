@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "With Chinese prices yet to move up, the pass-through to the customers was difficult.",
+   "these raw material prices ourselves to keep the market share in China or in other parts of the world.",
+   "I don't want to be the first one to raise and lose market share.",
+   "EBITDA and PAT margins are at 36% and 24%, translating into EBITDA of INR82 crores and PAT of INR55 crores."
+  ],
+  "reasoning": "Standalone EBITDA margins are still high (~36%) thanks to proprietary catalytic process cost leadership, but management openly says it cannot pass on 50-100% rises in phenol, acetone and methanol costs while Chinese producers hold prices. Raw material cost rose to 43% of sales from ~40%, and margins compressed. Its edge is low cost, not the power to set prices."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "So there has been a 2 month -- a 60-day delay, probably",
+   "Siddharth Sikchi: So the Performance Chemical 2, the deadline, I mean we are hoping really to start the",
+   "So we have kept this product on hold for the moment.",
+   "which was earlier INR320-odd crores. And Performance Chemical 2, the capex is under -- I"
+  ],
+  "reasoning": "The HALS subsidiary is turning around (revenue 2x YoY, PAT positive, H1 volumes at 67% of all of FY26), and total investment stands at ~Rs900cr. But the Performance Chemical 2 start has slipped repeatedly (March, then Q1, May-June, Q3 and now Jan-Feb FY27), PC1 revenue potential was cut from ~Rs320cr to ~Rs260cr, barbituric acid is on hold, and the DHDT process had to be reworked."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "Apparently, the commodity prices which we see in China are far lower than the prices which we are buying in India.",
+   "Key raw materials such as phenol, acetone and methanol were 50% to 100% higher year-on-year",
+   "And in the next quarter, we will be starting another intermediate, which we were currently buying from China"
+  ],
+  "reasoning": "There is some support from China+1 sourcing and import substitution in HALS and intermediates, but Chinese overcapacity in hydroquinone/MEHQ and a higher Indian feedstock cost than China are working against the industry. Specialty chemical demand is steady rather than strongly rising."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "On the HALS segment, on Y-o-Y basis, the HALS segment grew 2x in revenue during the",
+   "FY27, we achieved aggregated volumes of 67% of the total volumes achieved during entire",
+   "Further, as we speak, we continue to add new customers and increase the wallet",
+   "Export sales increased to 73% of the stand-alone"
+  ],
+  "reasoning": "As a new entrant in HALS, the company is clearly taking share, doubling revenue, winning new customers and raising wallet share, with advanced grades now 40% of the HALS mix. In the base business it is the world's largest producer in niches such as MEHQ/anisole but is defending share rather than gaining it, with flat standalone volumes year on year."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "the company has approved an interim dividend of INR2 per share. We are also very happy to",
+   "With this, the total investment in subsidiary company stands at",
+   "announce and welcome two new Board members, Mr. Raj Kamal and Mrs. Pallavi Gokhale as"
+  ],
+  "reasoning": "The documents show no audit qualifications, pledging, dilution or questionable related-party transactions; dividends are regular and independent directors are being replaced in an orderly way. The main item to watch is the large and growing capital put into the HALS subsidiary (~Rs900cr). Confidence is low because the excerpts say little on governance."
+ },
+ "summary": "Clean Science and Technology makes performance chemicals (MEHQ, BHA, anisole, guaiacol), pharma intermediates and FMCG chemicals using proprietary catalytic processes, and has invested ~Rs900cr in a subsidiary (CFCL) making HALS light stabilisers. HALS revenue doubled and CFCL turned PAT positive in Q2 FY27, lifting consolidated sales 23%, but standalone margins are under pressure because feedstock inflation cannot be passed on while Chinese producers hold prices. The outlook rests on ramping up HALS, including advanced grades, and launching the repeatedly delayed Performance Chemical 2 plant.",
+ "red_flags": [
+  "Performance Chemical 2 commissioning has slipped repeatedly, from March FY26 to January-February FY27",
+  "Cannot pass on 50-100% feedstock inflation; Chinese competitors set the price and Indian phenol costs more than Chinese",
+  "Barbituric acid project put on hold after plant changes because it is uncompetitive with China",
+  "Revenue potential of Performance Chemical 1 cut from ~Rs320cr to ~Rs260cr on lower prices",
+  "Heavy, ongoing capital infusion into the HALS subsidiary (~Rs900cr cumulative)",
+  "Management declined to give margin guidance"
+ ]
+}

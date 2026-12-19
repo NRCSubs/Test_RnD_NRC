@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Pricing is determined totally by customers nowadays. Customers today are",
+   "we have a premium for these products that we mentioned. There are chalu",
+   "Operating Profit Margin (%)  16.99% 18.73%",
+   "It is a challenge. Only thing I can say it is a challenge. And it is also true that the steel industry,"
+  ],
+  "reasoning": "Technology-led flow-control products command a premium and record campaign lives give negotiating leverage, but the chairman concedes consolidated steel buyers set prices, and operating margin fell from 18.7% to 17.0% in CY2025 as revenue rose 13% while PBT grew only ~2%, showing incomplete pass-through of alumina, magnesia and freight inflation."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "the initial investment outlook, which we had given of Rs.500 Crores, we have already surpassed",
+   "commissioned in November 2024. I mean it really started kicking in in May,",
+   "registering the growth of approx. 13 % compared to",
+   "the last financial year, and the profit before tax has increased"
+  ],
+  "reasoning": "Management delivered the announced capex programme (Rs650-700cr over three years, new Vizag plants for monolithics, mould flux and plastics, Kolkata isostatic expansion) self-funded with no debt, and revenue crossed Rs2,000cr with a ~22% 4-5 year CAGR. However, the new capacity has not yet produced earnings growth: CY2025 PAT was flat at Rs264cr on 13% higher revenue as depreciation rose and margins compressed, and the AlSi line took months to stabilise."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "high",
+  "quotes": [
+   "In contrast, India’s crude  steel production grew by 10.4% to 164.9 MT, highlighting the",
+   "31, with envisaged production of 255 MT of crude steel and",
+   "furnace, ultra mega blast furnaces. So, we are well positioned in both the",
+   "High dependence on steel industry cycles"
+  ],
+  "reasoning": "Refractory demand tracks Indian steel output, which is growing ~8-10% a year toward the National Steel Policy target of 300 MT capacity by 2030-31, with most new capacity in blast furnaces where Vesuvius is well placed, plus growth in aluminium, cement and glass. The business remains cyclical and exposed to steel-industry margin pressure from cheap imports."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "So, if you look at the last  4 to 5 years, if I look at the CAGR topline, it has been 22%. If you look at",
+   "the brick business, for example, where I went from zero percent market",
+   "and that is why even after 35 years of starting in India, we still command a",
+   "at a higher price than our competitors, and our market share remains above"
+  ],
+  "reasoning": "Revenue has compounded ~22% versus 8-9% steel industry growth, with new entries into furnace-lining bricks (zero to double-digit share), locally made mould flux and plastics, while holding ~50-55% share in flow control. Analysts flag RHI Magnesita and others making inroads, and in commoditised long-product segments the company goes 'in and out', so core share appears stable rather than rising."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Analyst: Sir, two questions. One on the management and the royalty fee side, which was raised in the last",
+   "couple of years from 1% to 3%. Is it not fees for a certain year or it tends to be every year and",
+   "is about 3.5% for us, versus they take about 0.8%, 0.9%. So, 2.5%-3% difference comes from",
+   "were reviewed during the year, and no reportable material"
+  ],
+  "reasoning": "Clean balance sheet, no dilution (only a 1:10 share split), internal controls reported effective with no material weaknesses, and a professional MNC board. The main concern is related-party leakage to parent Vesuvius plc: royalty/management fees were raised from about 1% to 3-3.5% of sales, well above a peer's ~0.9%, at the parent's discretion, and dividend payouts are modest."
+ },
+ "summary": "Vesuvius India, a subsidiary of UK-listed Vesuvius plc, is the market leader (about 50-55% share) in flow-control refractories for steel continuous casting and is expanding into advanced refractories, mould flux, plastics and furnace-lining bricks, mainly from a new Vizag complex. CY2025 revenue grew ~13% to Rs2,104cr but PAT was flat at Rs264cr as operating margin fell to 17.0% from 18.7% amid higher depreciation and raw-material costs. The outlook is tied to India's steel capacity build-out, where the company has ample brownfield headroom and plans further self-funded capex, but margin recovery depends on passing costs to consolidated steel buyers.",
+ "red_flags": [
+  "Royalty/management fees paid to parent raised from about 1% to 3-3.5% of sales, well above peers, at the parent's discretion",
+  "CY2025 PAT flat despite 13% revenue growth; operating margin down from 18.73% to 16.99%",
+  "Limited pricing power with consolidated steel customers while alumina, magnesia and freight costs rise",
+  "Competitive intensity rising in flow control from RHI Magnesita, Krosaki and others",
+  "Management declines to give capacity utilisation, margin guidance or capex split between Vesuvius India and Foseco India",
+  "Heavy dependence on the cyclical steel industry"
+ ]
+}

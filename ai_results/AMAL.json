@@ -1,0 +1,62 @@
+{
+ "pricing_power": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "The products manufactured by the Company are",
+   "commodities in nature whose prices and contribution",
+   "margins fluctuate significantly.",
+   "The price of the key raw material Sulphur, varies from month to month."
+  ],
+  "reasoning": "Sulphuric acid, oleum and SO2/SO3 are commodities sold within a 200 km radius, and management states plainly that prices and contribution margins swing significantly with sulphur costs. Local logistics give some regional moat, but there is no evidence of pricing power."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "` 4,888 lakh to ` 8,491 lakh. The world market for",
+   "from ` 3,133 lakh to ` 4,888 lakh. The world market",
+   "Speciality Chemicals has stabilised operations and has",
+   "The Company has obtained a credit rating from Care Ratings and is ‘A+’ (A plus) as on March 31, 2026."
+  ],
+  "reasoning": "Standalone revenue has grown from Rs31 crore to Rs85 crore over two years and the 300 TPD subsidiary plant has stabilised, with an A+ rating. The MD&A gives no guidance, profit figures or capex targets to test delivery against, and no investor presentations were made, so evidence is thin."
+ },
+ "tailwinds": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "tonnes per annum. Both markets are growing at about",
+   "3% per annum.",
+   "used in several industries, such as Dyestuffs, Fertilisers,"
+  ],
+  "reasoning": "Demand for sulphuric acid grows only about 3% a year in India and globally, tied to dyestuffs, fertilisers, pharma and textiles; no policy or structural tailwind is cited."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "The products are generally sold within a 200",
+   "Optimising the product mix remains a key growth",
+   "The annual consolidated turnover of the Company for the financial year ended on March 31, 2026, is ` 23,964 lakh."
+  ],
+  "reasoning": "Revenue growth (74% standalone in FY26) far outpaces the 3% market, but this likely reflects new subsidiary capacity ramp-up and sulphur/acid price movements rather than demonstrated share gains; no share, customer or volume data is given."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "the transactions value need modification and also the transactions for 2027-28 need approval.",
+   "Atul Ltd (Atul), a related party, may exceed the threshold and hence the transactions by the Company and ASC with",
+   "No bidding or any other process has been applied for",
+   "b ) Unqualified Financial Statements"
+  ],
+  "reasoning": "Part of the Atul group (MD is an Atul employee, with remuneration reimbursed to Atul), with unqualified accounts, an A+ rating and no regulatory strictures. But related-party dealings with Atul are large (about Rs91 crore in FY26, ~38% of consolidated turnover), approved limits were revised upward to Rs436 crore a year, there is no competitive bidding, and unsecured loans from the group are pre-approved."
+ },
+ "summary": "Amal is an Atul-group maker of sulphuric acid, oleum, SO2 and SO3 at Ankleshwar (140 TPD) plus a 300 TPD wholly owned subsidiary, Amal Speciality Chemicals, selling commodity chemicals within about 200 km. Standalone revenue rose from Rs49 crore to Rs85 crore in FY26 (consolidated turnover about Rs240 crore) as the subsidiary plant stabilised. The outlook is tied to a ~3% growing commodity market with volatile sulphur-driven margins and heavy dependence on parent Atul as customer, supplier and lender.",
+ "red_flags": [
+  "Material related-party transactions with parent Atul Ltd (about Rs91 crore in FY26, ~38% of consolidated turnover), with approved annual limits raised to about Rs436 crore and no bidding process",
+  "Pre-approved unsecured loans of up to Rs77 crore from Atul group for working capital and capex",
+  "Commodity products with significantly fluctuating prices and contribution margins; no commodity hedging",
+  "Very thin disclosure: MD&A gives no profitability data or guidance, and no investor presentations were made"
+ ]
+}

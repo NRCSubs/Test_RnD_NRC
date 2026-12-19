@@ -1,0 +1,55 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "The Company’s operations are prone to general risks associated with economic conditions, ",
+   "change in Government regulations, tax regimes, other statutes, financial risks and capital "
+  ],
+  "reasoning": "The documents are statutory board-report boilerplate with no discussion of brokerage yields, pricing or margins. A small regional stock broker in a commoditised, discount-broker-dominated market is unlikely to have pricing power, so a below-middle score with low confidence."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "The Company’s internal control systems are commensurate with the nature of its business, the ",
+   "Internal Audit for the financial year 2025-26 was conducted by M/s A P T & Co. LLP, Chartered "
+  ],
+  "reasoning": "No guidance, operating figures or capital-allocation discussion is provided, so execution cannot be assessed; middle score with low confidence."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Your Company has taken Brokers Indemnity Insurance Policy for Exchange(s) in order to cover ",
+   "based on market capitalization as on 31st December, 2025. Accordingly, the provisions of "
+  ],
+  "reasoning": "Broking benefits from rising retail participation in Indian equities but is exposed to market cycles and tightening SEBI F&O rules; the documents themselves give no industry analysis, so middle score."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "During the year under review, the Company was included in the list of Top 1,000 listed entities ",
+   "based on market capitalization as on 31st December, 2025. Accordingly, the provisions of "
+  ],
+  "reasoning": "Entry into the top-1,000 listed companies reflects market-cap growth, not evidence of client or share gains; there are no client, volume or share figures in the documents."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "The proposed Salary of not exceeding ₹10,00,000 (Rupees Ten Lakh only) per month to each ",
+   "of them exceeds the threshold prescribed under the Companies (Meetings of Board and its ",
+   "of the remuneration payable to Mr. Sarthak Doshi (“Chief Executive Officer”) and Mr. Nishit ",
+   "There were no materially significant related party transactions which fall under the scope of "
+  ],
+  "reasoning": "Standard disclosures state no material related-party transactions, but the FY26 report seeks shareholder approval for salaries of up to Rs10 lakh a month each for CEO and CFO-cum-COO who are related parties (the same surname as the promoter whole-time director), large relative to a small broker. Nothing on auditor remarks or pledging is given, so confidence is low."
+ },
+ "summary": "Indo Thai Securities is a small Indore-based stock broker and depository participant listed on NSE and BSE. The documents provided are only board-report statutory boilerplate (internal controls, listing fees, related-party policy, CSR, risk management) with no business, financial or outlook discussion. Its outlook depends on Indian capital-market activity and retail participation, which the documents do not quantify.",
+ "red_flags": [
+  "Proposed related-party remuneration of up to Rs10 lakh per month each for the CEO and CFO/COO, who appear to be promoter family members, requiring shareholder approval",
+  "Business heavily exposed to capital-market cycles and regulatory changes, with no disclosed mitigation beyond insurance",
+  "Annual report MD&A provides no operating or financial disclosure, limiting transparency"
+ ]
+}

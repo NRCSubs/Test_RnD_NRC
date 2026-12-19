@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "It did not come from pricing, and we would not want you to assume a pricing advantage that does not exist.",
+   "However, gross profit margin moderated to 26.6% compared with 30.9% in Q2 FY26.",
+   "As highlighted in our earlier calls, the majority of our orders carry price variation clauses, allowing us to pass on increase in raw material costs to customers.",
+   "In this industry, the higher the voltage class, the thinner the competition and the better the margin; that is the industry’s structure, not our cleverness."
+  ],
+  "reasoning": "Price-variation clauses on utility orders let Atlanta pass through copper, CRGO and oil costs, and FY26 EBITDA margin rose to ~18.7%. Management itself attributes the gain to mix and procurement rather than pricing. Q2 FY27 gross margin fell ~430bp when firm-price orders met a commodity spike, so the moat is contractual pass-through rather than real pricing power."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "wth over the previous year, ahead of the 40% trajectory we had set ourselves.",
+   "All of this debt has been repaid ahead of schedule, leaving a zero balance on all term loans as of March 31, 2026.",
+   "Manufacturing of our first 315 MVA transformer, 400 kV class, commenced on October 26th following delays in receiving certain critical components.",
+   "Consequently, finished orders worth approximately INR180 crores could not be delivered during the quarter."
+  ],
+  "reasoning": "FY26 beat the 40% growth guide (revenue +49%, EBITDA +78%), capacity rose ~3.8x in 18 months, Rs340cr of term debt was repaid early, and the CMD's letter is unusually candid about utilisation and working capital. Against that, the 400 kV prototype has slipped quarter after quarter, the 765 kV technology partnership fell through, and Q2 FY27 saw Rs180cr of deliveries deferred, inventory jump to Rs633cr, and inconsistent answers on the firm-price share of the order book."
+ },
+ "tailwinds": {
+  "score": 9,
+  "confidence": "high",
+  "quotes": [
+   "Of the `9.15 lakh crore transmission investment to 2032, approximately",
+   "Sustained investments in transmission and distribution networks, renewable energy integration, battery energy storage systems, data structure data centre infrastructure are driving the demand for higher capacity and technologically advanced transformers.",
+   "We are also witnessing encouraging traction from U.S. Customers with active inquiries of approximately 120 transformers aggregating to 9,300 MVA.",
+   "However, to stay on track, the national build-out must accelerate by over a third."
+  ],
+  "reasoning": "India's planned transmission capex to 2032, renewable evacuation, BESS and data centres, plus global transformer shortages pulling in US inquiries, give a strong multi-year demand runway, with the inquiry pipeline at ~Rs19,500cr. The main caveats are that policy execution must accelerate and that a lot of new 220-400 kV capacity is coming from competitors."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "As on 30th September 2026, our outstanding order book stood at INR3,196.97 crores compared with INR3,116.63 crores as of June 26th and approximately INT2,069 crores a year ago, representing 54.5% year-on-year growth.",
+   "We also added 12 new customers during the quarter, including our first US export customer, new state utilities and new renewable energy players.",
+   "why revenue from renewable energy applications rose from 6.14% in FY23 to 15.54% in FY26",
+   "So is this slowdown due to like slower tendering or delayed decisions on the customer end or some competitive pressure that we are facing because we see peers going aggressive in order booking such as TARIL."
+  ],
+  "reasoning": "The order book grew 54.5% YoY and revenue grew ~49%, ahead of the industry, with PGCIL 400 kV approval, new utility, renewable and US customers. But Q2 FY27 order intake fell ~55% QoQ while peers booked aggressively, and EHV share gains are still prospective until the 400/765 kV prototypes pass testing."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "We borrowed ₹340 crores as term debt to develop Unit- IV and fund the BATIPL acquisition.",
+   "Whatever capex we've lined up as of now are getting funded through internal accruals and we continue to maintain that momentum through internal accruals.",
+   "We are still exploring possibilities of engaging with partners without, getting into the risks of tying up with sanctioned entities.",
+   "Turning briefly to working capital, inventory increased to INR632.9 crores as of 30th September 2026, compared with INR364.1 crores as of 31st March '26."
+  ],
+  "reasoning": "IPO proceeds were used as stated, term debt is zero, capex is funded internally and disclosure is detailed. The documents do not cover the BATIPL seller or related-party status, auditor remarks or pledging, and the DRHP text is only a SEBI listing stub. The near-tie-up with a sanctioned technology partner and the sharp H1 inventory build warrant monitoring."
+ },
+ "summary": "Atlanta Electricals is a Gujarat-based power and inverter-duty transformer maker that historically worked up to 220 kV and has quadrupled capacity to ~63,000 MVA (Vadod Unit-IV and the acquired BATIPL/Atlanta Trafo plant) to enter 400 kV and 765 kV. FY26 revenue grew 49% to Rs1,852cr with EBITDA margin of ~18.6% and no term debt after the September 2025 IPO, and the order book is ~Rs3,200cr. The outlook is supported by India's transmission capex cycle and early US exports, but depends on qualifying 400/765 kV prototypes, filling under-used new plants and controlling working capital and commodity exposure.",
+ "red_flags": [
+  "Q2 FY27 gross margin fell to 26.6% from 30.9% because firm-price orders met a commodity spike; management gave inconsistent figures (10-12% vs 3-4%) for the firm-price share of the order book",
+  "Inventory rose from Rs364cr to Rs633cr in six months; Rs180cr of finished transformers were not delivered in Q2",
+  "400 kV prototype manufacturing slipped repeatedly and the 765 kV technology partnership collapsed on sanctions constraints",
+  "Q2 FY27 order intake fell ~55% QoQ to Rs421cr while peers booked aggressively",
+  "Large new capacity is running at low utilisation (Vadod ~30%, Jambusar/Ankhi ~7-8%), and depreciation has more than doubled",
+  "Management warns working capital will rise from 64 days into the 80s-90s as the order book scales"
+ ]
+}

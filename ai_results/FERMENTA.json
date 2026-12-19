@@ -1,0 +1,63 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "particular product is commoditized and most of the volumes come mainly from China and they ",
+   "close to 25% global market share on the human side while we have less than 5% on the animal ",
+   "also to ours. We are at a lower bracket than them, but we feel that we are at a higher ",
+   "Company chose to step back rather than chase "
+  ],
+  "reasoning": "Human-grade Vitamin D3 (the bulk of revenue) is a niche, regulated, backward-integrated product with stable pricing and a price point between China and the European leader, and EBITDA margin held at ~22-23% in FY26 after 26% in FY25. But animal-feed D3 is a commoditised, China-set price-taker market that drove losses in FY23-24, so pricing power is only moderate."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "₹481 crore and ₹100 crore proﬁt surge to ₹76 crore from a loss of ₹24 crore a year ago. ",
+   "than tripled to Rs 62 crore, providing ﬂexibility to fund ongoing investment and innovation. ",
+   "Ankita Jain: My second question is, you have been guiding that the animal feed price will increase, but the ",
+   "revaluation of the inventory resulting in a loss of 8.6 crores in Quarter 3 financial year 22. "
+  ],
+  "reasoning": "The FY25-26 turnaround is real: return to profit, ten consecutive positive quarters, net debt roughly halved and free cash flow tripled to Rs62cr in FY26. Against that, the 2021-22 calls show repeated hopes for an animal-feed price recovery that did not come, a loss-making German subsidiary venture, and FY25 profit was flattered by Rs45cr of one-off real-estate gains."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "The PLI scheme has revived Indian ",
+   "known offtake before it commissions. Calcifediol is ",
+   "VITADEE Green®: With the process patent now granted, we are scaling "
+  ],
+  "reasoning": "Clean-label/plant-source D3, food fortification programmes and PLI-driven revival of Indian penicillin manufacturing (lifting demand for its Penicillin G Acylase enzyme) are genuine drivers. The core D3 market is mature and its animal segment remains cyclical and China-dominated, so tailwinds are moderate."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Chemistry business more than doubled its revenue since FY23 to 15% of the total, ",
+   "determine the prices more than anything else. Our market share in animal feed is closer to 4% ",
+   "Revenue from operations 525 470 12%"
+  ],
+  "reasoning": "Revenue from operations grew 12% in FY26 and the green chemistry/enzymes business has doubled, but there is no recent share data and the only share figures (about 25% human D3, under 5% animal) are from 2022 calls. New products (plant-source D3, calcifediol) are still pre-scale."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "The legacy of this Company has been carried by the ",
+   "real-estate value-unlocking against Rs 2 crore in FY26. Two exceptional items were present: a Rs 9 ",
+   "Fermenta has never "
+  ],
+  "reasoning": "Disclosure is fairly candid (one-off real-estate gains and exceptional items separated out, no regulatory observations at plants), and the board has a majority of experienced independents. However the board carries several Datla family and long-tenured executives, profits in FY24-25 leaned on non-core real-estate sales, and the excerpts say nothing on pledging or related-party dealings."
+ },
+ "summary": "Fermenta Biotech is a Thane-based maker of Vitamin D3 (human and animal grades), enzymes/green chemistry, APIs and fortification premixes, with plants at Kullu, Dahej and Tirupati and subsidiaries in Germany and the US. After losses in FY23-24 driven by weak animal-feed D3 prices, it recovered to Rs76cr profit in FY25 (helped by Rs45cr real-estate gains) and grew revenue from operations 12% to Rs525cr in FY26 with ~22-23% EBITDA margin, lower net debt and much better free cash flow. The outlook rests on scaling plant-source VITADEE Green D3, calcifediol and the Dahej enzymes block for PLI-driven penicillin demand, while the animal D3 segment remains exposed to China-led price cycles.",
+ "red_flags": [
+  "Animal-feed Vitamin D3 is a commoditised market whose prices are set by Chinese supply, and it caused losses in FY23-24",
+  "FY25 profit included Rs45cr of one-off real-estate value-unlocking, flattering reported margins and returns",
+  "Earlier calls repeatedly expected an animal-feed price recovery that did not materialise; the German subsidiary venture produced inventory write-downs and losses",
+  "Inventories rose 23% in FY26 to Rs153cr as a 'deliberate build'",
+  "Minor inconsistencies in reported FY26 ratios (EBITDA margin cited as both 22.3% and 23.3%, ROE as 16.5% and 18.3%)",
+  "Promoter-family-heavy executive board"
+ ]
+}

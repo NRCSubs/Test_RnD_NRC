@@ -1,0 +1,63 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "Operating Proﬁt Ratio: 8.91% 8.85% ",
+   "Volatility steel prices may aﬀect margins. relationships and contractual price  ",
+   "challenge but, MEIL product quality and market reputation are also at par with International brands. We make all "
+  ],
+  "reasoning": "Operating margin has been stuck around 8.9% and net margin ~5-6%, typical of a project/panel integrator selling largely to shipyards and PSU buyers on tender, with commodity risk managed through contract clauses rather than pricing. No evidence of price increases or premium realisation."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   " 2024-25 52,400.00 70.058.40",
+   " 2023-24 60,100.00 53,372.69 3,780.96",
+   "Debt/Equity Ratio  0.08 0.34",
+   "company has taken timely steps for horizontal and vertical expansions into related business and technology segments "
+  ],
+  "reasoning": "Standalone revenue rose from Rs391cr (FY23) to Rs701cr (FY25) with PBT up to Rs54cr and debt/equity cut to 0.08, a solid record. But the order book fell from Rs601cr to Rs524cr, ROE slipped to 9.3%, no guidance-versus-delivery is shown, and the FY26 MD&A gives no company financials at all, so execution can only be partly judged."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "FY2020–21 to ₹1,03,548 crore in FY2025–26, representing more than a two fold increase. The rising share of ",
+   "content is also being encouraged. The vision of a 200 strong combat ﬂeet by 2027 is also a catalyzer. In wake of the ",
+   " Total 257",
+   "increasing by 48% year-on-year while new supply expanded by 70% year-on-year. The increase in capacity "
+  ],
+  "reasoning": "Naval indigenisation and a doubling of the Navy budget, a long pipeline of planned warships (257 vessels in planning) and shipbuilding policy support give durable demand, with data-centre and industrial electrification as secondary drivers. Much of the pipeline is still at AoN/RFP stage and defence ordering is lumpy."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "5. Achieved Business Parameters: The Y-o-Y growth parameters of MEIL are outlined as below. As can be observed ",
+   "the growth trends of MEIL are following/ exceeding the growth trends of the sector.",
+   "aggressive moves and postures of the new incomers in this business domain. The International players do pose a ",
+   "We have started receiving orders from the projects under IWT. "
+  ],
+  "reasoning": "Revenue grew ~31% in FY25 with both marine (+24%) and industrial (+38%) segments expanding, and the company claims to grow at or above the sector, but no share data is given and the claim is self-assessed. Entry into data centres and inland waterways is early."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   " Source: ﬁle:///C:/Users/abhishek/Downloads/Annual%20Report-2024-25-NICDC.pdf",
+   "ensure that internal control systems are operating eﬀectively",
+   "The return on networth for the ﬁnancial year 2024-25 is 9.34 % as compared to 10.08 % for the ﬁnancial year "
+  ],
+  "reasoning": "No adverse auditor, pledging or related-party issues appear in the excerpts and leverage is low. However, the FY26 MD&A is largely generic industry material with no company financials and even cites a local computer download path as a source, suggesting weak disclosure quality; documents say nothing on promoter actions, so confidence is low."
+ },
+ "summary": "Marine Electricals (India) is an electrical systems integrator and OEM supplying switchboards, IPMS, navigation/communication and automation to Indian Navy shipyards and commercial vessels, plus LV/MV panels and bus ducts to industrial and data-centre customers. Standalone revenue grew from Rs391cr in FY23 to Rs701cr in FY25 with operating margins around 9% and debt largely repaid. The outlook rests on India's naval shipbuilding and indigenisation pipeline and diversification into data centres, though the order book dipped in FY25 and margins remain thin.",
+ "red_flags": [
+  "Order book declined from Rs601cr (FY24) to Rs524cr (FY25) even as revenue grew, reducing visibility",
+  "Thin operating margins (~9%) and ROE of only 9.3% in FY25",
+  "FY26 MD&A contains almost no company-specific financial or order data, and cites a local file path as a source, indicating weak disclosure quality",
+  "Customer concentration in defence shipyards and Indian Navy programmes with lumpy, tender-driven ordering",
+  "Working capital and receivable collection flagged as a high-impact risk"
+ ]
+}
