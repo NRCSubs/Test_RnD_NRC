@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "However, a majority of AI spend is being repurposed from existing engagements such as",
+   "application development and testing, creating pressure on renewals and pricing.",
+   "See, the competitive intensity has continued to increase because of the market conditions, you",
+   "Yes, that is true. On the margin, the primary thing is decline in the gross margin, and that is"
+  ],
+  "reasoning": "Mid-tier IT services vendor facing AI-driven pressure on renewals and pricing and rising competition, including large peers entering the mid-market; gross margin fell ~300bp in Q1 FY27 on the mega-deal ramp. EBITDA has nonetheless been held in the mid-teens band through cost and utilisation levers rather than price."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Our annual profit after tax improved to $87.2 million, a year-over-year growth of",
+   "So I would say, yes, mid-teens is something which we have always maintained. We would like",
+   "the industry growth, compared to our guidance of moving up in a growth quarter from bottom",
+   "Order book supported by the large deal win increased to an all-time high level of"
+  ],
+  "reasoning": "Management has consistently delivered on its mid-teens EBITDA margin band, strong cash conversion, sub-10% attrition and rising PAT, and won a mega deal (~$403m quarterly booking). Revenue execution has lagged: FY26 constant-currency growth of only ~1.7%, below the industry and well short of its ambition to move to the top growth quadrant."
+ },
+ "tailwinds": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "Geopolitical uncertainty and sudden",
+   "policy shifts have become the new normal. The rules of business are evolving, and tighter",
+   "If they are letting go of 30,000 of their own people, imagine how many of the outsourced people",
+   "This is one of the largest opportunities our industry has seen and Zensar is well positioned to"
+  ],
+  "reasoning": "The IT services backdrop is weak: macro and geopolitical uncertainty, tighter immigration, client OpEx being diverted to AI capex, and AI-driven deflation in application development and testing. AI transformation creates new project demand, but it is so far cannibalising existing spend rather than lifting the industry."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "Our strategic large deal win further underscores the bold forward-leading capabilities and client",
+   "We increased our $10 million+ client count by 4 as compared to the last quarter.",
+   "But I would say Healthcare and Life Sciences, the primary issues have",
+   "been consolidation in 1 or 2 clients where we have been consolidated out."
+  ],
+  "reasoning": "A mega deal worth roughly a third of annual revenue, BFSI growth of 8% QoQ in Q1 FY27 and four more $10m+ clients point to wins. Against that, FY26 growth trailed the industry, the largest TMT client shrank, and Zensar was consolidated out of HLS clients, with declines in HLS, MCS and TMT."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "There\tare\tno\tsignificant\tand/or\tmaterial\torders\tpassed",
+   "The\tCompany\thas\tnot\taccepted\tany\tdeposits\tfrom\tpublic",
+   "The Board of Directors have approved a final dividend of INR 12.6 per share for financial year",
+   "Cash, including investments, stood at $317.5 million."
+  ],
+  "reasoning": "The annual-report excerpts are boilerplate directors'-report text with no adverse regulatory orders noted; the company is net-cash (~$318m), pays rising dividends and shows no dilution or pledging in the documents. Evidence on related-party dealings, auditor remarks and promoter actions is absent, so the score is cautious; the plan to buy a $150-200m revenue asset adds capital-allocation risk."
+ },
+ "summary": "Zensar Technologies is a mid-sized Indian IT services company (about $644m FY26 revenue) focused on BFSI, healthcare/life sciences, manufacturing/consumer and TMT clients, mainly in the US, UK and South Africa. FY26 growth was weak at ~3% in dollars (about 1.7% constant currency) but PAT rose 13.6%, margins held in the mid-teens and a mega deal took the order book to a record $402m. Near-term growth rests on ramping that deal and AI-led offerings, while non-BFSI verticals decline, AI deflation pressures pricing, and management looks at a large acquisition.",
+ "red_flags": [
+  "Revenue growth well below industry for successive years (FY26 ~1.7% constant currency) with declines in HLS, MCS and TMT",
+  "Client concentration: largest TMT client shrinking and consolidation out of HLS accounts",
+  "Gross margin fell ~300bp in Q1 FY27 on mega-deal transition; margins expected to stay subdued for 1-2 quarters",
+  "AI-driven deflation and repurposing of client budgets pressuring renewals and pricing",
+  "Management is evaluating sizeable acquisitions ($150-200m+ revenue), a step up in integration risk",
+  "Annual-report documents provided are boilerplate, so governance evidence is thin"
+ ]
+}

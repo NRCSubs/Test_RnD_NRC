@@ -1,0 +1,59 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Revenue from operations for the fiscal year has increased by 20% to Rs. 26,195.55 lacs",
+   "decreased by 16.5% to Rs.1,886 lacs as compared to Rs.2,197 lacs in the previous year."
+  ],
+  "reasoning": "Net margin of roughly 9% in FY26 after a fall in FY25 profit on near-flat revenue suggests limited ability to hold margins through cycles; as a contract electronics/engineering supplier to OEMs and its US associate, pricing power is likely modest. No direct pricing discussion."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Increased by 21% to Rs. 2,298.89 lacs as compared to Rs. 1,892.02 lacs in the previous",
+   "Revenue from operations for the fiscal year has increased by 3.50% to Rs.21838 lacs as"
+  ],
+  "reasoning": "FY26 revenue +20% and profit +21% recovered from a weak FY25 (revenue +3.5%, profit -16.5%), and CSR spend was fully met in FY26 after under-spending in FY25. No explicit guidance or capacity milestones are given to judge delivery, and MD&A is largely generic narrative."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Production-Linked Incentive (PLI) Scheme for the automobile and auto components sector, with a budget",
+   "Modern vehicles contain significantly higher electronic content that previous generations. Growth areas",
+   "electronics manufacturing services industry is growing at a rapid rate."
+  ],
+  "reasoning": "Rising vehicle electronics content, EV adoption, auto PLI/ECMS-type incentives, China+1 EMS outsourcing and V2X/ITS smart-city programmes are real structural drivers for an automotive electronics design and manufacturing company. Much of the text is promotional and generic, so not higher."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "our company is Platinum member of ITS India Forum",
+   "Our  company  continues  to  invest  in  its  manufacturing  business  unit  to  support  capacity  expansion  in"
+  ],
+  "reasoning": "No share data, named client wins or segment growth figures; V2X pilots, an industry award and battery-swapping/gateway development work are early-stage. FY26 20% growth is decent but cannot be benchmarked against peers from these documents."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "RRG Properties LLP, Mr Raju S Dandu",
+   "Danlaw Inc (DI), Associate Company",
+   "Electronic hardware sales, IT/ITES Services with DI",
+   "There  are  no  qualifications,  reservations  or  adverse  remarks  made  by  M/s.  CSVR  &"
+  ],
+  "reasoning": "Clean statutory and secretarial audit remarks and no equity dilution, but a web of related-party dealings: office leases from LLPs linked to Chairman Raju S Dandu, hardware and IT services sold to associate Danlaw Inc (US), and services/hardware trades with associates Darby, Akteena and Cohda. Customer and pricing dependence on the promoter-linked Danlaw Inc cannot be quantified from the documents; no dividend despite rising profits."
+ },
+ "summary": "Danlaw Technologies India is a Hyderabad-based automotive electronics design and contract manufacturing company (Goa plant) serving OEMs, Tier-1s and its US associate Danlaw Inc, with focus areas in telematics, V2X/connected vehicles, EV battery-swapping electronics and vehicle gateways. FY26 revenue rose 20% to about Rs262cr and net profit 21% to about Rs23cr after a flat FY25, and management cites PLI, EV adoption, rising electronics content and China+1 EMS outsourcing as drivers. The MD&A is largely generic narrative with no guidance or customer data, and significant related-party flows with promoter-linked entities limit confidence. Note: the source PDF text was font-encoded and quotes here are from a decoded rendering, so a few characters (dropped capitals such as 'B'/'D'/'C') may differ.",
+ "red_flags": [
+  "Material related-party transactions with promoter-linked associate Danlaw Inc (hardware and IT/ITES sales), associates Darby, Akteena and Cohda, and office leases from LLPs connected to Chairman Raju S Dandu",
+  "No dividend declared despite ~Rs23cr profit, citing working capital and capex needs",
+  "FY25 profit fell 16.5% on 3.5% revenue growth, showing earnings volatility",
+  "Prior-year profit reported as Rs1,886 lacs in FY25 report vs Rs1,892.02 lacs as comparative in FY26 report (minor restatement)",
+  "MD&A is promotional and generic, repeated largely verbatim year to year with no quantified guidance",
+  "Source annual report text is font-encoded; quotes taken from decoded text"
+ ]
+}

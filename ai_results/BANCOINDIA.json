@@ -1,0 +1,47 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Disclosure Requirements) Regulations, 2015 (“LODR”) forms part of this report as per Annexure “A”."
+  ],
+  "reasoning": "The supplied text is only the Board's report cross-reference to an MD&A annexure that was not captured; no pricing or margin evidence. Neutral default."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "The Board of Directors expressed their satisfaction with the evaluation process."
+  ],
+  "reasoning": "No guidance, capacity or results discussion in the documents; only boilerplate board-evaluation language. Neutral default."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Disclosure Requirements) Regulations, 2015 (“LODR”) forms part of this report as per Annexure “A”."
+  ],
+  "reasoning": "No industry discussion (radiators, cooling systems, gaskets for auto and off-highway OEMs) is present in the text provided. Neutral default."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "The Business Responsibility and Sustainability Report as required under LODR forms part of this Annual Report."
+  ],
+  "reasoning": "No customer, share or segment growth data in the documents. Neutral default."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Your directors are of the opinion that Independent Directors of the Company are of high integrity, suitable expertise",
+   "The tenure of Independent Directors is in compliance of provisions of Section 149(10)."
+  ],
+  "reasoning": "Only standard directors' responsibility and independence statements; nothing on related-party transactions, auditor remarks, pledging or dilution. Neutral default with low confidence."
+ },
+ "summary": "Banco Products (India) is an established manufacturer of engine cooling systems and sealing products for automotive and industrial customers. The supplied FY2025 and FY2026 texts are only the standard Board's report sections (directors' responsibility statement, CSR and board evaluation) that point to an MD&A annexure not included, so they say nothing about performance or outlook. All scores are neutral defaults with low confidence pending real MD&A or concall material.",
+ "red_flags": [
+  "Supplied documents are boilerplate only; no evidence available to assess business quality or governance"
+ ]
+}

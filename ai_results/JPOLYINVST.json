@@ -1,0 +1,58 @@
+{
+ "pricing_power": {
+  "score": 3,
+  "confidence": "low",
+  "quotes": [
+   "Company holds investment mainly in Group companies. The performance of the",
+   "The Company’s revenue also primarily depends on the movements in the value of the investee companies.",
+   "The Company depends on the capital appreciation from the investment."
+  ],
+  "reasoning": "This is a group core investment company with no operating business or products, so pricing power does not apply; its income depends entirely on investee valuations and dividends. Scored low with low confidence."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "to significant fair value gains recognised on equity share investments during the year, resulting in higher profitability",
+   "Your directors had not recommended any dividend",
+   "two employees to look after the business and administration of the Company. Board of Directors of the Company is"
+  ],
+  "reasoning": "FY26 profit of Rs885cr came almost entirely from fair-value gains on group power investments, not from management actions, and no dividend was paid despite this. There is no guidance or strategy to judge, and the MD&A is generic boilerplate (claims of 'superior performance year after year' with two employees)."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "As the Company holds major investment in Power Sector, any unfavourable policy of the Government in",
+   "power Sector may detrimental to the Company."
+  ],
+  "reasoning": "Value depends on group thermal-power investments (Jindal India Power), which benefit from strong Indian power demand but carry policy and fuel risk; the documents give no industry discussion, so a middle score with low confidence."
+ },
+ "market_share_gain": {
+  "score": 3,
+  "confidence": "low",
+  "quotes": [
+   "Investments outside the group can only be made in specified short term securities like money market instrument",
+   "During the year under review, there was no change"
+  ],
+  "reasoning": "As a holding company restricted to group investments, there is no market or share to gain; nothing in the documents indicates competitive gains."
+ },
+ "governance": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "However, the Company received a Show Cause Notice",
+   "Exchange Board of India (SEBI) in relation to certain",
+   "transactions and matters pertaining to disclosures",
+   "resulted in dilution in the percentage of equity"
+  ],
+  "reasoning": "SEBI issued a show cause notice in April 2026 over past transactions relating to disclosures and corporate governance, and the company's stake in its associate JIPL was diluted from 49.93% to 21.12% through conversion of OCPS, with value now shifted through a group scheme of arrangement. Auditor and secretarial reports are clean and there is no equity dilution at the company, but the structure (two-employee holding company, only two independents on a six-member board, company secretary turnover, no dividend) favours the promoter group over minorities."
+ },
+ "summary": "Jindal Poly Investment and Finance is an unregistered core investment company of the BC Jindal group whose value rests mainly on holdings in group power companies (Jindal India Powertech and, after a scheme of arrangement, Jindal India Power). FY26 standalone profit jumped to about Rs885cr from Rs56cr purely on fair-value gains on equity investments, with no operating business and no dividend. The outlook depends on the valuation of group thermal-power assets and the outcome of a pending SEBI show cause notice on disclosures and governance.",
+ "red_flags": [
+  "SEBI show cause notice dated April 27, 2026 on certain past transactions relating to disclosures and corporate governance",
+  "Stake in associate JIPL diluted from 49.93% to 21.12% through conversion of OCPS held by others, and holdings restructured via a group scheme of arrangement",
+  "FY26 profit is almost entirely unrealised fair-value gains on group investments; no dividend despite Rs885cr profit",
+  "Holding company run by two employees with investments concentrated in group power companies; frequent board and company secretary changes"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "the growth in revenue. So that is some kind of an indication of the lack of pricing ",
+   "pressure, so to speak. And even then, our proﬁt increases. So there is no such pricing ",
+   "ﬁnancial snapshot here, we have grown 28% YOY on the total revenue from 129 to 165. ",
+   "On EBITDA side, we have grown 14% and on PAT side, we have grown 16%. On the USD "
+  ],
+  "reasoning": "Revenue is growing faster than headcount (net additions of 3-4% a quarter against ~30% revenue growth) and EBITDA margin is held near the stated 24% target, which suggests no pricing pressure. But Q2 FY27 EBITDA grew only 14% on 28% revenue growth, and as a small IT services vendor its ability to raise rates is unproven; the evidence is mostly management assertion."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "And one important factor is seven quarters of sequential operating revenue growth of 6 ",
+   "percent, over 6 percent quarter on quarter for last seven quarters. So that tells us that ",
+   "Mihir, unfortunately, we do not give any guidance. But as I said, if you look at the last ",
+   "Our target is always about 24 percent of EBITDA. "
+  ],
+  "reasoning": "Seven straight quarters of 6%+ sequential growth, H1 FY27 revenue +30% (ex-ERC) and margins delivered at the stated 24% EBITDA / 14-15% PAT targets indicate good execution; capital has been returned via two buybacks and dividends. The company gives no revenue guidance, so there is no guidance-versus-delivery record, and the non-core Indore IT park land purchase is a capital-allocation question."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "have been investing heavily in the AI capabilities and the biggest news of this quarter ",
+   "in my mind is that we have got a Claude Select Services partner status from Anthropic ",
+   "This year, we have generated 43% of our revenue through AI augmented software "
+  ],
+  "reasoning": "Enterprise adoption of AI-led engineering, agentic deployments and Salesforce/ServiceNow work supports demand, and InfoBeans has positioned early (43% of revenue AI-led). The broader IT services industry faces AI-driven deflation of traditional development work and US macro/policy uncertainty, so the tailwind is real but not durable for everyone."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "So I'm pretty happy with the growth here on the USD terms, we have grown 27% ",
+   "the top 10 gives us 57%. We onboarded 24 clients at this year. ",
+   "taken. We deﬁnitely want to not have more than 25% from one single client. So I think we're still ",
+   "rather than a worry in my mind.  "
+  ],
+  "reasoning": "USD revenue growth of 22-27% is well ahead of Indian IT services peers, with 24 new clients in the year, Europe rising to about 40% of revenue and the company now among the top five global vendors at a large German client. Much of the gain is concentrated in one client contributing close to 20% of revenue."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "There is a public statement that we made in October where we said we will dilute up to ",
+   "3% or we will pledge up to 3%. So either of that can happen over a period of time. We ",
+   "public charitable trust from the promoter's side. So what was the rationale behind ",
+   "are talking from for the last twelve years and we've been paying rent to the "
+  ],
+  "reasoning": "Founder-run with two buybacks, a 3:1 bonus and only small ESOP dilution, and no auditor issues surfaced in the excerpts. Watch points: promoters have said they may sell or pledge up to 3% and have sold about 0.5%, promoters gifted shares to a charitable trust, the company bought land for a campus larger than it needs, and one client is close to 20% of revenue."
+ },
+ "summary": "InfoBeans Technologies is an Indore-based IT services company providing AI-led software engineering, Salesforce and ServiceNow services to about 50 large enterprise clients across the US (49%), Europe (40%) and the UAE. It has delivered seven consecutive quarters of 6%+ sequential growth, with Q2 FY27 revenue up 28% year on year (22% in USD) at a steady 24% EBITDA margin, helped by a fast-growing German client and early positioning in AI-enabled delivery. The outlook depends on sustaining growth at a few large clients and converting AI partnerships into revenue, with no formal guidance given.",
+ "red_flags": [
+  "Client concentration: one client contributes close to 20% of revenue and the top 10 contribute 57-70%",
+  "Promoters have stated they may sell or pledge up to 3% of the company and have sold about 0.5%; promoter shares were also gifted to a charitable trust",
+  "Acquisition of land for an Indore campus of which only 30-40% is needed, with the rest to be leased out (non-core capital use)",
+  "EBITDA growth (14%) lagging revenue growth (28%) in Q2 FY27 as AI and sales investments are made",
+  "No revenue guidance, limiting accountability"
+ ]
+}

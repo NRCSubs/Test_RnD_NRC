@@ -1,0 +1,56 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "A detailed section of the Management Discussion and",
+   "Analysis for the period under review as required"
+  ],
+  "reasoning": "The supplied MD&A text is only the Board's report cross-reference to a separate MD&A statement that was not captured, so there is no evidence on realisations, margins or acid cost pass-through. Neutral score by default."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "sourcing adequate supplies of acid, expansion",
+   "projects in India as well his continued efforts in",
+   "exploring greenfield overseas Aluminium Fluoride"
+  ],
+  "reasoning": "The only operating references are the board's justification for MD pay, citing acid sourcing, Indian expansion projects and overseas greenfield exploration; no guidance, capacity timelines or results are given to test delivery."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "exploring greenfield overseas Aluminium Fluoride",
+   "A detailed section of the Management Discussion and"
+  ],
+  "reasoning": "Documents contain no industry discussion of aluminium smelter demand or fluorochemical supply; score left neutral."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "is given as a",
+   "separate statement forming part of the Annual Report."
+  ],
+  "reasoning": "No share, customer or volume data in the documents; neutral score."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "subject to a maximum limit of `3,00,00,000 per annum",
+   "(ii) Commission not exceeding 3.5% on the net",
+   "(ii) Commission not exceeding 1% on the net profits",
+   "Sri Aditya Akkineni (DIN: 01629979) was appointed"
+  ],
+  "reasoning": "Promoter-family dominated management (Venkat Akkineni as MD, Aditya Akkineni as WTD/CEO, Jyothsana Akkineni as Executive Director) with profit-linked commissions of 3.5% and 1% of net profit and pay caps of Rs3cr and Rs2cr; the CEO's pay was raised within a year of appointment. Three independent directors and no visible adverse remarks, but no auditor, pledge or related-party detail is available."
+ },
+ "summary": "Alufluoride is a small Indian maker of aluminium fluoride, a consumable for aluminium smelters, run by the Akkineni promoter family, which is pursuing domestic expansion and exploring overseas greenfield aluminium fluoride projects. The documents provided are only the Board's report around a cross-reference to a separately printed MD&A, so there is no usable discussion of volumes, prices, margins or industry conditions. All scores are neutral defaults with low confidence and should be revisited once the actual MD&A or concall transcripts are available.",
+ "red_flags": [
+  "Promoter family holds the MD, Whole-Time Director/CEO and an Executive Director seat, with profit-linked commissions (3.5% for the MD, 1% for the CEO) and remuneration caps of Rs3cr and Rs2cr a year",
+  "CEO's remuneration raised within about a year of his March 2025 appointment",
+  "Supplied documents contain no actual MD&A content, so business quality cannot be assessed from them"
+ ]
+}

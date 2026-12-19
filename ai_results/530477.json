@@ -1,0 +1,57 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "The salary of CFO of the company is 0.09% of the turnover of the company and 0.33% of the Net Profit of",
+   "The salary of the Company Secretary of the company is 0.01% of the turnover of the company for and 0.04%"
+  ],
+  "reasoning": "The remuneration disclosures imply net profit of roughly 25-27% of turnover, a high margin for a small pharma maker that hints at niche positioning; but there is no discussion of prices, products or input costs, so confidence is low."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Your Directors would like to express a profound sense of appreciation for the commitment shown by the",
+   "No significant and material events have occurred during the year."
+  ],
+  "reasoning": "The MD&A itself is in an annexure that was not captured; the Board's report gives no guidance, capex or delivery record. Cash is parked in liquid and debt funds rather than visibly redeployed. Neutral."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "As the Company is engaged into Manufacturing of Pharmaceutical products, Other specific laws applicable",
+   "CPHI Overseas 63.66"
+  ],
+  "reasoning": "Documents only establish that it is a pharmaceutical manufacturer exporting and attending CPHI; no industry or policy tailwind discussion. Neutral."
+ },
+ "market_share_gain": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "FOB Value of Exports During the Year 2025-26 3440.25",
+   "FOB Value of Exports During the Year 2024-25 3464.60"
+  ],
+  "reasoning": "The only growth datapoint, export FOB value, was flat to slightly down (Rs34.40cr vs Rs34.65cr); no evidence of share gains."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "The company has made delay of in",
+   "Bombay Stock Exchange has imposed a fine on the company regarding Non-submission/late submis-",
+   "MR. ANKUR D PATEL WHOLE TIME DIRECTOR 30.02%",
+   "with unmodified audit opinion."
+  ],
+  "reasoning": "Unmodified audit opinion, no convertibles or dilution, and small related-party sales; but the secretarial auditor flags a delayed IEPF-2 filing and statutory auditor details not updated on BSE, a BSE fine over late RPT XBRL (2022) is still pending waiver, several Patel family members are on the payroll as related parties, and whole-time director pay rose 20-30% versus 15.6% for staff."
+ },
+ "summary": "Vikram Thermo (India) is a small Ahmedabad-based pharmaceutical manufacturer run by the Patel promoter family, with about Rs34cr of exports and surplus cash placed in liquid and debt mutual funds. The supplied documents are the Board's report, secretarial audit and corporate governance sections rather than the MD&A itself, so they reveal little about products, pricing or growth beyond flat exports and an implied net margin around a quarter of sales. Scores are cautious with low confidence; governance shows minor compliance lapses and family-heavy management rather than serious red flags.",
+ "red_flags": [
+  "Secretarial audit notes a delayed IEPF-2 filing and statutory auditor details not updated on BSE",
+  "BSE fine for late XBRL filing of related-party transactions (Sept 2022 quarter) still pending waiver",
+  "Multiple promoter relatives employed as related parties (administration, marketing, F&D heads); whole-time director pay rose 20-30% vs 15.6% for other employees",
+  "Remuneration policy copy benchmarks executive pay against 'software companies' despite being a pharma maker, suggesting boilerplate governance documents",
+  "Exports flat year on year (Rs3440 lakh vs Rs3465 lakh)"
+ ]
+}
