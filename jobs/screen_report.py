@@ -17,6 +17,7 @@ def main() -> None:
     if "is_sme" in frame:
         sme = frame["is_sme"].fillna(0) > 0
         print(f"SCREEN SME universe: {int(sme.sum())}, with Kite listing: {int((sme & frame['kite_token'].notna()).sum())}")
+        print("SCREEN SME sample:", frame[sme][["name", "nse_symbol", "mcap_cr"]].reset_index().head(12).to_dict("records"))
         for r in cleanup.REJECT_RULES:
             print(f"SCREEN SME reject {r['id']}: {int((reasons[r['id']] & sme).sum())}")
     others = reasons.drop(columns=["illiquid"]).any(axis=1)
