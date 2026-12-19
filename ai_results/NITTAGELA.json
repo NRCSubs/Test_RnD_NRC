@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "the prices dropped by 4%, due to drop in market prices",
+   "resultant excess supply of gelatin has profoundly affected ",
+   "in several cases, the tariffs were passed ",
+   "Customers were willing to pay higher "
+  ],
+  "reasoning": "Gelatin is in a buyer's market because of cheap hide-based supply from Turkey, Brazil and China. Prices fell 4% in FY25 and the company gave up low-end Chinese customers rather than match prices. Offsetting this, capsule-grade quality is a differentiator, some US tariffs were passed on, collagen customers accepted tariffs, and operating margin rose from 14.3% to 15.1% in FY26."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "pre-tax profit of ` 145.60 Crores for the current year as ",
+   "against pre-tax profit of ` 109.68 Crores for the previous ",
+   "Collagen peptide exports recorded a year-on-year doubling ",
+   "in sales, aided by capacity additions implemented during "
+  ],
+  "reasoning": "FY26 PBT grew 33% to Rs145.6cr despite US tariffs, collagen capacity additions doubled export sales, debt was largely repaid and a planned rights issue was dropped. The documents do not lay out guidance that could be checked against delivery, and the announced 1,500 MT hide-gelatin expansion has no reported completion status, so this is not scored higher."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "The Indian capsule industry is experiencing rapid growth, ",
+   "Collagen peptide exports increased by 90% in terms of ",
+   "• A major recent demand spike will come from GLP ",
+   "competition of gelatin supplies from China on account "
+  ],
+  "reasoning": "Growth in nutraceuticals, softgels, India's pharma exports and collagen peptides (protein shortages, GLP-1 users) is a real structural driver. This is partly offset by global oversupply of hide gelatin, substitution by HPMC and pullulan, and US tariffs on a market that is about 30% of sales."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "enabling the Company to increase its market share in ",
+   "which has resulted in a decline in market share in this ",
+   "these areas and operate gelatin capacities at full utilization. ",
+   "over 95% of its production capacity to the capsule industry. "
+  ],
+  "reasoning": "The company reports gaining share in regulated and brand-conscious capsule segments, running gelatin capacity at full utilisation, and doubling collagen exports, but it ceded the price-sensitive Chinese segment and gives no share figures. In FY25 it lost some softgel business to cheaper imports in the last quarter."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   " 1. Details of contracts or arrangements or transactions not at arm’s length basis.",
+   "Board-Nagpur has levied a penalty of Rs. 50,000 ",
+   "by the Maharashtra Pollution Control Board (MPCB) to stop ",
+   "• A new Chief Financial Officer (CFO) was appointed with "
+  ],
+  "reasoning": "Related-party sales and purchases with Nitta Gelatin Japan group entities are declared at arm's length with no non-arm's-length deals, the chairman is a serving IAS officer, debt has been repaid and the planned rights issue was withdrawn, so there is no dilution. Negatives are significant related-party flows to the Japanese promoter group, the closure of subsidiary Bamni Proteins' plant after a pollution-board order, a small water-board penalty and a CFO change."
+ },
+ "summary": "Nitta Gelatin India makes capsule-grade bone gelatin, collagen peptides, ossein and DCP, with Nitta Gelatin Japan as a substantial shareholder. FY26 PBT rose 33% to Rs145.6cr as domestic capsule demand offset US-tariff-hit gelatin exports and collagen peptide exports doubled after capacity additions, leaving the balance sheet nearly debt-free. The outlook rests on nutraceutical and collagen growth, set against a global glut of cheap hide gelatin, HPMC substitution and US tariff uncertainty.",
+ "red_flags": [
+  "US is about 30% of overall sales and roughly 70% of gelatin exports, exposed to reciprocal tariffs",
+  "Global oversupply of cheap hide-based gelatin from Turkey, Brazil and China is pressuring bone gelatin prices",
+  "Subsidiary Bamni Proteins' plant was ordered shut by the Maharashtra Pollution Control Board in 2024 and closed",
+  "Large related-party sales and purchases with the Nitta Gelatin Japan group (values not given in the excerpt)",
+  "Debt-equity at 31 March 2025 is shown as 0.01 in the FY25 report but 0.12 in the FY26 report, an unexplained inconsistency"
+ ]
+}

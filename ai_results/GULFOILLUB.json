@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "litre, which we have been able to protect our per litre margins, which means",
+   "increases were taken on a timely basis. And the result is that we have delivered",
+   "increases so far.",
+   "The margins for the quarter are 11.8%, which is very close to our guided band."
+  ],
+  "reasoning": "Through a sharp base-oil and additive cost spike in 2026 the company took three B2C price increases and used OEM price-variation clauses, protecting (even raising) per-litre margins while volumes grew 16-17%. Percentage EBITDA margin slipped to 11.8%, below the 12-14% band, and the B2B and OEM channels need negotiation, so pricing power is good but not dominant."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "also full-year basis, we have grown 11%. So overall, our guidance remains the same that we will",
+   "Overall, our core lubricant volume was 47,000 KL versus last year 40,500 KL,",
+   "is progressing well, but we see that there can be some 1, 2 months of delay",
+   "has sanctioned recently. So now the total capex for expansion is around INR"
+  ],
+  "reasoning": "Management has repeatedly delivered on its '2-3x market' volume guidance (11% in FY26, ~17% in H1 FY27) and largely held the 12-14% margin band through a severe input shock. Offsets: FY26 PAT fell 3%, the Silvassa expansion is slipping by 1-2 months with a ~10% capex overrun, and Rs1,200cr of cash has sat idle awaiting M&A while EV targets (Rs300-400cr in 3-4 years) remain unproven."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "the supply issue. We expect H2 to have the normal 3%, 4% growth which",
+   "is to now grow AdBlue volumes near double digit, because AdBlue is only",
+   "be last 5 years. It will be now calibrated in line with the market, market growth,",
+   "Our market share in PCMO, passenger car is less than 5%. So that is where"
+  ],
+  "reasoning": "The Indian lubricant market grows only 3-4% a year and faces long-run EV substitution; AdBlue growth is normalising to vehicle-population growth. Industrial/infrastructure demand, premiumisation and EV charging (Tirex) are modest offsets."
+ },
+ "market_share_gain": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "Clearly, 3x to 4x of the industry growth we have been able to deliver in H1.",
+   "I think we are 7% to 8% total market share. So, if we are growing 2x to 3x the",
+   "that came in, nearly 1/3 of the incremental growth is from new customers. So",
+   "previous year. And we've seen a 16% growth in terms of our number of outlets."
+  ],
+  "reasoning": "Volume growth has consistently run at 2-4x the industry for years (11% in FY26, 16-17% in recent quarters), with new B2B customers, outlet expansion of 16% and OEM workshop gains, implying steady share gains from a 7-8% base. Share figures are management estimates, and part of H1 FY27 growth came from competitors' supply problems."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "year, I think we had around close to 65%, 70% dividend payouts. And",
+   "in Q1 FY27 and INR 88 crore in Q2 FY27 compared with relatively insignificant",
+   "Devang Patel: My question was on the EBITDA to CFO conversion which has been low for",
+   "segment also leads to higher royalty payment to OEMs. "
+  ],
+  "reasoning": "Hinduja-group company with high and rising dividend payouts, no dilution and no adverse auditor remarks visible in the documents. Watch points: weak EBITDA-to-cash conversion and large inventory build attributed to inflation and tactical buying, related-group/brand arrangements not detailed in the excerpts, and a large cash pile earmarked for unspecified M&A including loss-making EV adjacencies."
+ },
+ "summary": "Gulf Oil Lubricants India is a Hinduja-group lubricant maker (roughly 7-8% market share, a top-three brand in the bazaar market) selling to B2C, OEM and B2B industrial customers, plus AdBlue and EV chargers through Tirex. FY26 revenue grew 12% to about Rs3,991cr with EBITDA up 9%, and H1 FY27 saw 16-17% lubricant volume growth and 44% revenue growth as cost-driven price increases were passed through, though EBITDA margin dipped to 11.8%. The outlook rests on continuing 2-3x industry volume growth, premiumisation toward a 14-16% margin target and deploying about Rs1,200cr of cash, against a slow-growing lubricant market facing long-run EV substitution.",
+ "red_flags": [
+  "EBITDA margin of 11.8% in Q2 FY27 slipped below the guided 12-14% band amid base-oil inflation",
+  "Weak EBITDA-to-operating-cash conversion in H1 FY26 and H1 FY27, with working capital rising toward ~100 days gross and large inventory adjustments (Rs109cr and Rs88cr)",
+  "FY26 profit after tax fell 3% despite 12% revenue growth, due to forex losses and a labour-code exceptional charge",
+  "Silvassa capacity expansion delayed into Q1 FY28 with capex raised from Rs55cr to ~Rs60-62cr",
+  "About Rs1,200cr of idle cash earmarked for M&A, including EV adjacencies that remain small and unproven",
+  "Long-term structural threat from EV adoption to the core engine-oil business"
+ ]
+}

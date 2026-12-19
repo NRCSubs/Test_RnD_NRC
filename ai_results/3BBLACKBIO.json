@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "We are mainly into higher panels, respiratory panel, meningitis panel. So there the competition",
+   "is lesser. And even oncology, if the competition comes, it is coming from the multinational, so",
+   "Without the other income, standalone this year we've done 55% EBITDA margin, the standalone",
+   "No, so competition actually comes and eats into the margins. Replacement is not so much. And"
+  ],
+  "reasoning": "Standalone open-kit MDx business sustains ~55% EBITDA margin for two years running with multiplex panels and oncology largely insulated from price erosion. Offsets: management concedes new entrants eat into margins, credit periods have stretched to match competitors, and Coris faces very low Chinese pricing in respiratory/enteric rapid tests."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "this growth is attracting increasing competition, we are hoping to grow at 15% to 20% for FY25-",
+   "approximately 10% with sales of INR86.47 crores compared to INR78.34 crores in previous",
+   "year. This growth was slightly lower than our projections, largely due to exceptional flu and",
+   "We have already said that we will grow this year by 15% to 20%."
+  ],
+  "reasoning": "FY26 India growth of ~10% missed the 15-20% guided in Aug 2025 (cut to 10-15% mid-year), though TRUPCR Europe beat its export guide (INR20.67cr vs 17-18cr) and Coris was bought cheaply and contributed INR8.76cr PAT in seven months. Repeated promises of a further acquisition 'by year end' have yet to materialise while ~INR230cr cash sits idle."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Market will continue to grow at 8% to 10%. There will be small players who are",
+   "compare or remove Dengue or flu spike which happened last year, industry has not grown.",
+   "become more in demand just now like in India, it's not mandatory to do a AMR check before",
+   "Even in export market because now with the IVDR, there will be some barrier. So, in the export"
+  ],
+  "reasoning": "Molecular diagnostics adoption, AMR testing and IVDR barriers in Europe are genuine but moderate tailwinds; management itself says the Indian open-kit market grows only 8-10% and was flat ex-seasonal spikes. US access depends on an FDA clearance with an uncertain timeline."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "INR500 crores to INR600 crores, we are now almost, you can say, 15% approximately",
+   "standalone non-export revenue. And if we include the export growth of say 25% odd, we reach a",
+   "seems slightly lower given that all the large diagnostic chains, they report test volume growth of",
+   "there is little room for growing."
+  ],
+  "reasoning": "Holds a stable ~12-15% share of the Indian open-kit market, but domestic standalone growth of ~7% lagged diagnostic chains' 10-11% volume growth; export growth (~25%) and TRUPCR Europe (~40% CAGR) show share gains abroad from a small base."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "A total fee of ₹1,00,000/- was paid by the Company for all services to M/s Baheti & Co., Statutory Auditors",
+   "The Company has not given any loans or advances to any firm / company in which its Directors are interested.",
+   "The Company did not raise any funds through public, rights, preferential issues, qualified institutional",
+   "next earning call we will have now in the half year. So, we will do only two earning calls every"
+  ],
+  "reasoning": "No dilution, no related-party loans and clean secretarial reports in the excerpts, and the company is net cash. Concerns: promoter-family dominated board including a 79-year-old promoter director, a statutory audit fee of just INR1 lakh for a company earning ~INR60cr PAT, capitalisation of Coris R&D, and a cut to two earnings calls a year; the MD&A documents themselves are mostly governance boilerplate."
+ },
+ "summary": "3B BlackBio Dx (formerly Kilpest India) makes open-system RT-PCR molecular diagnostic kits for infectious disease and oncology, holding ~12-15% of the Indian open-kit market with ~55% standalone EBITDA margins, plus a UK distribution/manufacturing arm (TRUPCR Europe) and the recently acquired Belgian rapid-test maker Coris BioConcept. FY26 consolidated revenue was ~INR142cr with ~INR60cr PAT, but Indian growth slowed to ~10% against a 15-20% guide amid rising competition and a high seasonal base. Management guides 15-20% growth for FY27, a near-breakeven Coris, a possible US FDA clearance for Coris's AMR test, and further acquisitions funded from ~INR230cr of cash and investments.",
+ "red_flags": [
+  "FY26 India growth (~10%) missed the 15-20% guidance given in Aug 2025; domestic standalone growth ~7%",
+  "Rising competition in molecular diagnostics eroding margins and forcing longer 4-5 month credit terms",
+  "Coris profit in FY26 was flattered by a one-off HAT tender (~INR8.8cr) tied to Congo and WHO eradication goals; Coris otherwise near EBITDA breakeven and facing Chinese price competition in ~23% of its sales",
+  "Large idle cash pile (~INR230cr) earmarked for acquisitions management describes as richly valued; repeated 'by year end' M&A timelines",
+  "Statutory audit fee of only INR1 lakh; Coris R&D capitalisation lifts reported profits",
+  "Company reducing earnings calls to twice a year"
+ ]
+}

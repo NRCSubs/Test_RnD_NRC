@@ -1,0 +1,62 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Improvement in Bed occupancy with better revenue mix coupled with operational efficiency and cost control ",
+   "8 Operating Profit Margin Operating Income/",
+   "29.9% 25.6% 17.08 %",
+   "• Regulatory controls on pricing and treatment costs"
+  ],
+  "reasoning": "Operating margin expanded from 25.6% to 29.9% in FY26 on occupancy and revenue mix, typical of a maturing hospital rather than proven pricing power; the company itself lists regulatory pricing controls as a threat and gives no ARPOB or tariff data."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "Total Operating income increased by 32% to Rs. 30576.82 Lakhs during the financial year 2025-26 from ",
+   "Net profit decrease due to ",
+   "first year of operations of ",
+   "Maa Kauvery."
+  ],
+  "reasoning": "Revenue grew ~31% in FY25 and 32% in FY26, and the new Maa Kauvery hospital that depressed FY25 profit turned around quickly, with FY26 PAT more than doubling and debt/equity falling. No explicit guidance to test against, so confidence is low."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "• Healthcare demand in Tier II and Tier III cities ",
+   "is projected to grow at 16-18% CAGR over ",
+   "insurance penetration, demographic shifts, ",
+   "• Growing preferences for organized and accredited "
+  ],
+  "reasoning": "Hospital demand in tier-2 cities like Trichy benefits from rising insurance penetration, PMJAY coverage, ageing and shift to organised providers, a durable structural tailwind, though the MD&A text is generic IBEF material."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "• Increased Competition",
+   "Improvement in Bed occupancy with better revenue mix coupled with operational efficiency and cost control measures contributed ",
+   "• Dependency on key specialities impacting "
+  ],
+  "reasoning": "Revenue growth of ~30% a year outpaces the sector, but the MD&A gives no share, catchment or bed data, so it is unclear how much is capacity addition versus share gain."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "The average percentile increase in salaries of employees other than KMP is 12% while that of KMPs is 55.47%",
+   "the SEBI LODR except, the Company has delayed to comply with Regulation 17(1)(b) of the SEBI (LODR) Regulations 2015 with respect to ",
+   "with the conditions of Corporate Governance as stipulated in the SEBI LODR."
+  ],
+  "reasoning": "FY26 corporate governance certificate is clean, but FY25 noted delayed appointment of an independent director and KMP pay rose 55% versus 12% for staff in a year PAT fell 29%. Related-party dealings with the Kauvery group parent are not covered in the excerpts."
+ },
+ "summary": "KMC Speciality Hospitals runs multi-speciality hospitals in Tamil Nadu (Trichy region, including the new Maa Kauvery hospital) as part of the Kauvery group. Operating income grew 32% in FY26 to about Rs306cr, EBITDA rose to Rs93cr and PAT more than doubled to Rs47cr as the new hospital ramped up occupancy, while leverage fell. Outlook is supported by tier-2 healthcare demand and insurance penetration, but the MD&A is largely generic industry text with little company-specific operating detail.",
+ "red_flags": [
+  "KMP remuneration rose 55.47% in FY25 against 12% for other employees, in a year when PAT fell about 29%",
+  "Delayed compliance with Regulation 17(1)(b) on independent director appointment, noted in the FY25 governance certificate",
+  "Company flags dependency on key specialities and regulatory controls on pricing as risks",
+  "MD&A largely boilerplate industry data; no occupancy, ARPOB or bed-count disclosure"
+ ]
+}

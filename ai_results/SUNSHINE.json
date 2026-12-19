@@ -1,0 +1,47 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Sunshine Pictures Limited - RHP"
+  ],
+  "reasoning": "The only document is a SEBI web listing page for the red herring prospectus with no business content, so pricing power cannot be assessed; neutral score."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Red Herring Documents filed with ROC"
+  ],
+  "reasoning": "No track record, guidance or capital allocation information in the documents; neutral score."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Sunshine Pictures Limited - RHP"
+  ],
+  "reasoning": "No industry commentary is available (the page is navigation boilerplate); neutral score."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Red Herring Documents filed with ROC"
+  ],
+  "reasoning": "No share, client or growth data in the documents; neutral score."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Public Issues : "
+  ],
+  "reasoning": "Recent IPO filing (RHP dated Aug 2026) with no governance disclosures in the text provided; neutral score."
+ },
+ "summary": "Sunshine Pictures Ltd appears to be a recently listed company that filed a red herring prospectus in August 2026, presumably in film production. The only document supplied is a SEBI listing page with no business, financial or governance content. No view on the business or outlook can be formed from these documents.",
+ "red_flags": [
+  "No substantive disclosure available: the only document is SEBI website navigation for the RHP, so all scores are placeholders",
+  "Newly listed company with no public track record in the documents"
+ ]
+}

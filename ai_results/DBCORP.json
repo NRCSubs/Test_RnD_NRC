@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "Girish Agarwal: If you look at my realization, we are at a flat. There's no growth, okay? Now we are very clear",
+   "Girish Agarwal: There is no major yield growth in quarter 4. The yield has largely remained the same largely.",
+   "Girish Agarwal: Newsprint price, if you see in quarter 1, we have seen around 13% hike. Now quarter 2 also,",
+   "Girish Agarwal: It has kicked in. That's the reason the government numbers are also growing in double-digit."
+  ],
+  "reasoning": "Cover prices are flat (Rs 4.93 vs Rs 4.90) because the company fears losing copies, and commercial ad yields were flat, with growth coming from volume; the main rate uplift came from a ~26% government DAVP tariff revision. Margins have nonetheless held around 24-28% and expanded in Q1 FY27 despite a 13% newsprint rise, reflecting cost control and regional dominance rather than strong pricing power."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "For FY 2026, our performance was largely flat compared to the last fiscal with consolidated",
+   "stations have become EBITDA positive within 3 months' time only.",
+   "Girish Agarwal: Largely with this money is going into buying out the existing properties, what we have rental.",
+   "by 250 basis points to 26.1% compared to 23.6% in Q1 FY26, demonstrating the strength of"
+  ],
+  "reasoning": "Cost discipline is strong (Q1 FY27 EBITDA +19% on revenue +8%, newsprint inflation absorbed) and new radio stations turned EBITDA-positive within three months, but FY26 revenue was flat and digital has not been monetised after years of investment. Capital allocation is questionable: about Rs 120-140cr capex is going into buying rented offices and presses, and the usual dividend was withheld pending a 'tax-efficient' use of cash."
+ },
+ "tailwinds": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "While advertising revenues grew by 2%, circulation revenues declined by 1%, reflecting the challenges faced by most print companies in maintaining circulation levels.",
+   "Looking ahead, print advertising revenues are projected",
+   "But unfortunately, rather than growing, we are able to maintain and lose maybe a couple of",
+   "Girish Agarwal: All the platforms put together have gone to the Competition Commission of India, filing a case"
+  ],
+  "reasoning": "Print is a structurally ex-growth medium: industry ad revenue grew ~2% in 2025 and is forecast to grow at ~2% CAGR, while circulation and younger readership decline and platforms like Google do not pay publishers. Regional Hindi markets and government/education advertising provide some support but not a durable industry tailwind."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "excluding last year's election impact, our print advertising revenue delivered a healthy growth",
+   "Advertising revenues rose 2% in 2025, especially in premium formats for affluent metro and non-metro readers.",
+   "In most of the markets, DB has gained market share",
+   "point, if I go back 2 years, circulation used to be somewhere around 43 lakh, 44 lakh copies"
+  ],
+  "reasoning": "Ex-election print advertising grew 6.3% in FY26 and ~10% in Q1 FY27 against an industry growing ~2%, suggesting ad-share gains in its core markets, and it remains the number one Hindi/Gujarati news app. However, circulation has fallen from 43-44 lakh to 38-39 lakh copies in two years and digital MAUs have stalled around 19-20 million."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Okay. Sir, the other thing is like in the last 6 to 12 months, the promoter -- 1 of the promoter",
+   "Girish Agarwal: Yes, you are right. Just to cap up till 75.",
+   "There were no material related party transactions entered by the Company during the year under review that required Members’ approval.",
+   "Girish Agarwal: There is no change in the policy. I think Board is evaluating more tax-efficient manner to use the cash."
+  ],
+  "reasoning": "Promoters have been buying shares in the open market (a confidence signal) and related-party transactions are disclosed as non-material and arm's-length, with only small ESOS dilution. Concerns: a family-dominated management, the skipped dividend despite a stated 60% payout policy, capex on buying properties (some possibly from related parties, not disclosed), and limited segment disclosure; pledge and auditor data are not covered."
+ },
+ "summary": "D.B. Corp publishes Dainik Bhaskar and Divya Bhaskar, India's leading Hindi and Gujarati newspapers, and also runs the MY FM radio network and digital news apps with ~20 million monthly users. Revenue was flat in FY26 (Rs 2,441cr) because of the election-year base, but ex-election print advertising grew 6.3% and Q1 FY27 ad revenue rose 10% with EBITDA margin up 250bp to 26.1% despite rising newsprint costs. The long-term outlook is constrained by a structurally slow-growing print industry and declining circulation, so value rests on cash generation, cost control and how the company deploys its large cash balance.",
+ "red_flags": [
+  "Circulation down from 43-44 lakh to 38-39 lakh copies over two years, with flat cover prices",
+  "Dividend skipped for FY26 despite a stated payout policy while the board 'evaluates' tax-efficient uses of cash",
+  "Rs 120-140cr capex directed to buying previously rented offices and printing sites, justified by property appreciation rather than core returns",
+  "Digital MAUs flat at ~19-20 million with no meaningful monetisation after five years of focus",
+  "Newsprint prices up ~13% in Q1 FY27 with further increases expected in Q2",
+  "Rising dependence on government advertising rates (DAVP tariff increase) and on cyclical education/real-estate categories"
+ ]
+}

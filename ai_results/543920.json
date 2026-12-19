@@ -1,0 +1,54 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Sub.: Annual Report of the Company for the Financial Year 2025-26 along with Notice of the 14th Annual",
+   "Management Discussion & Analysis of financial and"
+  ],
+  "reasoning": "The documents contain only an exchange cover letter and corporate governance committee text; there is no evidence on pricing, margins or customers, so a neutral score with low confidence is given."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Our Board has constituted the FPO Committee vide Board Resolution",
+   "• Deciding on the size and all other terms and conditions of the Of-"
+  ],
+  "reasoning": "No financial performance, guidance or capacity information is provided in the documents; the only operational signal is a follow-on public offer being prepared, so the score is neutral with low confidence."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Further, the aforesaid Annual Report along with Notice of the AGM has also been uploaded on the website of the",
+   "Company at https://cffdefensys.com/investors/"
+  ],
+  "reasoning": "The documents do not discuss industry demand or policy; the website name hints at defence exposure but nothing in the text substantiates tailwinds, so a neutral low-confidence score is given."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Sunil Menon Managing Director Chairman",
+   "The Company had no share transfers pending as on March 31, 2025."
+  ],
+  "reasoning": "No information on revenue growth, orders, customers or competitors is present in the documents, so no view on share gains can be formed."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "During the year, Four (4) complaints were received from shareholders/",
+   "Stakeholders and the same has been resolved within the stipulated",
+   "e. The Follow On Public Offer Committee:",
+   "During the year under review, your Company has not transferred any"
+  ],
+  "reasoning": "Committees are constituted and shareholder complaints were resolved, but a follow-on public offer implies equity dilution and the documents say nothing on related-party transactions, auditor remarks or pledging; the FY26 'MD&A' is only a cover letter."
+ },
+ "summary": "CFF Fluid Control is a small listed company (website cffdefensys.com) whose supplied documents contain only an annual-report cover letter for FY26 and corporate-governance committee text for FY25, with no business, financial or outlook discussion. The FY25 report shows a Follow-On Public Offer committee formed in November 2024, indicating plans to raise fresh equity. No assessment of business quality or outlook is possible from these documents, so all scores are neutral with low confidence.",
+ "red_flags": [
+  "Documents provided contain no MD&A substance; FY26 entry is only an exchange cover letter",
+  "Follow-on public offer committee constituted in Nov 2024, implying equity dilution"
+ ]
+}

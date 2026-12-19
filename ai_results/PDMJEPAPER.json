@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "year. EBITDA stood at Rs. 145.01 against Rs. 145.04 crores ",
+   "at Rs. 145.04 crores (Previous year Rs.149.42 crores) and a Net Profit ",
+   "is about 27% of sale prices, and any adverse movement in ",
+   "Flexibility to adjust product and raw material "
+  ],
+  "reasoning": "EBITDA margin has held at roughly 18% for three years (Rs145-149cr on Rs785-809cr revenue) through swings in pulp and wastepaper prices, which points to niche specialty grades with some ability to hold realisations. But revenue fell slightly in FY26 while pulp costs fell, so the stable margin may reflect cheaper inputs more than price increases, and there is no direct evidence of price hikes."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "of Rs. 807.88 compared with Rs. 809.08 crores in the previous ",
+   "Plans to relocate operations to Mahad, Maharashtra ",
+   "commission around middle of financial year 2025-26. The company ",
+   "delays arising from complexities in acquiring land directly "
+  ],
+  "reasoning": "Operations are steady and profitable at about 95% utilisation, but revenue and profit have stalled for three years (PBT fell from Rs131.65cr to Rs126.25cr). The Mahad relocation and 68,000 MT expansion has stayed 'on hold' across reports with machine configuration still being discussed. The solar plant ran late but was commissioned within the guided year."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Regulations driving paper packaging: India’s regulatory ",
+   "measures against single-use plastics are significantly ",
+   "is expected to drive both volume growth and product ",
+   "India’s per capita paper consumption stood at 16 kg in "
+  ],
+  "reasoning": "Bans on single-use plastic, food delivery, FMCG and e-commerce growth, and low per-capita paper use are genuine structural drivers for grease-resistant, barrier and packaging papers. Most of the MD&A is generic industry and macro data, and imported fibre, carbon-intensity targets and water constraints temper the benefit to this company."
+ },
+ "market_share_gain": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "of Rs. 807.88 compared with Rs. 809.08 crores in the previous ",
+   "Operationally, the Company functions at about 95% of its ",
+   "installed capacity of 72000 MT per annum, with utilization "
+  ],
+  "reasoning": "Flat revenue in FY26 while the documents cite 6-7% industry growth suggests the company is not gaining share, and capacity is near full with expansion on hold. The hygiene division grew turnover 17% but its EBITDA fell. There are no share figures or client wins."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "leased buildings under agreements with AMJ Land Holdings ",
+   "Mr. Arunkumar Mahabirprasad Jatia Nil 3,51,88,800 48,43,867 2,53,65,000 6,53,97,667",
+   "granted from time to time, omnibus approval to related ",
+   "(ii) Consent for acceptance of fixed deposits "
+  ],
+  "reasoning": "The Pune plant runs on land and buildings leased from promoter-group companies AMJ Land Holdings and 3P Land Holdings, a continuing related-party arrangement, and the promoter executive chairman's pay of about Rs6.5cr is around 5% of PBT, with repeated pay-revision resolutions. The company also takes public fixed deposits. Positives are a majority-independent board, clean disqualification certificates and resolutions passed with large majorities."
+ },
+ "summary": "Pudumjee Paper Products makes specialty papers (grease-resistant food packaging, décor, glassine, kraft, MG and fine printing papers) and hygiene tissues from a single 72,000 MT plant in Pune running at about 95% utilisation. Revenue (~Rs808cr), EBITDA (~Rs145cr) and PBT (~Rs126cr) have been flat for three years, with stable margins near 18% helped by easing pulp prices. Growth depends on a long-pending Rs1,350cr, 68,000 MT expansion at Mahad that remains on hold, against tailwinds from plastic bans and paper-based packaging.",
+ "red_flags": [
+  "Plant land and buildings are leased from promoter-group entities (AMJ Land Holdings, 3P Land Holdings), an ongoing related-party arrangement",
+  "Promoter executive chairman's remuneration of about Rs6.5cr (~5% of PBT), with repeated shareholder resolutions to revise it",
+  "Growth has stalled: revenue and PBT are flat to slightly down over FY24-FY26 with capacity near full",
+  "The planned Rs1,350cr expansion at Mahad, larger than current annual revenue, remains on hold and would be a big bet relative to the existing 72,000 MT base",
+  "Company accepts fixed deposits from the public",
+  "Fully dependent on imported pulp, and management says it has limited scope to meet government carbon-intensity targets"
+ ]
+}

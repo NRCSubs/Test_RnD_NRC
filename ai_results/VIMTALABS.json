@@ -1,0 +1,60 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "EBITDA margin for the half year stood at 36%. PAT in H1 FY '27 stood at INR417 million as ",
+   "price competition will always be there. But then there are some specialty services where the ",
+   "that by countering it with more efficiencies in our workflows."
+  ],
+  "reasoning": "EBITDA margins have held at 35-37% through manpower and consumables inflation, with an edge in science-heavy pharma services, but routine testing and food are price-competitive and management guides a 100-200bp mix-driven margin dip."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "performance, total income for FY '26 was at INR4,163 million as compared to INR3,482 million ",
+   "happened last year is we have lost some of our major clients due to their own reasons. And that ",
+   "not utilized as planned. But H2, we think the utilization will be as planned for H2."
+  ],
+  "reasoning": "FY26 delivered 19.5% income growth with stable margins and a net-cash balance sheet, but growth slowed to ~10% in Q2 FY27 after roughly Rs330cr of capex over four years, the clinical business lost major clients, and the Rs700cr FY28 target now looks stretched. Management is candid about these misses."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Global CRO demand also remains resilient, supported by R&D outsourcing and the growing ",
+   "The defense budget has increased with a clear emphasis on domestic procurement and electric ",
+   "capabilities. Hence, these businesses are central to our growth, supported by our scientific "
+  ],
+  "reasoning": "CRO outsourcing to India, tighter regulatory and data-integrity requirements, defence localisation and electronics/EV testing are durable drivers, offset near term by a pharma R&D lull and war-hit food export sample flows."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "in most of our segments, and then every year we are gaining more and more market share. Now, ",
+   "Just to give high-level numbers on the growth, the last 4 years, we have been experiencing a ",
+   "happened last year is we have lost some of our major clients due to their own reasons. And that "
+  ],
+  "reasoning": "Preclinical has compounded at ~30% for four years and FY26 growth of ~20% outpaced 8-11% market growth, but segment data are not disclosed, clinical research lost key clients, and H1 FY27 growth slowed to ~12%."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "move into the financials, I'd like to highlight that following the divestment of our diagnostic and",
+   "Harita Vasireddi: I think a couple of reasons. One is the interest arbitrage cost of borrowing was found to be less ",
+   "MS. SUJANI VASIREDDI – COMPANY SECRETARY"
+  ],
+  "reasoning": "Nothing adverse is visible (net cash, divestment of diagnostics disclosed and comparatives regrouped, no segment-level opacity beyond non-disclosure of segment numbers); taking on debt while holding cash is a minor oddity. The documents say little about related parties or pledging, so confidence is low."
+ },
+ "summary": "Vimta Labs is a Hyderabad-based contract research and testing company spanning pharma analytical, preclinical and clinical services, food and environment testing, and electronics EMI/EMC testing, with a new biologics CRDS offering. FY26 total income rose 19.5% to Rs416cr at a 35.8% EBITDA margin, but growth slowed to about 10-12% in H1 FY27 because of a pharma R&D lull and weak food export samples. Management targets about Rs700cr revenue by FY28, which needs a sharp reacceleration and returns from roughly Rs330cr of recent capex.",
+ "red_flags": [
+  "Revenue growth slowed to ~10% in Q2 FY27 after ~Rs330cr of capex over FY24-FY27; ROE/ROCE declining",
+  "Clinical research lost major clients and the BA/BE bed capacity is capped at 180",
+  "Rs700cr FY28 revenue target implies 20-25% CAGR versus current ~12% run-rate",
+  "Medium-term EBITDA margin guided down 100-200bp as biologics mix rises; new borrowings taken despite net cash",
+  "Segment-level revenue and margins are not disclosed"
+ ]
+}

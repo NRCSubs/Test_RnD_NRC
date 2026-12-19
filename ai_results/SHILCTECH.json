@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "EBITDA was D190 crore at a margin of 29%",
+   "EBITDA margin improved to 20.8% in Q2 from 16.4% in Q1.",
+   "So during that period, whatever orders we had, we had to go back to our customer and ask for the price revision.",
+   "all the orders what we are getting now is as per the market price, as per the current raw material price."
+  ],
+  "reasoning": "Industry-leading ~29% EBITDA margin in FY26 in a supply-tight transformer market and the ability to reprice open orders after the March cost spike point to real pricing power. But margins fell to 16-21% in Q1-Q2 FY27 on raw-material, freight and export-mix pressure, and management itself says the earlier margin cannot be assured as capacity grows."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "Revenue from Operations grew about 5% to D652",
+   "But previously you were targeting INR900 then INR850, then now we are speaking about",
+   "Within FY26, the fourth quarter was softer than we had",
+   "expansion Phase 3, which will add 6,500 MVA of capacity is progressing as per plan"
+  ],
+  "reasoning": "Strong 5-year record (revenue CAGR 38%, PAT CAGR 83%), self-funded capex and Phase 3 on schedule, but FY26 revenue of INR652cr fell well short of the INR750-800cr guided, and FY27 targets have drifted from INR900cr to INR750cr while margins compressed sharply. External shocks (US tariffs, West Asia) explain part of the miss."
+ },
+ "tailwinds": {
+  "score": 9,
+  "confidence": "high",
+  "quotes": [
+   "our power consumption will be doubled in next 3 to 4 years.",
+   "The AI investment and the data center will require a lot of power.",
+   "and with supply tight, customers continued",
+   "Yes, you are right that everybody is increasing the capacity."
+  ],
+  "reasoning": "Grid capex, renewable additions, data centres and US transformer shortages create strong multi-year demand; Shilchar runs at 80-100% utilisation with an order book over INR550cr. Industry-wide capacity additions (including new entrants) are a medium-term risk to pricing."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "across the past 5-years, revenue, EBITDA, and profit after",
+   "exports to North America have gained momentum following the resolution of",
+   "We are exporting in Europe, but not much.",
+   "So we don't have any approval. Once this plant will function, only then we can apply for"
+  ],
+  "reasoning": "Rapid multi-year growth and a strong export franchise in the Middle East and North America suggest share gains in its niche, but FY26 growth of ~5% lagged a booming transformer industry and the company is capacity-constrained, with no share data and entry into 220kV still pending approvals."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "1. Mr. Alay Shah 23.68 % ` 829.61 Lakhs Director’s remuneration",
+   "21st April, 2025 - Issue of Bonus Shares",
+   "since we have a surplus fund, and we don't use any bank facility for working capital"
+  ],
+  "reasoning": "Debt-free, self-funded capex, no equity dilution beyond bonus issues, and disclosed related-party transactions limited mainly to director remuneration. Promoter-family control (father and two sons as executives) with high and rising promoter remuneration including profit commission, and rising receivables explained as interest-bearing LCs, warrant a modest discount."
+ },
+ "summary": "Shilchar Technologies is a debt-free Gujarat-based maker of power and distribution transformers (up to 132kV) with ~40% of sales exported to the Middle East and North America. After a five-year boom, FY26 revenue grew only ~5% to INR652cr and margins fell from ~29% to 16-21% in H1 FY27 because of US tariff uncertainty, the West Asia conflict and raw-material/freight inflation, though Q2 FY27 revenue recovered 43% sequentially. Growth from FY28 depends on the 6,500 MVA Phase 3 expansion (April 2027) and entry into 220kV transformers amid strong but increasingly contested power-equipment demand.",
+ "red_flags": [
+  "Repeated downward drift in revenue guidance (FY26 INR750-800cr guided vs INR652cr delivered; FY27 from INR900cr to INR750cr)",
+  "EBITDA margin compressed from ~29-30% to 16.4% (Q1 FY27) and 20.8% (Q2 FY27), with management unwilling to commit to a margin level",
+  "Working capital rising to ~INR200cr with higher receivables, explained as long-dated interest-bearing LCs",
+  "Industry-wide transformer capacity additions, including new entrants, may pressure pricing after 2-3 years",
+  "High promoter-family remuneration including commission on profits",
+  "Exposure to geopolitical/export shocks (US tariffs, Middle East conflict)"
+ ]
+}

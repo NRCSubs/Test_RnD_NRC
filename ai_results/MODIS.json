@@ -1,0 +1,67 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "as of now is INR25,724 per square feet.",
+   "is going to be approx around INR27,000 to INR30,000 per square feet.",
+   "the construction the materials",
+   "and which had happened. If you'll sce so that impacted my EBITDA margins, the construction"
+  ],
+  "reasoning": "Realisations are rising (about Rs25,700/sq ft blended, with new launches pitched at Rs27,000-30,000) in tight western-suburb Mumbai micro-markets, but FY26 EBITDA and PAT margins compressed when construction costs rose, showing limited ability to pass on input inflation on already-sold inventory. Evidence is from management commentary only."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Our revenue from operations grew",
+   "significantly by nearly 84% year-on-year to INR189 crores in FY26 compared to INR102 in",
+   "FY '27 we are targeting around INR200 crores to INR225 crores, INRINR 230 crores of revenue",
+   "We are targeting next year by March to complete the project. So the collection from that is going"
+  ],
+  "reasoning": "FY26 revenue rose 84% to Rs189cr with two projects completed and handed over, and H1 FY27 revenue of Rs127.6cr (+53%) puts the Rs200-230cr FY27 guide within reach. However, Rashmi Signature's handover has slipped from 'first quarter' of FY27 to March 2027, operating cash flow is negative with cash-flow positivity pushed to FY28, Rashmi Manorath sales lagged, and the Ind AS transition restated prior numbers."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "the most attractive redevelopment markets due to limited land availability and aging housing",
+   "Mumbai's",
+   "redevelopment opportunity remains particularly strong due to the aging housing stock and",
+   "have the war situation has made a lot of people come here, we have scen people coming from"
+  ],
+  "reasoning": "Society redevelopment in Mumbai's western suburbs is a structural, multi-year opportunity driven by ageing housing stock and scarce land, and allows an asset-light model with no land purchase. Residential real estate remains cyclical and exposed to interest rates and construction-cost spikes, and competition from large developers is rising."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "which projeets aided the exponential growth in terms of sales value that we have clocked 273%",
+   "developers don't come. So, you know, we are fighting with the big developers for good projects.",
+   "are in we are in the top two in a project in Khar, we are in top seven in a project in Parla. So, we",
+   "Upwards of INRS00 crores of GDV projects every year we are going to procure bare"
+  ],
+  "reasoning": "Sales value rose 273% in H1 FY27 and the company is winning one-acre-plus societies and expanding from Kandivali/Borivali into Khar, but it remains a small regional player with no share data, and H1 bookings were inflated by one-time booking of member/commercial units at project start."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "The auditor’s report does not contain any",
+   "Dinesh Modi Chairman and Managing Director",
+   "Rashmi Modi Whole-Time Director",
+   "Warrants of face value of ` 10 each on a preferenƟal basis, for cash, at an issue price of ` 210 (Rupees"
+  ],
+  "reasoning": "The auditor's report is unqualified and related-party transactions are stated to be at arm's length, but the company is tightly family-controlled (chairman-MD, two whole-time directors including the CFO, and the company secretary are all Modi family), issued preferential warrants in 2024, merged a subsidiary and restated accounts on Ind AS adoption, pays no dividend and has negative operating cash flow. Only recently migrated from the SME board, so disclosure history is short."
+ },
+ "summary": "Modis Navnirman is a Mumbai real estate developer focused on redevelopment of housing societies in the western suburbs (Kandivali, Borivali, Malad, Dahisar, now Khar), with 14 completed projects, six ongoing (about 12 lakh sq ft) and five upcoming. Revenue grew 84% to Rs189cr in FY26 and 53% to Rs128cr in H1 FY27 with margins recovering, and management guides Rs200-230cr FY27 revenue and Rs500cr+ of new GDV acquired each year without debt. The outlook depends on timely completion and sale of ongoing projects, as operating cash flow is negative until about FY28 and execution timelines have already slipped on one project.",
+ "red_flags": [
+  "Negative operating cash flow in H1 FY27; management now expects cash-flow positivity only in FY28",
+  "Rashmi Signature handover slipped from Q1 FY27 to around March 2027; Rashmi Manorath sales traction weak",
+  "FY26 EBITDA and PAT margins compressed on construction-cost inflation despite 84% revenue growth",
+  "Family-dominated board and management (MD, CFO/WTD, WTD and company secretary all from the promoter family)",
+  "Preferential warrant issue in 2024, merger with subsidiary and Ind AS restatement of prior-year numbers reduce comparability",
+  "Low liquidity history as an ex-SME listed stock; no dividend policy despite profits",
+  "Transcripts are OCR-quality with garbled figures, limiting verifiability of disclosed numbers"
+ ]
+}

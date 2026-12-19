@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "17.8% to INR 448.5 crores, and EBITDA grew 39% to INR 154 crores at a margin of 34.3%.",
+   "share in our productivity, and they do, but we make that up through more volume, and that's",
+   "customer, there is a price increase. Every year within a term of a contract, there is a price",
+   "the price of commoditized production work. Having said that, that work is now going to be"
+  ],
+  "reasoning": "EBITDA margin has expanded from about 30.7% in FY26 to 34.3% in H1 FY27 and Research margins exceed 48%, and the acquired Unbound Medicine raises prices at every renewal. But management concedes customers take a share of AI productivity gains through lower pricing, offset by volume, and expects AI to compress prices for commoditised production work, so the margin story rests more on productivity than on pricing."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "The few times we have shared it, we have comfortably met it. I cannot remember when I last",
+   "of EBITDA. We are now raising the floor, and we expect FY’27 EBITDA to be at least",
+   "In August, we repaid in full the borrowing we took for Unbound Medicine, so we carry zero",
+   "Since FY’26, we have reported a below average run rate revenue growth rate at around 6%. So,"
+  ],
+  "reasoning": "Profit delivery has been strong: record FY26 EBITDA and EPS, H1 FY27 EBITDA up 39%, the FY27 EBITDA floor raised to Rs310cr, Unbound debt repaid within months, DSO cut and Corporate Learning margins fixed. Against that, FY26 group revenue grew only 5.7%, AJE has struggled to grow post-acquisition, and the Rs1,500cr FY28 revenue target depends on an acquisition that management said was close but has not materialised."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Paper mills and machine-written papers have made managing",
+   "research quality and integrity at scale a top priority for every large research company we work",
+   "Last year, the administration proposed cutting the NIH budget by about 40%. Congress rejected",
+   "led by work for Florida's upcoming math adoption, and California follows, so we are positioned"
+  ],
+  "reasoning": "AI-generated papers are driving demand for research-integrity and peer-review services, US state adoption cycles and accessibility rules support education content, and US nurse shortages support Unbound/Liberate. These are offset by AI deflation of core production services, publisher consolidation and dependence on US federal research and education funding that has faced proposed cuts."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "We billed 839 clients in the quarter",
+   "against 422 a year ago, and our top five clients fell to 46% of revenue from 51%.",
+   "One of the five largest companies in our market is moving more than 110,000",
+   "Excluding AJE, revenue grew about 22% at a margin close to 50%, with"
+  ],
+  "reasoning": "Large publishers are consolidating vendors towards MPS (a new production and integrity mandate from a top customer, a top-five publisher moving 110,000+ submissions to its peer-review platform), organic Research ex-AJE grew about 22%, and billed clients doubled. AJE remains a drag and organic Education growth was described by an analyst as unexciting, so share gains are concentrated in Research."
+ },
+ "governance": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "any qualifications, reservations, or adverse remarks.",
+   "Returned over INR 650 Crore in the",
+   "within 12 months, or it goes back to the shareholders. We've returned more than INR 650 crores",
+   "agree with some of the shortcuts the management team had taken with some of the customers."
+  ],
+  "reasoning": "Unqualified audit by a large firm (Walker Chandiok), no frauds reported, over Rs650cr returned via dividends and buybacks since FY19, zero debt and an explicit capital-return rule, plus willingness to walk away from deals on cultural grounds. The documents do not cover related-party dealings or promoter holdings, and the acquisition-heavy strategy (11 deals in 13 years) carries integration and accounting risk, as with the Liberate write-back."
+ },
+ "summary": "MPS is an Indian-headquartered content, platform and learning company serving global academic publishers (Research Solutions), US K-12/higher-education and healthcare education (Education, including the acquired Unbound Medicine) and corporate learning (Liberate). After a slow FY26 (revenue +5.7% as AJE was pruned, but record EBITDA of Rs236cr at 30.7%), H1 FY27 revenue grew 17.8% and EBITDA 39% at a 34.3% margin, and management raised its FY27 EBITDA floor to Rs310cr. The outlook rests on new research-integrity and peer-review mandates, the US adoption cycle and Unbound's push into hospitals, while the Rs1,500cr FY28 revenue goal requires a sizeable acquisition that has yet to be announced.",
+ "red_flags": [
+  "FY28 Rs1,500cr revenue target depends on an acquisition that management earlier said was 'around the corner' and has not yet closed",
+  "Customers expect to share AI productivity gains through lower prices; AI threatens to commoditise core production and editing work",
+  "AJE acquisition has struggled to grow and required rightsizing; Q2 FY27 revenue was nearly flat sequentially",
+  "High client concentration (top five clients still 46% of revenue) and dependence on US research and education funding",
+  "Prior-year profit included a one-time Rs12.8cr Liberate write-back, flattering reported comparisons",
+  "Serial acquisition strategy (11 deals in 13 years) raises integration and valuation risk"
+ ]
+}

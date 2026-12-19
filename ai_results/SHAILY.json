@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "EBITDA margins stood at 29.0% in FY 2025-26 as compared to",
+   "So on the price inflation basically gets passed on with a lag.",
+   "Second, gross margins recovered to 60%, about 70 basis points higher than a year ago",
+   "We navigated these pressures through pricing discipline, procurement efficiencies and a"
+  ],
+  "reasoning": "EBITDA margin rose from 22.7% to 29% in FY26 and ~32% in Q2 FY27, driven by IP-led pen/auto-injector platforms with long qualification cycles and take-or-pay contracts; polymer costs are passed through with a 2-4 month lag. Consumer (IKEA-type) contract moulding has little pricing power and potential Chinese device competition is a risk."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "We have delivered 10.4 million devices in the quarter and remain on track to",
+   "The company reported Revenue of H990.67 Cr in FY 2025-26",
+   "And it will be a little lower given our qualification activities are delayed by 3 months.",
+   "But have we made any headway in that, in aerospace and defense? The answer is no, we haven't."
+  ],
+  "reasoning": "FY26 revenue +26% and PAT +82.5%, H1 FY27 PAT +18%, with device volume guidance being exceeded and new pen capacity commissioned; management is candid about delays and misses. Offsets: qualification delays, the consumer segment decline, subsidiary losses and unquantified one-off costs."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "With semaglutide patent protection expiring in the first wave of markets, generic competition is gaining",
+   "The resulting price reductions are widening patient access to these therapies and increasing volume.",
+   "there's about 60-odd GLP-1s under development",
+   "demand for home furnishings in Europe and the U.S. remained subdued."
+  ],
+  "reasoning": "Generic semaglutide launches across India, Canada, Brazil and other markets create a strong multi-year volume tailwind for pen and auto-injector devices, with semiconductor and consumer electronics packaging as further optionality. Consumer home-furnishings demand in Europe and the US is weak."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Healthcare revenue was INR318 crores, up 81%.",
+   "During the quarter, we signed 2 new contracts for these platforms and launched our latest",
+   "Consumer revenue was INR116 crores, down 14% year-on-year.",
+   "we received business confirmation for 7 new power tool products"
+  ],
+  "reasoning": "Healthcare devices are winning programmes with generic GLP-1 makers across geographies, and industrial and consumer electronics are adding customers. No innovator pharma wins yet and the consumer segment is losing volume, so share gains are concentrated in one segment."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "During the Financial year, the Company has not raised any funds",
+   "ESOP Plan 2019 in May 2026.",
+   "Sanjay Shah: I don't think I'll be able to quantify that currently.",
+   "There has been some revenue which we have not"
+  ],
+  "reasoning": "No fresh equity raise in FY26, modest ESOP dilution, low leverage (0.2-0.3x D/E) and a credit rating upgrade; the documents do not cover pledging or auditor remarks. Minor concerns: a promoter-family-run board, unquantified one-off expenses and subsidiary losses with revenue recognition pending customer confirmations."
+ },
+ "summary": "Shaily Engineering Plastics is a precision plastics manufacturer that has become a maker of IP-led pen injectors and auto-injectors, mainly for generic GLP-1 and insulin makers, alongside consumer (IKEA-type) and industrial moulding. Healthcare grew 81% in H1 FY27 to 55% of revenue, lifting consolidated EBITDA margins to ~31%, while consumer revenue fell 19% on weak Western demand. The outlook rests on GLP-1 generic volume growth, new pen capacity and the Abu Dhabi plant, possible innovator wins (a 3-4 year journey) and semiconductor/consumer electronics packaging.",
+ "red_flags": [
+  "Heavy dependence on generic GLP-1 device demand, with Chinese device makers possibly entering and pricing uncertain",
+  "Consumer segment revenue down 14-19% year-on-year, with major retail customers facing weak demand",
+  "Overseas subsidiary loss-making for recent quarters, with revenue recognition pending customer confirmations",
+  "Unquantified one-off costs in other expenses (up 45% quarter-on-quarter)",
+  "Large capex plans (Abu Dhabi, consumer electronics ~INR100cr) ahead of firm customer revenue in new segments"
+ ]
+}

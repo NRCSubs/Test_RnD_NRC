@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 8,
+  "confidence": "high",
+  "quotes": [
+   "So overall RevPAR grew by 18.3% versus last year mainly due to ARR growth, which compensated for",
+   "in a very healthy RGI increase from 121% to 130%. 13 out of our 15 hotels are ranked 1st and 2nd in STR",
+   "Occupancies may have been either flat or come down marginally, but there was a strong",
+   "The second reason is that we have really tried to drive rates up even in the"
+  ],
+  "reasoning": "The Oberoi and Trident brands command a clear rate premium: RevPAR growth is led by ARR, the revenue generation index versus the competitive set rose from 121% to 130%, and 13 of 15 hotels rank first or second in STR benchmarking. Industry-wide room-rate strength and limited luxury supply also help, so not all of the pricing is company-specific."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "mentioned was 2028, which we now have shifted to 2030. Why has there been a two years’ delay within",
+   "how firm, these revised timelines is and what exactly led to this kind of delay versus our earlier",
+   "They're not significant delays, but there is slippage on management contract hotels. And that's",
+   "Overall for Q2, revenue grew by 16% while EBITDA grew by 19% over last year."
+  ],
+  "reasoning": "Operations are run well, with double-digit revenue and EBITDA growth funded from internal cash and over Rs1,100cr of cash reserves. But the development pipeline keeps slipping: Oberoi Grand Kolkata's restoration moved to 2029, Gandikota moved from 2028 to 2030 within a quarter, managed-hotel openings are being pushed back, and management often declines to give detailed timelines."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "Occupancy was higher by 1 to 3% versus prior year and ARR grew by a healthy 8 to 10% versus",
+   "continue to see good demand and growth for luxury segment versus supply and maybe that gap will",
+   "Despite the West Asia crisis that impacted foreign arrivals at our hotels, we were still able to do well",
+   "We continue to see encouraging signs of revival in foreign bookings and therefore we'll expect to see a"
+  ],
+  "reasoning": "Indian luxury hospitality has a durable demand-supply gap, rising domestic affluence, MICE growth and infrastructure-led travel, with industry ARR up 8-10% even in a soft air-traffic quarter. Foreign tourist arrivals and geopolitics (West Asia conflict, fuel prices) remain swing factors, and new supply in some cities could narrow the gap."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "The luxury segment saw a growth of 18.2%, while Oberoi hotels saw a growth of 20.9% in Q2. On a",
+   "For Q2 this segment saw a growth of 10.1%, while Trident hotels had a healthy growth of 14.8%. On a",
+   "I think we've done better than market and our endeavor always is to do better than market.",
+   "By 2030, we will add almost 1100 keys to our owned hotels portfolio, which"
+  ],
+  "reasoning": "Both brands grew RevPAR faster than their segments in Q2 FY27 despite rooms out of inventory for renovation, and the revenue generation index improved sharply. Key growth is lumpy because few new owned hotels open before FY29 and year-to-date luxury RevPAR growth was only in line with the industry."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "Well, that resulted in because of a settlement we had for our lease cost in Oberoi, Delhi, where we had",
+   "Given the non_recurring nature of this impact, the amount has been presented as “Exceptional Item” in",
+   "The Board recommends a Dividend of Rs.1.50/- (75%) per equity share for the Financial Year 2025-26, for the",
+   "timelines. We will, of course, keep the Stock Exchange informed if there is any change and also update"
+  ],
+  "reasoning": "Conservative balance sheet, regular dividends, no equity dilution and no adverse remarks in the excerpts; MD&A pages provided are largely boilerplate, so confidence is low. Minor points: a one-off prior-period lease settlement for The Oberoi New Delhi, a Rs300m labour-code exceptional item, and a promoter-family CEO who often limits forward disclosure."
+ },
+ "summary": "EIH Ltd owns and manages the Oberoi (luxury) and Trident (upper upscale) hotel brands in India and abroad, plus a flight catering business. Q2 FY27 revenue rose 16% and EBITDA 19% on ARR-led RevPAR growth that outpaced the luxury and upper-upscale segments, supported by a net-cash balance sheet of over Rs1,100cr. The outlook rests on continued strength in Indian luxury travel and returning foreign tourists, but meaningful room additions from owned hotels only arrive from FY29 and several projects have slipped.",
+ "red_flags": [
+  "Repeated project delays: Oberoi Grand Kolkata reopening pushed to 2029, Oberoi Gandikota moved from 2028 to 2030, managed-hotel openings slipping",
+  "Few new owned keys before FY29, so growth depends on ARR rather than capacity",
+  "One-off prior-period lease settlement for Oberoi New Delhi inflated Q2 FY27 finance cost; Rs300m labour-code exceptional charge in FY26",
+  "Exposure to foreign arrivals and geopolitical shocks (West Asia conflict, fuel-driven airfares)",
+  "F&B revenue growth lagging room revenue"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "On retail, certification demand is created at the retail end. The certificate costs less than 2% to",
+   "growing 39%, with margins at 61.4%, which is 340 basis points above the same time last year.",
+   "there is an element of a first-mover advantage, which IGI has. We were the first to certify",
+   "from established global"
+  ],
+  "reasoning": "Certification is a tiny share of retail price with high trust and switching costs, supporting ~61% consolidated EBITDA margins that are still expanding, and base-business ARP rose modestly. ARP gains are mostly mix-driven rather than explicit price hikes, the annual report flags competition-led pricing pressure, and India standalone margins fell 340bp on investment spending."
+ },
+ "management_execution": {
+  "score": 8,
+  "confidence": "high",
+  "quotes": [
+   "With the strong fourth quarter performance, the company exceeded the guidance provided at",
+   "In May, we have given a guidance of 15% revenue growth and a 20% EBITDA growth for the",
+   "operations of INR 7,688 million, a 27% year-on-year growth, led by a 22% volume growth.",
+   "118% of the PAT delivery, helped by a working capital release of around INR 662 million as"
+  ],
+  "reasoning": "Management beat CY2025 guidance (revenue +17%, EBITDA +23%) and is running well ahead of FY27 guidance (H1 revenue +27%, EBITDA +34% vs 15%/20% guided), with strong cash conversion, overseas expansion and AGL integrated. Guidance may be deliberately conservative, and much of the beat comes from an industry LGD supply tailwind rather than company-specific actions."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "On supply, large Indian growers are adding reactors and are doubling their capacity in 3 years.",
+   "In the United States, more than 50% of all bridals are now lab-",
+   "As such, the results of natural jewelry certification grew only 3% in this",
+   "that's happened at the grower end. "
+  ],
+  "reasoning": "Lab-grown diamond production is scaling rapidly (growers doubling capacity in three years) and gaining retail acceptance globally, while certification penetration rises, a strong structural tailwind for IGI as the leading LGD certifier. Natural diamond demand is flat amid high gold prices, and LGD price deflation could eventually shrink certification value per stone."
+ },
+ "market_share_gain": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "The aim is to grow faster than the market and gain market share. In a market that did not grow,",
+   "our natural loose certification grew 8%, where our share is the highest in the industry.",
+   "3. IGI is the global leader in the certification and accreditation of laboratory-grown diamonds with approximately 65% of the market share based on the number of certifications in CY 2023",
+   "Globally, I think we must be around the 20% to"
+  ],
+  "reasoning": "IGI dominates LGD certification (~65% global share) and grew natural loose certification 8% in a flat market, with new labs in Italy, Saudi Arabia and Botswana and the AGL acquisition adding coloured stones. Share figures are management estimates and GIA remains the global leader in natural diamonds."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   " Acquired by Blackstone in May 2023, enhancing global governance",
+   "Arihant: Okay. And, sir, the 1.8 crores ESOP shares which were granted, I just wanted to know when",
+   "It vests over 5 years, with 60% vesting after 3 years, and so on and so forth. ",
+   "**Note: During the call, Cash and bank balance figure was inadvertently said INR 10,074 million kindly note that it"
+  ],
+  "reasoning": "A Blackstone-controlled, recently listed company with strong cash generation and dividends, and no adverse auditor remarks visible in the excerpts. Watch points: private-equity promoter likely to sell down over time, a sizeable ~1.8cr-share ESOP grant creating dilution, group-restructuring of overseas Belgium/Netherlands entities around the IPO, and limited related-party detail in the documents."
+ },
+ "summary": "International Gemological Institute is the world's leading certifier of lab-grown diamonds (~65% global share) and a major natural diamond, jewellery and coloured-stone grading lab, controlled by Blackstone and listed in December 2024. Growth is strong: H1 FY27 consolidated revenue rose 27% and EBITDA 34% at ~61% margins on LGD loose (+31%) and LGD jewellery (+46%) volumes, with the AGL coloured-gemstone acquisition and new overseas labs adding reach. The outlook is supported by rapid LGD supply expansion and retail adoption, with risks from LGD price deflation, flat natural diamond demand and competition from GIA and other labs.",
+ "red_flags": [
+  "Heavy dependence on lab-grown diamond volumes; LGD price deflation or a slowdown in grower capacity additions would hit growth",
+  "Natural diamond certification is weak (natural jewellery +3% in Q2 FY27) amid high gold prices",
+  "India standalone EBITDA margin fell about 340bp year on year on higher people, marketing and commission costs",
+  "Private-equity (Blackstone) promoter likely to sell down over time, and a large ESOP grant (~1.8cr shares) adds dilution",
+  "Annual report flags competition from established and emerging certification bodies leading to pricing pressure"
+ ]
+}

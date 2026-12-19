@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "The gross margin was 38.6% compared to 39.2% last quarter and 35.5% in the same quarter last",
+   "If you look at the margin bridge, of course, currency helped quite a bit, adding about INR 7 crores to the net EBITDA increase.",
+   "These are companies who are themselves adopting AI in PDLC. They understand that they can gain significant productivity gains over there.",
+   "which actually enable us to deliver 2x or sometimes even more than 2x productivity to our clients."
+  ],
+  "reasoning": "Adjusted EBITDA margin rose from ~17% to ~20%, but a large part came from rupee depreciation (over INR 78cr of 9M EBITDA gains) and Novigo mix rather than price. As a mid-tier outsourced product-engineering vendor facing AI-led productivity pass-through and intensifying competition, demonstrated pricing power is limited."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "this is 7 continuous quarters of growth that we have delivered as an organization while not just maintaining but improving our margins performance",
+   "Our aim was to remain in that high 16s and 17s. Now with Novigo acquisition, we have a slight bump up over there",
+   "It has been slightly lower than expectation, but then we're talking about a quarter.",
+   "For some reason, it didn't work out last quarter with somebody, but then we are active on that place."
+  ],
+  "reasoning": "Margins beat the 17% aim (20.2% adjusted EBITDA in Q3 CY26) and the Novigo acquisition was integrated with 9M revenue +27.7% and adjusted PAT +54%. However organic growth is only high single digit, sequential growth has been ~1-2% versus the stated 3-4% ambition, TTM ACV has been flat for three quarters and the sales-head hire was delayed."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "we believe we are now well over 35% of our overall revenues coming through AI",
+   "Legacy modernization continues to be a very large total addressable market",
+   "a lot of tech companies once again are in the layoff mode and their investments in AI infrastructure, etc., is causing them to do that.",
+   "So competition is intensifying, and we will essentially win on the strengths that we bring to the table"
+  ],
+  "reasoning": "Enterprise AI adoption, data readiness and legacy modernisation create genuine new demand, but the traditional outsourced product development core is being squeezed by tech-client layoffs and AI-driven productivity deflation, and industry growth has been weak. Net tailwind is moderate and uncertain."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "It's still better than industry average, not really to our ambition, and we do want to get to double-digit growth",
+   "So Anmol, the observation is right. I mean our TTM ACV win has been flattish",
+   "we have maintained an 85-plus percent renewal rate, winning more projects from the same clients",
+   "Recognized as a Leader in Everest Group’s Software Product Engineering Services for Mid-market"
+  ],
+  "reasoning": "Organic growth in high single digits is modestly ahead of a weak IT services industry, with steady client wins in BFSI and the Middle East, but bookings (TTM ACV ~$83m) have stagnated and much of reported growth is acquired (Novigo) or currency-driven."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "Because we are very open being Blackstone as our promoter, right?",
+   "There were 5,724,705 RSU(s) outstanding at the end of the",
+   "The adjustments, as we have maintained, are largely related to",
+   "Non-recurring expenses are on account of severance payment for certain redundant positions."
+  ],
+  "reasoning": "Institutional PE (Blackstone) promoter, regular dividends, transparent quarterly disclosure and no auditor or pledging concerns visible in the documents. Mild concerns are persistent 'adjusted' metrics excluding RSU and recurring 'non-recurring' costs, ongoing RSU dilution, and acquisition intangibles; related-party detail is not covered."
+ },
+ "summary": "R Systems is a Blackstone-controlled mid-sized Indian IT services firm focused on outsourced product engineering for tech clients, pivoting to AI-led engineering, data and modernisation work and to enterprise (BFSI, healthcare) clients, aided by the INR 400cr Novigo acquisition. CY2026 9M revenue grew 27.7% with adjusted EBITDA margin around 20%, but organic growth is high single digit, sequential growth has slowed to 1-2% per quarter and bookings have been flat. The outlook depends on converting AI/modernisation deals into double-digit organic growth while holding margins in the high-18s as currency tailwinds fade.",
+ "red_flags": [
+  "TTM ACV bookings flat at ~$83m for three quarters while sequential revenue growth has slowed to ~1-2%",
+  "A large part of margin expansion came from rupee depreciation (over INR 78cr of 9M EBITDA uplift), which may reverse",
+  "Heavy reliance on 'adjusted' EBITDA/EPS excluding RSU expenses and repeated non-recurring items such as severance",
+  "Organic growth not disclosed separately after the Novigo acquisition",
+  "Core tech/high-tech client base faces layoffs and AI-driven productivity pressure on pricing"
+ ]
+}

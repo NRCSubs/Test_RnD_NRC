@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "I Nature of Industry Stock Broking and other financial activities",
+   "Revenue from operations 32,238.88 27,081.49 14,564.30",
+   "Profit before tax 18,637.27 15,514.59 4,720.45"
+  ],
+  "reasoning": "Standalone pre-tax margin rose from about 32% in FY23 to about 58% in FY25, but the documents give no detail on brokerage yields, pricing or mix, and broking margins are highly geared to market volumes rather than pricing power. Middle score, low confidence."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Profit after tax 14,395.16 11,651.39 3,483.81",
+   "with the grant of registration by the Securities and",
+   "Exchange Board of India (SEBI) to Monarch Mutual",
+   "Necessary steps are being undertaken for operationalization of"
+  ],
+  "reasoning": "Standalone revenue more than doubled from Rs146cr (FY23) to Rs322cr (FY25) with PAT rising four-fold, and the group secured a SEBI mutual fund licence effective April 2026 after setting up and capitalising the AMC. The documents contain no stated guidance to test delivery against, and FY23-25 coincided with a strong market cycle."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "This development",
+   "marks the Company’s strategic entry into the asset",
+   "management industry and is expected to strengthen",
+   "wider range of investment products and wealth creation"
+  ],
+  "reasoning": "Financialisation of Indian savings supports broking, wealth and the new asset-management business, but the documents offer no industry data or discussion, and broking is cyclical and exposed to regulatory changes. Modestly positive, low confidence."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Revenue from operations 32,238.88 27,081.49 14,564.30",
+   "he heads the",
+   "Company’s retail broking, institutional equities,",
+   "investment banking, fund management, wealth"
+  ],
+  "reasoning": "Revenue growth was strong, but no market share, client count or peer comparison is disclosed, so it cannot be separated from the market upcycle. Neutral score."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "On 28th August, 2024, the Company allotted",
+   "an issue price of ` 560/- per share (including",
+   "allotment was made to identified persons",
+   "Monarch Networth Capital Limited Employees Stock Options Scheme – 2021 (“ESOS 2021” or “Scheme”)."
+  ],
+  "reasoning": "The company raised about Rs300cr through a preferential allotment at Rs560 a share to unnamed 'identified persons' (plus earlier QIP references), followed by a 1:1 bonus, and continues to allot ESOP shares to an employee trust, so equity has been diluted repeatedly. The board is promoter-family heavy (three executive directors of six), while no auditor qualifications or pledging appear in the excerpts."
+ },
+ "summary": "Monarch Networth Capital is an Ahmedabad/GIFT City-based stock broker with retail and institutional broking, investment banking, NBFC lending, wealth and distribution businesses. Standalone revenue grew from Rs146cr in FY23 to Rs322cr in FY25 with PAT up from Rs35cr to Rs144cr, and the company has now received a SEBI mutual fund licence effective April 2026 after investing about Rs60cr in its new AMC subsidiary. The outlook rests on capital-market activity and the success of the new asset management business, but the supplied documents are mostly statutory board report and AGM notice text with little operating discussion.",
+ "red_flags": [
+  "Rs300cr preferential allotment in August 2024 to unnamed 'identified persons', followed by a 1:1 bonus; share capital rose from Rs33.9cr to Rs78.5cr in one year",
+  "Ongoing ESOP allotments to an employee welfare trust add further dilution",
+  "Earnings are highly cyclical and tied to capital-market volumes; FY23-FY25 growth coincided with a strong bull market",
+  "New mutual fund business needs continued capital (Rs59cr rights subscription in January 2026) with uncertain payback",
+  "Supplied documents carry almost no MD&A operating discussion, limiting visibility into segment performance"
+ ]
+}

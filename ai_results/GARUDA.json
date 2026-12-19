@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "(ix) Net Profit Ratio 0.22 0.24 -6.34% Due to increase ",
+   "structures and composite steel structures are procured by us from underlying sub-",
+   "volatility in raw material prices remain concerns. However, with increased focus "
+  ],
+  "reasoning": "A 22% net margin is high for civil construction but largely reflects captive work for group entities rather than proven pricing power; the business relies on sub-contractors in a fragmented, competitive EPC market and the documents give no evidence of price pass-through."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "operations of 22,503.01 lakhs for the period ended March 31, 2025, 15,417.83, 16068.76 ",
+   "Net Cash Used in Operating Activities (A) ",
+   "(11,070.17) (11,062.16) ",
+   "This has been explained in the Board’s Report "
+  ],
+  "reasoning": "Revenue grew 46% in FY25 to Rs225cr after a flat FY24, but operating cash flow was deeply negative (-Rs111cr) as working capital ballooned post-IPO, and the MD&A gives no guidance or operational detail to judge delivery against. FY2026 document is only a directors' report excerpt."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "The construction sector is further ",
+   "expected to grow from Rs. 3,922 Billion in FY23 to Rs. 6,494 Billion in FY30 at a CAGR ",
+   "push for large-scale projects under initiatives such as Bharatmala, Sagarmala, Smart ",
+   "Cities Mission, PM Gati Shakti, and Housing for All is expected to generate "
+  ],
+  "reasoning": "Indian construction/infrastructure capex is a genuine multi-year tailwind, but the company's book is mostly MMR residential/commercial real estate, which is cyclical; industry growth of ~7.5% CAGR is moderate."
+ },
+ "market_share_gain": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "Though historically we have been an in-house construction company for our group ",
+   "we are directly venturing into ",
+   "contracts with unrelated third parties and we are taking on a larger role of a ",
+   "We also aim to procure larger contracts with other developers outside our group "
+  ],
+  "reasoning": "Growth so far is driven by group/promoter projects; expansion to third-party clients is stated as an aim with no named wins or share data in the documents."
+ },
+ "governance": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "All transactions entered with related parties for the year under review were in ordinary ",
+   "course of business and at arm’s length basis except the Material related party transactions, ",
+   "i.e. transactions exceeding 10% of the annual turnover as per the last audited financial ",
+   "construction contracts with our promoter namely PK Hospitality Services Private "
+  ],
+  "reasoning": "The company has historically been an in-house contractor for promoter group entities and discloses material related-party transactions exceeding 10% of turnover in FY26, so revenue and margins depend on related parties; combined with large negative operating cash flow after the IPO, governance risk is elevated."
+ },
+ "summary": "Garuda Construction and Engineering is a Mumbai-based civil construction contractor that has historically built residential, commercial and hospitality projects largely for its promoter group, outsourcing structural work to sub-contractors. FY25 revenue rose to about Rs225cr with a ~22% net margin, and the company raised equity through a main-board IPO, aiming to win third-party contracts and move into real-estate development. Outlook rests on diversifying away from group entities amid a supportive but competitive construction cycle; the MD&A is generic and offers little operational evidence.",
+ "red_flags": [
+  "Material related-party transactions exceeding 10% of annual turnover; historically an in-house contractor for promoter group entities",
+  "Operating cash flow of about -Rs111cr in FY25 against revenue of Rs225cr, with net capital turnover halving on working-capital build-up",
+  "Unusually high net margin (~22%) for a sub-contracting civil construction business, largely on group work",
+  "Plan to become a residential developer adds balance-sheet and execution risk",
+  "MD&A is largely boilerplate; financial performance discussion deferred to the Board's report"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "become highly competitive and bidding margins are under pressure. As far as our company is",
+   "was INR2.94 crores with an EBITDA margin of 18.68%.",
+   "We will not go below our internal margin threshold merely to add to"
+  ],
+  "reasoning": "Tender-based EPC contractor in a market management itself calls highly competitive with bidding margins under pressure; reported ~19% EBITDA margins are a positive but come on a tiny H1 base and there is no evidence of pricing leverage."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "Ma’am, just going by the historical trend, because if you see in the numbers that we disclosed",
+   "for the last fiscal, the revenue till H1 of FY26 was INR 6.51 crores, while the overall annual",
+   "Execution of the business and balance portion will begin as a right of way approvals are not",
+   "Okay. Sir, the original investors of the IPO, their wealth is eroded by 60%. I have not seen, I am"
+  ],
+  "reasoning": "Only one call since listing, so no guidance track record; the largest order (BharatNet Kerala, ~INR741cr of a INR1,018cr book) is stalled pending right-of-way, Q2 revenue fell sequentially, and the stock has fallen ~60% from the IPO price. Receivable days did improve from 237 to 192."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "So, only 28% of the sewerage is currently treated and 72% remains",
+   "untreated right now. The market size for wastewater treatment in India in INR billion is expected",
+   "the BharatNet Phase III Kerala package of the 16 projects, which is an important part of our",
+   "The existing INR44.3 crores rooftop project is under the PM Surya Ghar only and with the"
+  ],
+  "reasoning": "Government programmes (BharatNet, urban sewerage, city gas, PM Surya Ghar) offer a sizeable pipeline, but execution depends on government approvals and funding timing, and the company is a small participant in crowded tender markets."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "As of September 30, 2026, we had 30 ongoing projects with an aggregate contract value of",
+   "We have bid for almost INR3,000 crores of tender and we have got clearance for almost 9.3%.",
+   "crores from a North East Frontier Railway for the development of the optical fiber cable"
+  ],
+  "reasoning": "Order count rose from 23 to 30 projects in a quarter and small wins in railway OFC and rooftop solar extend into adjacencies, but the ~9% tender hit rate, small order sizes and lack of share data give no clear evidence of outgrowing competitors."
+ },
+ "governance": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "the revenue till H1 of FY26 was INR 6.51 crores, while the overall annual",
+   "revenue was around INR241 crores. So, this shows that the revenue is skewed towards the",
+   "from 237 in March to 192 currently.",
+   "And we are aggressively now after getting fund from the public, we are aggressively marketing"
+  ],
+  "reasoning": "Pre-IPO FY26 revenue was almost entirely booked in H2 (INR6.51cr in H1 vs ~INR241cr for the year) with receivables at 237 days and large unbilled revenue, a pattern that warrants scrutiny of revenue recognition. Investors have lost ~60% since listing and most IPO proceeds go to working capital; no auditor or related-party detail is available."
+ },
+ "summary": "Annu Projects is a recently listed Delhi-based EPC contractor executing telecom fibre (BharatNet), sewerage, gas pipeline and railway signalling projects for government and PSU clients. Its order book of ~INR1,018cr is dominated (~INR741cr) by the BharatNet Kerala package, whose EPC portion awaits right-of-way approvals, while H1 FY27 revenue was only INR35.65cr against ~INR241cr for FY26. The outlook rests on a heavily back-ended H2, approval timing, and working-capital funding from IPO proceeds, with management targeting a ~INR2,000cr order book by year-end.",
+ "red_flags": [
+  "Extreme revenue back-ending: FY26 H1 revenue INR6.51cr vs ~INR241cr full year, just before the IPO",
+  "Receivables of ~INR142cr plus ~INR59cr unbilled; receivable days 192-237",
+  "Order-book concentration: ~INR741cr of INR1,018cr in one BharatNet Kerala project stalled awaiting right-of-way",
+  "Share price down ~60% from IPO; IPO proceeds mostly used for working capital",
+  "Management signals more aggressive bidding post-IPO despite acknowledging margin pressure in tenders"
+ ]
+}
