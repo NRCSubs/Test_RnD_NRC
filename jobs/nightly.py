@@ -16,7 +16,7 @@ STEPS = ["universe", "fundamentals", "prices", "metrics", "cleanup", "alerts", "
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--steps", default=",".join(STEPS), help="comma-separated subset of " + ",".join(STEPS))
+    ap.add_argument("--steps", default=",".join(STEPS), help="comma-separated subset of " + ",".join(STEPS) + " (also: map, ai)")
     ap.add_argument("--batch", type=int, help="fundamentals batch size override")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -37,6 +37,8 @@ def main(argv=None) -> int:
                 run["detail"] = f"{pipeline.refresh_universe(screener, engine, cfg.max_mcap_cr)} companies"
             elif step == "fundamentals":
                 run["detail"] = f"{pipeline.refresh_fundamentals(screener, engine, args.batch or cfg.fundamentals_batch)} refreshed"
+            elif step == "map":
+                run["detail"] = f"{pipeline.refresh_mapping(engine)} mapped"
             elif step == "prices":
                 token = pipeline.get_kite_token(engine, cfg.kite_access_token)
                 run["detail"] = f"{pipeline.refresh_prices(KiteSource(cfg.kite_api_key, token), engine)} bars"

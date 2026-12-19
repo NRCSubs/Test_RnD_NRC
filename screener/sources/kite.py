@@ -11,10 +11,22 @@ CALL_GAP_S = 0.35          # stays under Kite's 3 requests/second historical lim
 BENCHMARK_TRADINGSYMBOL = "NIFTY 500"
 
 
+NSE_ALT_SERIES = ("SM", "ST", "BE", "BZ")
+
+
 def map_instruments(companies: list[dict], nse: list[dict], bse: list[dict]) -> dict[str, tuple[str, int]]:
     """Map each company symbol to (exchange, instrument_token). Prefers NSE, falls back to BSE scrip code."""
-    nse_eq = {i["tradingsymbol"]: i["instrument_token"] for i in nse
-              if i.get("segment") == "NSE" and i.get("instrument_type") == "EQ"}
+    nse_eq = {}
+    for i in nse:
+        if i.get("segment") == "NSE" and i.get("instrument_type") == "EQ":
+            nse_eq.setdefault(i["tradingsymbol"], i["instrument_token"])
+    # SME (Emerge) and trade-to-trade stocks are listed as e.g. "ABC-SM", "ABC-ST", "ABC-BE".
+    for i in nse:
+        sym = i.get("tradingsymbol", "")
+        if i.get("segment") == "NSE" and i.get("instrument_type") == "EQ" and "-" in sym:
+            base, series = sym.rsplit("-", 1)
+            if series in NSE_ALT_SERIES:
+                nse_eq.setdefault(base, i["instrument_token"])
     bse_eq = {str(i["exchange_token"]): i["instrument_token"] for i in bse
               if i.get("segment") == "BSE" and i.get("instrument_type") == "EQ"}
     out = {}

@@ -139,3 +139,13 @@ def test_alerts_report_new_and_dropped(monkeypatch):
                               {"symbol": "B", "key": "days_since_golden_cross", "value": 1.0}])
     report, n = alerts.record_and_diff(e, today=date(2026, 12, 18))
     assert n == 2 and "**New:** B (B)" in report and "**Dropped out:** A (A)" in report
+
+
+def test_map_instruments_finds_sme_series():
+    nse = [{"tradingsymbol": "EMRG-SM", "instrument_token": 31, "segment": "NSE", "instrument_type": "EQ"},
+           {"tradingsymbol": "T2T-BE", "instrument_token": 32, "segment": "NSE", "instrument_type": "EQ"},
+           {"tradingsymbol": "BOTH", "instrument_token": 33, "segment": "NSE", "instrument_type": "EQ"},
+           {"tradingsymbol": "BOTH-BE", "instrument_token": 34, "segment": "NSE", "instrument_type": "EQ"}]
+    comps = [{"symbol": s, "nse_symbol": s, "bse_code": None} for s in ("EMRG", "T2T", "BOTH")]
+    assert kite_src.map_instruments(comps, nse, []) == {
+        "EMRG": ("NSE", 31), "T2T": ("NSE", 32), "BOTH": ("NSE", 33)}

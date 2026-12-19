@@ -109,6 +109,37 @@ def get_kite_token(engine, env_token: str) -> str:
     return row[0] if row else env_token
 
 
+def store_mapping(engine, comps: list[dict], nse: list[dict], bse: list[dict]) -> dict:
+    mapping = kite_src.map_instruments(comps, nse, bse)
+    db.upsert(engine, db.companies, [
+        {"symbol": s, "kite_exchange": ex, "kite_token": tok} for s, (ex, tok) in mapping.items()])
+    return mapping
+
+
+def refresh_mapping(engine) -> int:
+    """Map companies to Kite instruments using Kite's public instrument dump (no login needed)."""
+    import csv
+    import io
+
+    import requests
+
+    def dump(exchange):
+        r = requests.get(f"https://api.kite.trade/instruments/{exchange}", timeout=60)
+        r.raise_for_status()
+        rows = list(csv.DictReader(io.StringIO(r.text)))
+        for row in rows:
+            row["instrument_token"] = int(row["instrument_token"])
+        return rows
+
+    c = db.companies.c
+    with engine.connect() as conn:
+        comps = [dict(r._mapping) for r in conn.execute(
+            select(c.symbol, c.nse_symbol, c.bse_code).where(c.in_universe))]
+    mapping = store_mapping(engine, comps, dump("NSE"), dump("BSE"))
+    log.info("mapping: %d of %d companies have a Kite listing", len(mapping), len(comps))
+    return len(mapping)
+
+
 def refresh_prices(kite: kite_src.KiteSource, engine, today: date | None = None) -> int:
     today = today or date.today()
     nse, bse = kite.instruments("NSE"), kite.instruments("BSE")
@@ -118,9 +149,7 @@ def refresh_prices(kite: kite_src.KiteSource, engine, today: date | None = None)
             select(c.symbol, c.nse_symbol, c.bse_code, c.excluded).where(c.in_universe))]
         last = dict(conn.execute(select(db.prices_daily.c.symbol, func.max(db.prices_daily.c.date))
                                  .group_by(db.prices_daily.c.symbol)).all())
-    mapping = kite_src.map_instruments(comps, nse, bse)
-    db.upsert(engine, db.companies, [
-        {"symbol": s, "kite_exchange": ex, "kite_token": tok} for s, (ex, tok) in mapping.items()])
+    mapping = store_mapping(engine, comps, nse, bse)
     excluded = {x["symbol"] for x in comps if x.get("excluded")}
     targets = [(db.BENCHMARK_SYMBOL, kite_src.benchmark_token(nse))] + [
         (s, tok) for s, (_, tok) in mapping.items() if s not in excluded]

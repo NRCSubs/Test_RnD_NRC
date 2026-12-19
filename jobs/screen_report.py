@@ -14,6 +14,16 @@ def main() -> None:
     kept = frame[~reasons.any(axis=1)]
     sme = int((kept["is_sme"] > 0).sum()) if "is_sme" in kept else 0
     print(f"SCREEN after cleanup: {len(kept)}  (SME kept: {sme})")
+    if "is_sme" in frame:
+        sme = frame["is_sme"].fillna(0) > 0
+        print(f"SCREEN SME universe: {int(sme.sum())}, with Kite listing: {int((sme & frame['kite_token'].notna()).sum())}")
+        for r in cleanup.REJECT_RULES:
+            print(f"SCREEN SME reject {r['id']}: {int((reasons[r['id']] & sme).sum())}")
+    others = reasons.drop(columns=["illiquid"]).any(axis=1)
+    tv = frame["traded_value_1m_lakh"]
+    for cut in (25, 15, 10, 5):
+        n = int((~others & ~(tv < cut)).sum())
+        print(f"SCREEN kept if liquidity cut were {cut} lakh/day: {n}")
     screens = all_screens()
     for name, s in screens.items():
         try:
