@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "We improved our margins based on",
+   "whether it's better realizations, great operational eﬃciency, increased export.",
+   "But it also depends on a lot of factors like commodity",
+   "There are many of the competitors but we want to really diﬀerentiate"
+  ],
+  "reasoning": "Management credits better realisations for FY24 margin gains, but it gives no guidance, admits margins depend on commodity prices and mix, and sells mostly traded passive cabling into a market with many competitors. Evidence is a single 2024 AGM, so this is a middle score with low confidence."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "performance where revenue grew by 25% compared to the previous ﬁnancial year in",
+   "absolute numbers from 142.91 crores to 178.74 crores where your company delivered",
+   "despite the provision of Rs 7.26 crores towards the outstanding dues from one of our",
+   "what is the current order book for Q one? So, I'm quite sorry, I can't comment on this"
+  ],
+  "reasoning": "FY24 was a record year (revenue +25%, PBT +151%, zero debt, Rs44.6cr cash), but there is no guidance to test delivery against. A shareholder pointed to about Rs15cr written off or provided over two years on doubtful distributor accounts, and disclosure is thin (no order book, no outlook, expansion plans described only as 'on the drawing table')."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "company do see opportunities with growth in the data centre business and broadband",
+   "And I see on our Fiber products are multi-Fiber push on connectors",
+   "Fiber is going to really take oﬀ a growth perspective"
+  ],
+  "reasoning": "Data-centre build-out, fibre densification and enterprise networking give a real demand tailwind for structured cabling, but the legacy copper telecom business is in structural decline. The commentary is generic and not quantified."
+ },
+ "market_share_gain": {
+  "score": 4,
+  "confidence": "low",
+  "quotes": [
+   "Revenue from the IT networking business grew by",
+   "9.6% whereas the telecommunication business grew by 647% or that of the previous year",
+   "which has been on account of growth on its export business.",
+   "So, we have, we have which is close to around 1000 crores, we look at"
+  ],
+  "reasoning": "The core IT networking business grew only ~10% in FY24. The telecom jump came from intra-group exports of copper modules to parent-group entities, not from wins in the open market, and the documents give no share data. With FY24 revenue of about Rs179cr, ADC remains a small player in a market management sizes at about Rs1,000cr."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "The statutory auditors, SRBC and Co. LLP have expressed an unqualiﬁed",
+   "any pecuniary relationship or transactions with the",
+   "The ﬁrst question is regarding the related party transactions. So, what are we exactly",
+   "company. I would like to stick to ADC questions and restrict that."
+  ],
+  "reasoning": "The audit opinion is clean, there is no debt, and dividends are steady. Against that, ADC depends heavily on related-party purchases and exports through its MNC parent, two distributors made up 72% of revenue, a distributor went into insolvency, the parent changed (CommScope's CCS business went to Amphenol), and management declined to discuss the parent. Both MD&A extracts are directors'-report boilerplate, and the FY2026 one is partly garbled."
+ },
+ "summary": "ADC India Communications is a small Bangalore-based subsidiary of the CommScope connectivity business (now owned by Amphenol). It sells structured-cabling copper and fibre connectivity products for enterprise networks and data centres, plus copper voice modules for telecom, which it exports within the group. FY24 was a record year, with revenue up 25% to Rs178.7cr and PBT up 151%, aided by intra-group exports, and the company is debt-free with healthy cash. The outlook depends on data-centre and fibre demand and on the parent's sourcing decisions after the Amphenol acquisition, and the documents give little disclosure to judge it by.",
+ "red_flags": [
+  "High customer concentration: the top two distributors made up 72% of revenue",
+  "About Rs15cr written off or provided over two years for doubtful distributor dues, including Rs7.26cr for a distributor now in NCLT insolvency",
+  "Large related-party purchases and exports through the parent group; the telecom growth spike (+647%) came from intra-group exports",
+  "Change of ultimate parent (CommScope CCS sold to Amphenol) brought board changes and uncertainty over group sourcing and strategy",
+  "Very thin disclosure: no guidance, no order book, no quarterly commentary, and only a 2024 AGM transcript to go on",
+  "Largely a trading model, with limited manufacturing value-add as shareholders noted"
+ ]
+}

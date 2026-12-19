@@ -1,0 +1,62 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "In the same \nperiod, the management fee has grown from nearly INR136 crores to INR166 crores, which is \n23% growth rate on a Y-o-Y basis.",
+   "Our PAT yields are stable at around 0.72% of \nfee-paying AUM for us.",
+   "For institutional clients, in some cases we are able to get the full fee without the -- without any \ndistribution cost"
+  ],
+  "reasoning": "PAT yield on fee-paying AUM has held around 71-72bp and 77% of AUM comes from repeat clients, suggesting some franchise stickiness. But management fee growth (23%) lagged FPAUM growth (28%), distribution costs of ~60bp on the distributed half are material, and there is only one call to judge fee-rate durability."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Our total income for the first half of the year was INR616 crores, which was a 35% \ngrowth year-on-year.",
+   "Our PAT for the first half was INR169 crores, again a 35% growth from INR125 crores PAT",
+   "Our ROE \nhas improved to nearly 29.5%, up from about 25% a year ago.",
+   "So that number will be closer to INR20,000 crores to INR25,000 crores. I will request our \nfinance team to provide you that number."
+  ],
+  "reasoning": "H1 FY27 delivery is solid (income and PAT +35%, ROE ~29.5%, Infra Fund 1 fully exited at ~19% gross IRR), but this is the first call after the IPO, so there is no record of guidance versus delivery. Some answers on dry powder and fundraise split were vague and deferred to the finance team."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "the GDP ratio is 4% penetration for the alternative industry, \nwhich is significantly smaller when you look at the North American industry, which has almost \na 30% penetration.",
+   "it is clear that yield and income strategies are growing at a faster pace and will become nearly \n42% of the alternative industry, up from current 33%.",
+   "INR17 lakh crores of National Monetization Plan puts a good amount of asset availability"
+  ],
+  "reasoning": "Low penetration of alternatives in India, rising private wealth, wealth-manager-led asset allocation and the National Monetisation Pipeline give a long structural runway for yield/income alternatives. Industry figures are management's own study, and private credit/real assets are cyclical and competitive, so not higher."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "We are one of the largest alternative asset managers today in India and have a fee-paying AUM \nof nearly INR49,100 crores as on 30th September.",
+   "We have grown, as I said earlier, at a 23% CAGR on a \n3-year rolling basis",
+   "we have recently been awarded the Toll-Operate-Transfer, or TOT-19 \nbundle, which was part of the National Monetization Plan, where we won the bid at INR2,259 \ncrores."
+  ],
+  "reasoning": "FPAUM grew 28% YoY and ~23% 3-year CAGR with ~INR20,000 crore raised in H1 and the TOT-19 bid won, but no industry growth or share data is given to show it is outpacing the alternatives market, which management itself describes as growing fast."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Our FPAUM has risen from nearly INR26,000 crores in September 2024 to now nearly \nINR49,000 crores, which represents this 23% CAGR.",
+   "So given that it was actually achieved earlier, there was a forward period distribution cost which \nwould have amortized, which came directly into Q1. There is no VAR sharing with any \ndistributor.",
+   "Our aspiration is to distribute around 50% of our annual \nearnings on a long-term basis"
+  ],
+  "reasoning": "Documents contain no auditor, related-party or pledging information (the DRHP document is only a SEBI web listing page), so governance cannot be assessed properly. Points to watch: Edelweiss group parentage and fund-manager/fund conflicts, carry (VAR) income recognition, and a minor inconsistency in the stated FPAUM base period versus the quoted 3-year CAGR."
+ },
+ "summary": "EAAA India Alternatives (formerly Edelweiss Alternatives) is a newly listed alternative asset manager focused on income and yield strategies (special situations/private credit, infrastructure, commercial real estate, InvITs), with fee-paying AUM of about INR49,164 crore and total AUM of about INR95,000 crore. H1 FY27 income and PAT grew ~35% with ROE near 29.5% and PAT yield around 71-72bp of FPAUM, and management targets 20-30% medium-term FPAUM and PAT growth with 40-50% payout. The outlook depends on continued fundraising across flagship vintages, deployment of ~INR20,000-25,000 crore dry powder, and steady carry realisations, against fee-yield and distribution-cost pressure.",
+ "red_flags": [
+  "Only one post-IPO earnings call and no MD&A (the DRHP document is just a SEBI listing page), so there is no track record of guidance versus delivery",
+  "Management fee growth (23%) lagged fee-paying AUM growth (28%), suggesting some fee-yield compression or lag",
+  "Carry/variable additional returns are expected at 25-30% of PAT, which can be lumpy and depend on exits and accounting judgement",
+  "Distribution costs are amortised over fund life; early fund exits pull forward costs, as in Q1 FY27",
+  "Large gap between total AUM (~INR95,000 crore) and fee-paying AUM (~INR49,000 crore); dry-powder figure was not given precisely",
+  "Edelweiss group affiliation brings potential related-party and conflict-of-interest risk that the documents do not address"
+ ]
+}

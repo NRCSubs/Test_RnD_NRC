@@ -1,0 +1,63 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "• EBITDA Margin stood at 18.28% and 17.77% at the standalone and consolidated levels, respectively, in ",
+   "it is always a price gain which we do not like to really get into. ",
+   "Khushboo C. Doshi: Yes. So, domestic is not really encouraging margin, the margin comes from the export business ",
+   "are competing with the European players in the Indian market and market outside India as well. "
+  ],
+  "reasoning": "EBITDA margin rose from ~9% (FY23) and ~13.5% (FY24) to ~18% in FY25-FY26, helped by capacity utilisation, mix and a technology-led, cheaper-than-European offering, which suggests some brand and technology premium. But management concedes that domestic competition is aggressive and domestic margins are poor, and much of the gain came from operating leverage rather than demonstrated price increases."
+ },
+ "management_execution": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "Khushboo C. Doshi: So, for the coming years we would continue to maintain the growth of 12% to 15% and we have ",
+   "Khushboo C. Doshi: Well, we have done so far 14% and we feel that there would be an improvement by another ",
+   "growth of 17.59% at the standalone level and 35.72% at the consolidated level. The strong growth in ",
+   "successfully raised Rs. 160 crore through a QIP that closed on July 21, 2025, by issuing 1,46,78,900 equity "
+  ],
+  "reasoning": "Against 2024 guidance of 12-15% growth and a 2-3 point margin gain on ~14%, the company delivered revenue growth of 28.5% in FY25 and 17.6% (standalone) in FY26, with EBITDA margins of ~18%, beating both targets. It also completed an NSE listing, a Rs160cr QIP and the 60% Kohli acquisition. The latest transcripts in the documents date from 2024, so recent commitments cannot be checked against delivery."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "The Indian plastic industry is currently valued at approximately US$ 26.61 billion in 2025, with projections to ",
+   "leading to deferment of certain large export orders and elevated freight and logistics costs. Both export ",
+   " Looking ahead to FY27, management remains cautiously optimistic. While near-term headwinds such as "
+  ],
+  "reasoning": "Demand for plastics processing machinery is supported by flexible-packaging growth, agriculture, infrastructure (pipes) and renewable-energy (solar encapsulant) applications, with Indian plastics output projected to grow ~11% a year. Capital-goods demand is cyclical, though, and geopolitical disruption deferred large export orders in H2 FY26, while plastics regulation and Chinese competition in solar are longer-term constraints."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "sector we hold around 55% to 60% market share in the domestic market, and in the ",
+   "• Is a market leader in blown film lines, sheet lines, thermoformers and extrusion coating & laminating lines in ",
+   "to other players in this segment, the Company continues to be among the top performers in terms of growth ",
+   "growth of 17.59% at the standalone level and 35.72% at the consolidated level. The strong growth in "
+  ],
+  "reasoning": "The company holds a dominant ~55-60% share of domestic blown-film lines, and revenue has grown 18-29% a year for three years against ~11% industry growth, helped by new territories and sheet-line/thermoformer demand. The Kohli acquisition extends the range into printing and lamination. Share outside India is small, and the share claims are management's own, without third-party data."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "successfully raised Rs. 160 crore through a QIP that closed on July 21, 2025, by issuing 1,46,78,900 equity ",
+   " It was observed that, there was a delay of 1 (One) day in submission of Related Party Transactions pursuant to ",
+   "Khushboo C. Doshi: Sunil uncle, would you like to take this?"
+  ],
+  "reasoning": "Related-party transactions are stated to be at arm's length and immaterial, and the excerpts show no auditor qualifications or pledging. Concerns: the Rs160cr QIP diluted equity and cut RoNW from 25.9% to 17.9%, the secretarial auditor noted minor compliance lapses (late RPT filing, late newspaper publication), and management is family-run."
+ },
+ "summary": "Rajoo Engineers is a Rajkot-based maker of plastics extrusion machinery (blown film lines, sheet lines, thermoformers, extrusion coating/lamination), the domestic market leader in blown film, with exports to 70+ countries. Revenue has compounded strongly (FY24 +23.5%, FY25 +28.5%, FY26 +17.6% standalone and +35.7% consolidated including the newly acquired 60%-owned Kohli Printing) and EBITDA margins have expanded to ~18%, comfortably beating management's earlier 12-15% growth guidance. FY27 is guided cautiously because of geopolitical deferment of export orders and input-cost volatility, with growth expected from QIP-funded acquisitions, new high-throughput lines and packaging/agri/renewable demand.",
+ "red_flags": [
+  "Rs160cr QIP in July 2025 diluted equity (~1.47cr new shares) and cut RoNW from 25.9% to 17.9%",
+  "Geopolitical disruptions deferred large export orders in H2 FY26; exports are the main margin driver while domestic margins are weak",
+  "Concall transcripts available are dated (latest October 2024), limiting visibility on recent guidance and order book",
+  "Minor secretarial compliance lapses (one-day delay in RPT disclosure, late newspaper publication of results)",
+  "Capital-goods business with low pipeline conversion (~8-9%) and cyclical order flow; acquisition integration risk with Kohli"
+ ]
+}

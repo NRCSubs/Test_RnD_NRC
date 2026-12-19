@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "We also benefited from pyramid optimization and price increases.",
+   "15.4%, a degrowth of 4.8% quarter-on-quarter from 20.2% in Q4 2026.",
+   "efficiencies. So yes, in the 20% cases, we share partly the gains with them, partly we keep",
+   "renewal this year due to direct MS relationship"
+  ],
+  "reasoning": "International services margin rose to ~20% in Q4 FY26 helped partly by price increases, but slid back to ~15.5% in Q1-Q2 FY27 on wage hikes, ramp delays, AI proof-of-concept spend and CSP bundle costs, and some clients demand a share of AI productivity gains. The domestic Microsoft/hyperscaler reselling business is a thin-margin channel exposed to OEM go-to-market changes, so pricing power is limited."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "I think you can calibrate us to be in the 18% to 21% type company range",
+   "at 15.5% and growth of 0.1% quarter-on-quarter from 15.4% in Q1 2027.",
+   "Since Samir Dhir expressed his inability to extend his",
+   "includes impact of unexpected delay in large deal ramp-up."
+  ],
+  "reasoning": "In Feb 2026 management guided an 18-21% international EBITDA band with no sharp decline, yet margins fell to ~15.4-15.5% within two quarters; large-deal ramp-ups were delayed, repeated 'back to growth' calls on top clients have not materialised, and the CEO left at contract end. FY26 PAT still grew ~19% in international services and the domestic business returned to gross-contribution growth as promised by Q2 FY27."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "~60% of pipelines are driven by Cloud and Data",
+   "AI-led pipeline is Rs.358 million",
+   "Enterprises are increasingly moving from experimentation to adoption, creating demand for",
+   "term? So your investors are really very worried about the impact of AI on IT services"
+  ],
+  "reasoning": "Cloud, data and AI modernisation spend and India cloud adoption (AWS, Google Gemini partnerships) provide demand, and AI-led orders are ~25% of the order book. Against this, discretionary IT budgets are under pressure, AI is deflationary for services effort, and Microsoft's shift to direct relationships has hurt the domestic reselling channel."
+ },
+ "market_share_gain": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "FY2026 our international services dollar revenue stood at $328.4 million, a degrowth of 2.1%",
+   "around 0.9% year-on-year. In constant currency terms, it represents a growth of 1.2% quarter-",
+   "Top 10 clients contributed revenue share of 51% in Q2 2027.",
+   "The Company added 23 new"
+  ],
+  "reasoning": "International USD revenue fell 2.1% in FY26 and grew only ~1% YoY in Q2 FY27, with repeated declines at the top TMT (Microsoft) account, a large BFSI client and a large retail client; this trails the broader Indian IT services peer group. Some new logos, large deals in BFSI/HLS and mid-size account scaling are positives but have not yet shown up as share gains."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "the Board had to take a call on the succession.",
+   "Top 10 clients contributed revenue share of 51% in Q2 2027.",
+   "There is something on which we do not have control, and we have",
+   "Forex fluctuation alone has impacted almost Rs.28 Crores on our"
+  ],
+  "reasoning": "The documents show no auditor qualifications, related-party issues, pledging or dilution, and the board openly explained the CEO succession; the company is professionally run. The score is held at 7 with low confidence because governance disclosures are thin in these excerpts, there was abrupt CEO turnover, client concentration is high, and forex swings materially move reported PAT."
+ },
+ "summary": "Sonata Software runs an international IT services business focused on Microsoft-ecosystem, cloud, data and AI-led modernisation (TMT, BFSI, HLS, retail) plus a large, thin-margin Indian software reselling and multi-cloud services business. FY26 consolidated revenue grew 5% with international USD revenue down 2%, and after margins briefly reached ~20%, international EBITDA fell to ~15.5% in H1 FY27 under a new CEO amid top-client ramp-downs and AI investments. The outlook depends on converting a growing AI-led pipeline and restoring margins, with high client concentration and Microsoft channel changes as key risks.",
+ "red_flags": [
+  "International EBITDA fell from ~20% to ~15.5% within two quarters of management guiding an 18-21% band",
+  "Repeated revenue declines at the top TMT (Microsoft) account plus large BFSI and retail client ramp-downs; top 10 clients are ~51% of revenue",
+  "CEO Samir Dhir left at contract end in 2026; new leadership is still resetting strategy",
+  "Domestic business hurt by Microsoft moving a large client to a direct relationship; OEM go-to-market changes are outside the company's control",
+  "Q2 FY27 consolidated PAT declined year-on-year, and forex swings of ~Rs28cr materially affected quarterly profit",
+  "Management declined to give a steady-state margin range after missing the prior one"
+ ]
+}

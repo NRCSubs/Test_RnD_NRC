@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "priced very, very aggressively, and we are also a little bit surprised.",
+   "It's quality, time and then cost comes",
+   "talk about H1B like $100,000 and so on, no customer is willing to pay that.",
+   "Our EBITDA margin for the quarter was 21.9%, a 70 basis point"
+  ],
+  "reasoning": "Tata Elxsi sells specialised design and ER&D work in regulated domains where quality ranks above cost and it runs a ~90/10 offshore model, which supports premium positioning. But EBITDA fell from about Rs1,046cr (FY24) to Rs847cr (FY26), with margin sliding to ~22% from much higher levels; some rivals are pricing aggressively, and visa and wage costs cannot be passed on."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "a year-on-year growth of 0.8%. For the FY,",
+   "Manoj Raghavan: No, so our aspiration continues to be the same. We just need our healthcare business also to",
+   "Then we have in this quarter around 150 bps of one-off costs or short-term costs.",
+   "We reported an EBITDA of INR 231.4 crores, growing 7.1% quarter-on-quarter and"
+  ],
+  "reasoning": "The company gives no formal guidance, but its growth and margin aspirations went unmet: FY26 revenue grew 0.8%, healthcare fell 10.7%, and Q1 FY27 margins were hit by repeated 'one-off' transition and retention costs. Execution improved in Q2 FY27 with growth across all three verticals and a 70bp margin gain despite wage hikes, and a pivot toward OEMs and large deals is gaining traction."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "shifting our exposure away from Tier-1 manufacturers towards Original Equipment Manufacturers (OEMs)",
+   "reducing the overhang of capital expenditure and rapid expansion from prior years, there is an elevated focus on",
+   "Europe continues to be soft. There are large deals and opportunities, but again with deal closures",
+   "enterprises are committing AI budgets meant for enterprise transformation, not necessarily only for R&D, right?"
+  ],
+  "reasoning": "Software-defined vehicles, OEMs bringing platforms in-house, ER&D offshoring and GCC demand are real structural drivers, and AI and regulated medtech create new work. These are offset in the near term by weak European auto decision-making, cost-focused consolidation in media and telecom, and AI budgets crowding out discretionary R&D spend."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "grow our market share among our key customers as we reposition ourselves",
+   "the OEM segment increased from 30% a few years ago to around 75% in",
+   "Company added more than 10 new customers in this period",
+   "The transportation vertical reported a quarter-on-quarter growth of 2% in constant currency"
+  ],
+  "reasoning": "Tata Elxsi has won multi-year OEM deals (Mercedes-Benz R&D India, European SDV, Japanese and US OEMs, Terumo, Bayer) and claims wallet-share gains at key media clients, with OEMs now ~75% of transportation revenue. But overall revenue was flat in FY26, it kept losing business at Tier-1 suppliers, and constant-currency growth in Q2 FY27 was only 2.3%, so outright share gains are not demonstrated."
+ },
+ "governance": {
+  "score": 8,
+  "confidence": "low",
+  "quotes": [
+   "As a policy, and in general, we don't",
+   "Includes one-time exceptional item due to new labour code",
+   "Utilization is about 78%. So we have sort of moved up from the last quarter.",
+   "Rishi Mody: Okay, got it. And finally, just one request if you could start mentioning this, the utilization rate"
+  ],
+  "reasoning": "A Tata-group company with a debt-free, professionally run structure, and the excerpts show no related-party concerns, pledging, dilution or auditor remarks; exceptional labour-code costs were clearly called out. Confidence is low because the documents carry little explicit governance disclosure, and some operating metrics such as utilisation are given only when analysts ask."
+ },
+ "summary": "Tata Elxsi is a design-led engineering R&D services firm serving automotive and transportation OEMs (~55% of revenue), media and telecom, and healthcare and life sciences, delivered mainly offshore from India. After two weak years (FY26 revenue +0.8%, EBITDA margin down to ~22.5% with healthcare and Tier-1 auto declines), Q2 FY27 showed broad-based sequential growth and margin recovery on large OEM and media deal ramp-ups. The outlook depends on converting delayed European auto deals, rebuilding healthcare and restoring margins through utilisation and pyramid fixes, against AI-driven pricing pressure.",
+ "red_flags": [
+  "EBITDA declined from ~Rs1,046cr in FY24 to ~Rs847cr in FY26; margins compressed sharply from historical levels",
+  "Repeated 'one-off' costs (transition, retention, customer-specific, subcontractors) hit margins in consecutive quarters",
+  "Healthcare & Life Sciences revenue fell 10.7% in FY26 after large regulatory programmes ended",
+  "Continued shrinkage of Tier-1 auto supplier business; European OEM deals delayed",
+  "Competitors pricing aggressively, possibly on assumed GenAI productivity, pressuring deal economics"
+ ]
+}

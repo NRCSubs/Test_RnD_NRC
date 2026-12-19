@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "we have got the price revision from all customers almost after 7-8",
+   "You understand? But locally, because the price of Parker fittings is exactly double our price. ",
+   "19.6% in Q1 to 23.8% in Q2. This reflects improved operating performance, better cost ",
+   "And Just about 25% of the previous amount is yet to be recovered. "
+  ],
+  "reasoning": "OEMs accepted a raw material and conversion-cost price revision and margins recovered from 19.6% in Q1 to 23.8% in Q2, while the company is priced at about half of Parker, a low-cost position in a critical part that is 1-2% of equipment cost. Price revisions come only every 7-8 years and with a one-to-two-quarter lag, so pricing is negotiated with OEMs rather than set by the company."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "at minimum at 25% to 30%. PAT will keep on going up by about 25% to 30%, top line will ",
+   "Hemant Mondkar: No, no. This year we'll be growing at about 18% to 20%. And, according to me, now with the ",
+   "EBITDA margin will be maintained at about 24% to ",
+   "particular sales, so in terms of the percentage, employee expenses will remain at the rate of 12% "
+  ],
+  "reasoning": "Q2 recovered strongly (revenue +22%, EBITDA margin 23.8%) and H1 revenue grew 18%, roughly in line with the 20% revenue guide, while the US subsidiary and warehouse were set up as promised. But Q1 margins (19.6%) missed the 24-25% guide, the 25-30% PAT growth guide became fuzzy and was walked back to about 18-22% growth on the next call, and the Q1 shortfall was explained by a sales cut-off shift. As a newly listed company it has only two quarters of public record."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Although the business in India is ",
+   "growing at about 7%, 8%, we will grow at 20%, because we will be getting more SOBs, share ",
+   "very high, and we are almost about 25% cheaper on landed prices to Europe. So, that gives us a ",
+   "Yes. And that will be continuous because basically fundamentally because of the tariff situation "
+  ],
+  "reasoning": "End markets (construction equipment, tractors, injection moulding) grow only 7-8% a year in India, but sourcing from India by global OEMs and its cost advantage into Europe and the US aftermarket are real structural drivers. US tariffs have flattened US growth and the tractor cycle is softening, so tailwinds are moderate."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "competitor is less than half our turnover. So, we are enjoying this leading position in the market. ",
+   "So, year-on-year, roughly, we are adding about 2 to 3 OEs. And then they start with 0%, and ",
+   "Hemant Mondkar: We have already started with about three plants now. Four plants have approved our samples ",
+   "Hemant Mondkar: Total business as of today, we are at about 12% of the total turnover is with John Deere. "
+  ],
+  "reasoning": "It is the domestic leader at more than twice the size of the next competitor, adds 2-3 OEMs a year with rising share of business, and is approved across John Deere's US plants, growing about 18-22% against a 7-8% market. New wins such as Tata Hitachi and Sany are slow to ramp, and the evidence is management's own claims rather than third-party share data."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "as volumes scale up. Following our IPO, the as sir said, company has raised INR135.7 crores, ",
+   "including INR60 crores through the fresh issue. ",
+   "As you all know, my son, my elder son, is in USA, so he will be taking care of that business. He ",
+   "revenue from operations grew by 32% year on year to INR60.9 croress, reflecting healthy "
+  ],
+  "reasoning": "More than half of the Rs135.7cr IPO was an offer for sale, so promoters monetised a large stake at listing, and the new US subsidiary will be run by the CMD's son, a related-party arrangement to watch. The CMD quoted 32% Q2 growth while the CFO reported 22%, and a Q1 sales cut-off shift was used to explain weak numbers; the documents have no auditor, pledging or related-party disclosures."
+ },
+ "summary": "Hy-Tech Engineers is a 1978-founded, vertically integrated maker of hydraulic fittings (about 11,000 SKUs) for construction-equipment, tractor and injection-moulding OEMs in India, with about 30% exports, mainly to the US aftermarket and John Deere. After listing in September 2026 it reported H1 FY27 revenue up 18% to Rs103.9cr, with EBITDA margin recovering to 23.8% in Q2 once a delayed OEM price revision came through. Management targets about 20% growth towards Rs500cr revenue in 4-5 years through IPO-funded automation capex, a US warehouse subsidiary, stainless steel double ferrule fittings and new OEMs, though US tariffs and a slow ramp-up of new customers are near-term drags.",
+ "red_flags": [
+  "Large offer-for-sale component in the IPO (Rs135.7cr raised, only Rs60cr fresh issue)",
+  "Guidance drift: 25-30% PAT growth and 24-25% EBITDA margin promised in Q1, against a 19.6% Q1 margin and growth later restated at 18-22%",
+  "Conflicting figures on the same call: the CMD cited 32% Q2 revenue growth while the CFO reported 22%",
+  "Q1 weakness attributed to a sales cut-off shifted into the next quarter",
+  "New US subsidiary to be run by the promoter's son (related-party and succession concentration)",
+  "US tariffs have flattened growth in the largest export market; John Deere is about 12% of revenue"
+ ]
+}

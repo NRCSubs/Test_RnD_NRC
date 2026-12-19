@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "In terms of exports, we pass on complete freight cost to the end user. We don't have to bear",
+   "either absorb it if the implication is not too high or, if it is very high, inform the customer and",
+   "nature. Considering the multinationals, of course, today they are aware of our pricing, they might",
+   "As of September 2026, we held 21 UL listed certifications and 87 FM approved certifications. "
+  ],
+  "reasoning": "UL/FM certifications, end-user approvals and qualification cycles create switching costs, and export freight is passed through. But H1 FY27 EBITDA margin slipped to about 28.4% from about 29.9% as bronze, steel and freight costs could not be priced in immediately, and the company competes with multinationals mainly on price and lead time, so pricing power looks moderate rather than strong."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "2 of financial year '27 stood at INR127 crores, marking a year-on-year, Y-o-Y growth of 29%. ",
+   "For H1 '27, revenue from operations stood at INR236.3 crores compared with INR192.9 crores ",
+   "Estate, Thane. It is expected to be completed by end of November, this month, basically. ",
+   "procedural or technical aspect in our application that led to refusal from MPCB. We don't have "
+  ],
+  "reasoning": "H1 FY27 revenue grew 23% and operating cash flow was Rs71cr, but this is the first call as a listed company, so there is no record of guidance against delivery. The MPCB refusal for the new Jalgaon sheds, put down to a procedural error in the application, is an execution slip, and the reliance on a heavy Q4 to meet the full-year target is still to be tested."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "The Indian fire protection equipment market ",
+   "expanded at a CAGR of 12% between fiscal 2020 and 2026 to INR109 billion, outperforming ",
+   "The growth is being driven by urbanization, industrial and infrastructure development, rising ",
+   "safety awareness, and stricter regulatory requirements. Investments in manufacturing, "
+  ],
+  "reasoning": "The industry report figures show the Indian market growing 10-12% a year, driven by stricter fire-safety regulation, industrial capex, data centres and warehouses, with a move away from fluorinated foam creating a product-upgrade cycle. Tailwinds are steady and structural but rest on a company-commissioned industry report and on cyclical project capex."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "So, we could expect around 5%-",
+   "6% higher export contribution compared to last year. And in fact, we see good demand in the ",
+   "So, currently we have got two approvals from Aramco. One is for sprinklers and all sprinkler-",
+   "We have also started our supply to the US; we have just begun, but the US is also one of the "
+  ],
+  "reasoning": "H1 growth of 23% is roughly twice the 10-12% industry growth rate, and the company is adding Aramco approvals, a Saudi subsidiary, a start in the US and new UL-certified pre-action and fluorine-free foam products. There are no market-share figures, the order book is only about Rs79cr, and about 35% of revenue is contract-manufactured goods, so the evidence is indicative rather than proven."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "MANAGEMENT: MR. MIHEER GHOTIKAR – WHOLE-TIME DIRECTOR – ",
+   "MRS. PARIKA GHOTIKAR – WHOLE-TIME DIRECTOR – ",
+   "So, considering the confidentiality of some of the data, I would not split into separate end users. ",
+   "Could you share some colour on the evolving competitive landscape around the "
+  ],
+  "reasoning": "The prospectus document is only a SEBI web listing page with no content, so there is no information on related parties, pledging, auditor remarks or IPO use of proceeds. The company was newly listed in late 2026 with a promoter-family-run management team, and disclosure on the call was selective (it declined to give a sector split and gave no numeric guidance), so governance is scored as middling with low confidence."
+ },
+ "summary": "HD Fire Protect is a Thane/Jalgaon-based maker of UL/FM-certified fire protection equipment (sprinklers, alarm and deluge valves, foam, monitors, nozzles and gas suppression) that sells to contractors and EPC firms, about 75% for industrial projects, with about 36% of revenue from exports. After its late-2026 IPO it reported H1 FY27 revenue up 23% to Rs236cr with EBITDA of Rs67cr, though margins dipped on metal and freight costs. Growth is to come from data-centre pre-action systems, fluorine-free foam, Saudi Aramco approvals and localisation, and new export markets, against an India market growing 10-12% a year and a heavy dependence on Q4 execution.",
+ "red_flags": [
+  "Maharashtra Pollution Control Board refused approval for the new Jalgaon sheds, attributed to a procedural error in the application",
+  "About 35% of revenue comes from contract-manufactured products sold under the company's brand",
+  "H1 FY27 EBITDA margin fell to about 28.4% from about 29.9% on raw material and freight costs that were not passed on in time",
+  "The order book of about Rs79cr is small against an implied full-year revenue of Rs580-590cr, and 55-60% of revenue depends on H2 and Q4",
+  "Newly listed with no record of disclosures; the DRHP/prospectus text in the documents is only a navigation page"
+ ]
+}

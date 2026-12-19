@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "The overall channel business gross margins are in the range of 6% to 7%,",
+   "and enterprise business are in the range of 2% to 2.5%. So, the blended gross",
+   "is introduced in the month of January. By the end of December, the product would -- price",
+   "So, my EBITDA margin is 0.2%. You..."
+  ],
+  "reasoning": "Roughly 85% of revenue is low-margin distribution (gross margin 2-7%, implied EBITDA about 0.2% outside the brand business) and faces 15-20% annual price erosion in electronics. The licensed Honeywell brand earns 15-16% EBITDA but needs heavy marketing (14-20% of sales) in contested categories such as air purifiers, so overall pricing power is weak."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "on an average we feel that we should be around 35 days. Okay. So",
+   "was 51 days and in a standalone basis, and which has gone up to 58 in the first",
+   "close to INR360 crores, INR370 crores at the end of the year, and that's what",
+   "Abhijit Kanvinde: And this is the first year after 2, 3 years, or 4 years, I think that the revenue has been flatter."
+  ],
+  "reasoning": "H1 FY26 was strong (income Rs1,057cr, PAT Rs29cr) and the FY26 PAT aim of about Rs60cr looks on track. However, the promise to cut working capital to ~35 days was followed by a rise to 58 days, Honeywell growth of 70-80% a year became a ~43% guide, the distribution business was flat in FY25, and management avoids hard guidance. Asset-light discipline and conservative expensing of design and certification costs are positives."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "in India now at a CAGR of almost 17%, 18% is growing.",
+   "Railways have already floated a tender worth almost INR24,000 crores plus to",
+   "For example, air purifier is going at a 24%-25% CAGR.",
+   "center space is booming and in the Honeywell we have the structured cabling"
+  ],
+  "reasoning": "Air purifiers, STQC-driven Make-in-India surveillance and data-centre structured cabling are growing categories, and Middle East/SE Asia consumer demand helps. But CNL is mostly a distributor and licensee in these markets, the core electronics distribution market suffers price erosion, and BIS/STQC rules add friction as well as opportunity."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Ketan Patel: Only the brand Honeywell, we did Rs 255 crores.",
+   "In the IT accessories space, our HDMI cables are kind of",
+   "But if you now see my air purifiers, for example, I am almost at 12,000 to 13,000 reviews. And",
+   "so the distribution business has been very flat this year. A couple of things are there, right?"
+  ],
+  "reasoning": "The Honeywell licensed business grew from ~Rs170cr to Rs255cr in FY25 and ~Rs148cr in H1 FY26 across about 13 countries, and it claims category leadership in HDMI cables and air-purifier reviews. Against that, the larger distribution business lost ~Rs200cr of enterprise sales and was flat, there is no share data, and audio products had poor reviews."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "FY '24 there was an outlier of sale of Ckart, which contributed to higher reported profits. While",
+   "Kong, namely Creative Peripherals and Distribution Limited (100% wholly owned Subsidiary) and",
+   "Ketan Patel: So currently, the contract with Honeywell is up till 2017 end. Honeywell, they",
+   "So we had that policy of not depreciating it over two, three years. We used to, you know, charge"
+  ],
+  "reasoning": "The MD&A extracts are boilerplate and say nothing on auditors, pledging or related parties. Accounting looks conservative (product development and certification costs are expensed), but there is a Hong Kong subsidiary structure plus a 49% associate, FY24 profit was boosted by the Ckart sale, and the Honeywell licence renewal date was described inconsistently (December 2025 in May, end-2027 in November)."
+ },
+ "summary": "Creative Newtech is a Mumbai-based electronics distributor (market-entry/enterprise and channel distribution) that is shifting toward a brand business built around its Honeywell consumer-electronics licence (air purifiers, IT accessories, audio, structured cabling) across about 40 licensed countries, plus a CyberPowerPC JV. FY25 consolidated revenue was about Rs1,801cr with PAT of Rs53cr, and H1 FY26 revenue rose to Rs1,057cr with PAT of Rs29cr; management targets a 50:50 brand/distribution mix by 2029 and 4.5-5% PAT margins. The outlook depends on scaling the brand business and an own-brand launch while distribution margins stay razor-thin and receivables and working capital rise.",
+ "red_flags": [
+  "Standalone receivables doubled from Rs208cr to Rs440cr in H1 FY26 and the working-capital cycle rose to 58 days, against a stated target of ~35 days",
+  "Heavy dependence on a single licensed brand (Honeywell); the licence renewal timing was stated inconsistently and Honeywell is splitting into separate companies",
+  "Distribution business (most of revenue) earns about 0.2% EBITDA ex-brand and was flat in FY25 after losing ~Rs200cr of enterprise sales",
+  "Most products are made in China, exposing the company to tariffs, BIS/STQC certification and Make-in-India rules",
+  "Overseas Hong Kong subsidiaries and a 49% associate complicate the structure; FY24 profit included a one-off gain from the Ckart sale",
+  "No formal guidance; marketing spend is expected to stay at 14-20% of brand sales, and plans include unspecified brand acquisitions"
+ ]
+}
