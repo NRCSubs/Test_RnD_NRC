@@ -31,10 +31,15 @@ def map_instruments(companies: list[dict], nse: list[dict], bse: list[dict]) -> 
               if i.get("segment") == "BSE" and i.get("instrument_type") == "EQ"}
     out = {}
     for c in companies:
-        if c.get("nse_symbol") and c["nse_symbol"] in nse_eq:
-            out[c["symbol"]] = ("NSE", nse_eq[c["nse_symbol"]])
-        elif c.get("bse_code") and str(c["bse_code"]) in bse_eq:
-            out[c["symbol"]] = ("BSE", bse_eq[str(c["bse_code"])])
+        # Screener's own symbol is the NSE symbol, or the BSE code for BSE-only stocks. Use it
+        # when the company page gave neither code (common for SME listings).
+        sym = str(c["symbol"])
+        nse_sym = c.get("nse_symbol") or (None if sym.isdigit() else sym)
+        bse = str(c["bse_code"]) if c.get("bse_code") else (sym if sym.isdigit() else None)
+        if nse_sym and nse_sym in nse_eq:
+            out[c["symbol"]] = ("NSE", nse_eq[nse_sym])
+        elif bse and bse in bse_eq:
+            out[c["symbol"]] = ("BSE", bse_eq[bse])
     return out
 
 

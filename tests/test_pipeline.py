@@ -149,3 +149,11 @@ def test_map_instruments_finds_sme_series():
     comps = [{"symbol": s, "nse_symbol": s, "bse_code": None} for s in ("EMRG", "T2T", "BOTH")]
     assert kite_src.map_instruments(comps, nse, []) == {
         "EMRG": ("NSE", 31), "T2T": ("NSE", 32), "BOTH": ("NSE", 33)}
+
+
+def test_map_instruments_falls_back_to_screener_symbol():
+    nse = [{"tradingsymbol": "SIMCA-ST", "instrument_token": 41, "segment": "NSE", "instrument_type": "EQ"}]
+    bse = [{"exchange_token": 544971, "instrument_token": 42, "segment": "BSE", "instrument_type": "EQ"}]
+    comps = [{"symbol": "SIMCA", "nse_symbol": None, "bse_code": None},
+             {"symbol": "544971", "nse_symbol": None, "bse_code": None}]
+    assert kite_src.map_instruments(comps, nse, bse) == {"SIMCA": ("NSE", 41), "544971": ("BSE", 42)}
