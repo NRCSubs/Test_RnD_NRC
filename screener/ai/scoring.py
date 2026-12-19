@@ -86,7 +86,7 @@ def extract_mdna(text: str, limit: int = MAX_DOC_CHARS) -> str:
 def is_useful(text: str) -> bool:
     """Drop pages that are only website navigation (e.g. SEBI prospectus listing pages)."""
     t = (text or "")[:20000].lower()
-    return len(text or "") > 3000 and not ("securities and exchange board of india" in t and "public issues" in t
+    return bool((text or "").strip()) and not ("securities and exchange board of india" in t and "public issues" in t
                                             and "management discussion" not in t)
 
 

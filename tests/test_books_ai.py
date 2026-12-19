@@ -80,3 +80,9 @@ def test_submit_and_collect_round_trip():
     f = rules.load_frame(e)
     assert f.loc["A", "ai_overall"] == 7
     assert scoring.submit(e, client, ["A"], 10) == 0  # scored recently, so not resubmitted
+
+
+def test_sebi_navigation_pages_are_skipped():
+    nav = "Securities and Exchange Board of India ... Public Issues ... Draft Offer Documents " * 50
+    assert not scoring.is_useful(nav)
+    assert scoring.is_useful("Management Discussion and Analysis: demand grew 12%")
