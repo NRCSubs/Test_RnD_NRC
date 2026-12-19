@@ -1,0 +1,67 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "But unfortunately, in India, the Carboplatin NPPA price is INR2850 and the costings which company are getting with Carboplatin is around INR2300, INR2400 as on today.",
+   "the gross margin has increased from 52% to 55% and EBITDA margin also has increased from 21.1% to 22.5%.",
+   "our branded businesses have close to 70% gross margins. Our CMO business is closer to 51 -- 50%",
+   "if we exclude the other income, then the margin is 22%. And if we include other income, then margin is 23.18%."
+  ],
+  "reasoning": "Branded oncology carries ~35% segment EBITDA and gross margins edged up, but much of the injectable portfolio sits under NPPA price control: the company had to cut back carboplatin/platin supply because the ceiling price left no margin. CDMO (the largest segment) earns only 15-18% EBITDA, and headline margins include FD interest income."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "So, actually, we never gave Rs.450 crores. We said we will continue to grow at 20% to 25%.",
+   "During the year, Company’s consolidated Revenue increased by 7.37% i.e. from Rs. 36,879.23 lakhs to Rs.39,600.54 lakhs.",
+   "To conclude, we accept that the growth expected last year was not at all encouraging for the entire company.",
+   "the entire fund is being placed in the FDs. We are still seeking an opportunity to utilize that fund"
+  ],
+  "reasoning": "FY26 badly missed the 20-25% growth guidance: consolidated revenue rose ~6-7% and PAT fell, exports dropped 11% on tender slippage, CDMO was flat and the Derma timeline slipped. Management acknowledged the miss and H1 FY27 recovered (+29%, helped by the Nivian acquisition). Preferential-issue money sat in FDs for over a year and a land purchase for an R&D office was later dropped, which reflects weak capital-allocation discipline."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Plus oncology business will never be slow down.",
+   "Because the market itself is growing at maybe 15%, 10% to 15%.",
+   "this market is growing at the rate of around 17% CAGR.",
+   "The cosmetology and dermatology market is growing at a CAGR of 14% annually."
+  ],
+  "reasoning": "Indian oncology demand is structurally rising (10-15% market growth), outsourcing of cytotoxic manufacturing favours specialised CDMOs, and IVF and aesthetics are growing in the mid-teens. Offsets are NPPA price controls on key injectables and dependence on Chinese KSMs and tender-driven export markets."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "And when we are trying to do a 20%, 22%, we are taking market share from other incumbents.",
+   "The branded sales grew from INR103 crores to INR123 crores, that is by 20%.",
+   "Beta has finally got a breakthrough in Tata Hospital and we have got their some brands approved in this H1 FY27.",
+   "After the launch of our brand, the total market size is now more than INR 16 crores, out of which we have the lion share."
+  ],
+  "reasoning": "Own-brand oncology has grown 20-25% for several years against a 10-15% market, with NDDS first-launches, new institutional wins and new CDMO partners. However branded growth slowed to 17% in H1 FY27, exports fell in FY26 and CDMO growth is typically only 5-10%, so share gains are concentrated in one segment."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "The Statutory Auditor Report does not contain any qualification or reservation or adverse remark.",
+   "the balance amount of INR 48,57,78,613 was discharged through the issuance and allotment of 2,83,668 equity shares",
+   "Mr. Varun Batra, Managing Director 1,51,00,000.00 - 49.05",
+   "There were no materially significant Related Party Transactions entered by the Company with Promoters, Directors, Key Managerial Personnel"
+  ],
+  "reasoning": "Clean audit report, no material related-party transactions and moved from SME to NSE main board. Negatives are steady equity issuance (bonus, preferential CCDs at Rs1,653, share-swap for Nivian, ESOP approval) and two promoter MDs each paid Rs1.51cr (49x median), plus the pattern of disputing previously reported guidance."
+ },
+ "summary": "Beta Drugs is a Panchkula-based oncology specialist spanning own-brand cytotoxic formulations, oncology CDMO for large Indian pharma, exports to ~45 emerging markets, oncology APIs (Adley Lab), a small dermatology/cosmetology arm and, from April 2026, the Nivian IVF business. FY26 was weak (consolidated revenue +6-7%, PAT down) due to platin supply/price-control issues and delayed export tenders, but H1 FY27 revenue rose ~29% with a 23% EBITDA margin including other income. Management targets 20-25% annual growth, about Rs535cr in FY27 and ~Rs900cr by FY30, based on exports, NDDS launches, Nivian and backward integration into KSMs, though its record of meeting guidance is mixed.",
+ "red_flags": [
+  "FY26 consolidated growth of ~6% versus 20-25% guidance; management later denied having given a specific revenue number",
+  "Reported EBITDA margins include FD interest and other income; core margin is ~22% (19.7% in FY26)",
+  "NPPA price caps made platin injectables unviable, and supply of platin APIs from one or two domestic makers is constrained",
+  "Repeated equity issuance: bonus, CCD preferential issue, share swap for the Nivian acquisition, ESOP scheme approved",
+  "Rs117cr preferential proceeds largely parked in FDs; a land purchase for an R&D/corporate office was abandoned and is to be sold",
+  "Export revenue is tender-driven and lumpy (fell 11% in FY26); receivables rising to ~116 days with slow government payers",
+  "Dependence on Chinese KSMs until the in-house intermediate plant is commercialised"
+ ]
+}

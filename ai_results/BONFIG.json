@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "we have seen commodity price increase in the market, and we went and took some sales actions, phased price actions.",
+   "If you look at our margin trajectory, moved from 15.5% in 2023 to 18.4% in 2025.",
+   "Customer, if they are to shift, it's not just getting an alternate source, they have to go through the entire process again.",
+   "around 3.5% is coming from price and products."
+  ],
+  "reasoning": "EBITDA margin rose steadily from 15.5% (2023) to 18.4% (2025) and 19.7% in 9M CY26 while phased price increases were taken through a commodity upcycle, and co-engineered platforms create real switching costs. Part of the CY26 margin is forex and inventory lag that management itself says will fade, and a 6% royalty to the parent caps margin, so not higher."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "growth of 14.5% without a single year of decline, even during COVID.",
+   "If you look at last three years, our growth was less than 10%.",
+   "For CY26, we expect our revenue growth to be around 20%.",
+   "Entire funding will come with the internal accrual as we are positive cash company."
+  ],
+  "reasoning": "Long record of uninterrupted growth, self-funded capex and conservative guidance (20% CY26 growth vs 22.8% in 9M; 18.5% margin vs 19.7% run-rate), but this is the maiden post-IPO call so there is no listed guidance-vs-delivery history, growth was sub-10% for the three years before CY26, and the heavy-duty plant announced for 2025 is now slated for 2027."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "India has installed wind capacity of around 56 gigawatts as of financial year 2026. And we have a target of 100 gigawatts by 2030.",
+   "Union Budget 2026-2027 allocated INR12.2 lakh crores towards infrastructure",
+   "there is a supply chain diversification happening across the world, especially away from China",
+   "As you noticed, global market is not growing that great"
+  ],
+  "reasoning": "Exposure to wind capacity addition, infrastructure capex (off-highway) and manufacturing capex/automation, plus China+1 export sourcing, gives broad-based policy-supported demand. Global end-markets are sluggish, wind is lumpy (largest US customer down 30%) and industrial capex is cyclical."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "about 25% market share in low and medium-duty gearboxes for industrial automation segment, about 32% in off-highway mobility drives, and more than 50% in wind drives among domestic manufacturers.",
+   "Off-highway mobility industry grew by a solid rate of 54.9%, yoy",
+   "we are growing because we are gaining some new customers and growing with them.",
+   "of the total business nine months, 5% is coming from new programs."
+  ],
+  "reasoning": "Market leader in all three verticals, with new off-highway programme wins (e.g. John Deere), European wind wins offsetting GE's decline, and exports up ~40% against a flat global market. Share figures are management claims without trend data, and only ~5 points of 9M growth came from new programmes."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "We have a fixed rate of 6% royalty on specified products, and effective royalty works out to 4.4%, 4.5% of our sales",
+   "Exports to group entities around 21%, and 30.6% is the total exports.",
+   "Further, several key functions, including IT, group procurement, corporate marketing, corporate finance, are centralized at the group level",
+   "See, I think that was a misquoted news, if I can say so."
+  ],
+  "reasoning": "MNC-parented, net-cash company with no visible auditor or pledging issues, but meaningful related-party flows: ~4.5% of sales as royalty to the parent, about two-thirds of exports sold to group entities, and centralised group services. The annual-report document is only a SEBI listing page, so governance evidence is thin."
+ },
+ "summary": "Bonfiglioli Transmissions is the Indian arm of Italy's Bonfiglioli Group, making industrial gearboxes, off-highway mobility drives and wind turbine yaw/pitch drives, and claims leadership in all three Indian segments. In its first quarter as a listed company (Q3 CY26) revenue grew 30% and 9M EBITDA margin reached 19.7%, driven by off-highway programme wins, industrial recovery and ~40% export growth despite a 30% drop at its largest wind customer GE. Management guides ~20% growth for CY26, a 15% revenue CAGR over CY26-28 at ~18.5% EBITDA margin, and a self-funded move into heavy-duty gearboxes contributing after CY28.",
+ "red_flags": [
+  "Royalty of 6% on specified products (~4.4-4.5% of sales) paid to the promoter parent, plus centralised group functions, is a material related-party outflow",
+  "About 21% of revenue is exports to group entities, so a large share of sales is to related parties",
+  "Wind segment concentration: largest customer GE fell ~30% in 9M CY26",
+  "Part of CY26 margin expansion is forex gains and inventory lag that management says will not repeat",
+  "Heavy-duty plant timeline has slipped (announced for 2025, construction now from H1 2027) and growth was below 10% for the three years before CY26",
+  "Only one post-listing concall and no annual-report MD&A text available; evidence is thin"
+ ]
+}

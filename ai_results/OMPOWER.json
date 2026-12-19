@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "Sir, all our purchase orders, almost all our POs have price variation calculations. The price that",
+   "Competition is intense, particularly in the 132 kV to 400",
+   "Chetan Modi: We are maintaining the GP margins range of around 23% to 25%, so the same which we have",
+   "Sir, we want to sustain a margin, so sometimes we don't get that in the private segment, that's"
+  ],
+  "reasoning": "A tendered EPC contractor has little true pricing power: margins are won at bid in an intensely competitive 132-400kV market, though price-variation clauses and selective bidding have kept gross margin at 23-25% and EBITDA at ~12.7% through a period of input-price inflation. Specialised work (pile foundation, river crossings, GIS) earns better margins but is a small share."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "of the financial year and that we expected it to pick up as the year progressed. That has played",
+   "we expected to recover this segment within a few months. I am happy to report that this has",
+   "Coming to the full year, FY26 revenue from operations stood at INR 449.16 crores, a growth of",
+   "Taking our year-end unexecuted order book to INR 621 crores, an all-time high for the company."
+  ],
+  "reasoning": "FY26 revenue grew 61% with stable 12.7% EBITDA margin, H1 FY27 grew 46% against a 50% full-year guide, and both promises from the maiden call (GETCO tender pickup, recovery of underground cabling orders) were delivered within two quarters, with the 400kV Dholera GIS substation commissioned. Track record as a listed company is only two quarters, H1 operating cash flow was negative and receivables (45% retention) have built up, so not higher."
+ },
+ "tailwinds": {
+  "score": 8,
+  "confidence": "high",
+  "quotes": [
+   "compared to the industry. The capex cycle is entirely positive for the last 3-4 years in T&D. But",
+   "driving the Gujarat Wire-Free City Mission, under which the existing overhead power",
+   "GETCO is planning for",
+   "(RDSS), with an outlay of ₹3.04 trillion, is "
+  ],
+  "reasoning": "Renewable evacuation, national and GETCO transmission build-out including a new 765kV network, RDSS distribution spend and Gujarat's Wire-Free City Mission (overhead-to-underground conversion by 2030) give a strong multi-year demand runway. The business is heavily dependent on state utility capex, which is policy-driven and can be lumpy."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Aashav Patel: Thank you for the opportunity. Sir, my first question is that our growth has been quite good",
+   "This order book is more than three times our FY23 level and 41% higher than FY25 closing.",
+   "won orders worth INR 273.21 crores. These include two 220 kV transmission line orders from",
+   "expanding state-wise. But there has been no tender win in other states till now. Means, each"
+  ],
+  "reasoning": "Revenue has compounded around 50% a year, well ahead of the T&D industry, the order book is over 3x FY23 and October alone added Rs273cr of wins taking it to ~Rs839cr; the company is moving up to 400kV GIS and bidding 765kV. Growth is still essentially a Gujarat/GETCO story (82% of order book), and analysts note no new-state tender wins yet."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "funds in these immovable properties so that we can get a better collateral availability with our",
+   "45% of the total receivables as at September ‘26.",
+   "Kalpesh Dhanjibhai Patel ",
+   "M/s. O.M.M.S. & Associates"
+  ],
+  "reasoning": "Freshly listed (April 2026) with an IPO that cut debt to 0.08x and a CRISIL upgrade to BBB+; no auditor qualifications, pledging or related-party issues appear in the excerpts. Concerns are a promoter-family-heavy executive board, a small audit firm, buying commercial investment property as bank collateral from surplus funds, and a receivable build-up that management explains as retention; disclosure on related parties is absent from the documents."
+ },
+ "summary": "Om Power Transmission is an Ahmedabad-based power T&D EPC contractor (transmission lines, AIS/GIS substations up to 400kV, underground cabling and O&M), with around 82% of its order book from Gujarat PSUs, mainly GETCO. FY26 revenue rose 61% to Rs449cr at a 12.7% EBITDA margin and H1 FY27 grew 46%, while order inflows accelerated after September to an order book of about Rs839cr (1.9x FY26 revenue) and a Rs1,600cr bid pipeline. The outlook rests on GETCO's 765kV build-out, Gujarat's underground cabling mission and expansion beyond Gujarat, against heavy customer and geographic concentration and a working-capital-hungry model.",
+ "red_flags": [
+  "Heavy concentration on Gujarat and GETCO (about 82% of order book from Gujarat/PSUs); no tender wins outside Gujarat yet despite stated expansion",
+  "Trade receivables of Rs237cr against H1 revenue of Rs250cr, with ~45% retention money, and H1 FY27 operating cash flow of Rs-38cr",
+  "Company invests surplus funds in commercial investment property to use as bank collateral",
+  "Lumpy, back-ended revenue (H2 ~65% of the year; Q4 FY26 alone ~40% of FY26 revenue)",
+  "No 765kV execution experience yet, although growth plans and FY30 target of Rs2,500cr lean on it",
+  "Only two quarters of listed track record; executive board is dominated by promoter family members"
+ ]
+}

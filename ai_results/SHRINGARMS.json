@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "percentage basis. If I charge 6% on a product worth INR1,00,000, I earn INR6,000. If that same ",
+   "T might offer the same item at 4.5% to 5% when the client provides the raw material, since T ",
+   "0-Y. Gross profit for the HI financial year 27 at INRI25 crores, an increase of 34.5% Y-0-Y. ",
+   "EBITDA stood at INR103.9 crores, a 40.8% growth Y-o-Y, while EBITDA margin stood at "
+  ],
+  "reasoning": "As a B2B mangalsutra manufacturer it earns a thin making charge (about 6% on outright sales, 4.5-5% on job work) from large chains like Titan and Malabar, which hold the bargaining power; gross margin is ~9% and EBITDA ~7%. H1 FY27 gross profit grew only 34.5% against 58.7% revenue growth, implying margin compression; rising rupee profits mostly reflect gold prices, not pricing power."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "PAT stood at INR115.5 crores, an increase of 89% Y-o-Y. PAT margin was at 5.1%, an ",
+   "IPO of the Company. As on March 31, 2026, there has been no ",
+   "Chetan Thadeshwar: Within approximately two quarters, we will have converted a significant portion of our ",
+   "operating on that basis, which is why our cash flow has become positive within six months. If "
+  ],
+  "reasoning": "FY26 revenue grew 57% and PAT 89%, comfortably ahead of the ~30% growth guidance, IPO proceeds have been used without deviation, capacity was raised from 2.5 to 4 tonnes and the promised cash-flow turnaround appears roughly on schedule. However growth is mostly gold-price driven (volume +10% in H1 FY27, down from 15-16%), working capital absorbed Rs152cr in H1, and strategy has shifted quickly (bridal, then a B2C subsidiary after previously ruling out B2C)."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "with the festive and wedding season underway. We are also seeing growing preferences for ",
+   "The organized sector, though smaller, is growing rapidly, led by established brands which are ",
+   "also a part of our client portfolio. These organized retailers are aggressively adding store count ",
+   "two years. Unorganized jewellers are unable to keep pace with volume growth, whereas "
+  ],
+  "reasoning": "The shift from unorganised to organised jewellery retail, with chains like Tanishq and Malabar rapidly adding stores and outsourcing manufacturing, is a durable tailwind for a specialised vendor. Very high and volatile gold prices make consumers cautious and limit volume growth, tempering the strength."
+ },
+ "market_share_gain": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "stores as well. While the ratio during the IPO was only 35% with corporates, today we are at ",
+   "seen, we have reached around 51% business share with major corporate chain stores in India, ",
+   "registering a Y-0-Y growth of 58.7%. Sales volume for the H1 stood at 968 kgs, up by 10% Y- ",
+   "Furthermore, our mangalsutra category is performing exceptionally well, growing at a CAGR "
+  ],
+  "reasoning": "Wallet share with corporate chains has risen from ~35% of business at IPO to ~51%, and bridal jewellery reached ~10% of volume within six months, showing client wins. But volume growth of ~10% is not obviously faster than organised-retail growth, and there is no industry share data, so evidence of share gains is moderate."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "None of the transactions with related parties fall under the",
+   "registered Monitoring Agency, to monitor the utilization of the ",
+   "stones. Secondly, you mentioned exploring B2C channels. When we last spoke, you indicated ",
+   "Okay. And if I look at your additional working capital, from the cash flow statement and balance "
+  ],
+  "reasoning": "Recently listed (Sept 2025 IPO) with a monitoring agency confirming no deviation in use of proceeds and no material related-party contracts disclosed; no auditor qualifications appear in the excerpts. Promoter family holds both CMD and CEO roles, a new wholly owned B2C subsidiary reverses earlier guidance, revenue recognition differs between job-work and outright models, and operating cash flow was negative through FY26, so confidence is limited."
+ },
+ "summary": "Shringar House of Mangalsutra is a Mumbai-based B2B manufacturer of gold mangalsutras (and, since FY27, bridal jewellery) supplying large chains such as Tanishq, Malabar and Reliance as well as independent jewellers. FY26 revenue rose 57% to Rs2,246cr with PAT up 89% to Rs116cr, and H1 FY27 revenue grew 59% to Rs1,367cr, though volume grew only ~10% and margins narrowed as most growth came from gold prices. The outlook depends on deepening corporate-chain relationships, bridal and a new B2C subsidiary, and on converting working-capital-heavy growth into positive cash flow.",
+ "red_flags": [
+  "Revenue growth is mostly gold-price driven: H1 FY27 volume +10% versus revenue +59%",
+  "Gross profit grew only 34.5% versus 58.7% revenue growth in H1 FY27, implying gross margin compression; H1 EBITDA margin fell to 7.6%",
+  "Working capital absorbed about Rs152cr in H1 FY27 and operating cash flow was negative in FY26",
+  "Thin making-charge model (4.5-6%) with dependence on a few large chains with strong bargaining power",
+  "Strategic pivot to a B2C subsidiary (lab-grown, 9-karat, silver) shortly after saying B2C was not planned",
+  "Unhedged gold inventory (only 30-35% hedged on ~400kg) exposes earnings to gold price swings"
+ ]
+}

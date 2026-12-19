@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "₹149.5 Cr and EBITDA margins of 47.4%.",
+   "• Regulatory alignment and indigenous data",
+   "• Operating Profit (EBITDA): ₹175.5 Cr with EBITDA",
+   "margin of 37.0%."
+  ],
+  "reasoning": "The proprietary, indigenous map data and platform earn very high margins (Map-led EBITDA about 47%, group 37%) even in a year of flat revenue, which points to real differentiation and switching costs with auto OEMs and enterprises. The documents show no explicit price increases. A rising share of lower-margin IoT hardware and government work, plus tendered government contracts, limits the evidence of discretionary pricing power."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "• Operating Revenue: ₹474.1 Cr in FY26 versus ₹463.3",
+   "going to reach around 20% kind of a growth in FY '26? For that, Q4 has to be around 70% kind",
+   "Sapna Ahuja: Yes. That's what had mentioned in initial commentary also, we do stand by our targets.",
+   "quarter after quarter, we are lagging behind. So in terms of our long-range planning within, I"
+  ],
+  "reasoning": "FY26 operating revenue grew only 2.3% and Map-led revenue fell about 9%, far short of the roughly 20% growth investors had been led to expect. Management still reiterates a Rs1,000cr FY28 target that needs about 45% CAGR from the FY26 base. The FY26 EBITDA margin guide (35%+) was met, H1 FY27 revenue recovered 18%, and the order book grew 17%. The IoT business went through a leadership transition, and government delays plus a Rs4cr government write-off show weak conversion of the order book into revenue."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "• Policy push for Atmanirbhar Bharat",
+   "Another factor from the government side is that we anticipate a lot of demand from ‘Made in",
+   "India’ to ‘Owned in India’. A major win that we have announced this year is for Survey of India",
+   "• More than 3.5 million new vehicles across passenger"
+  ],
+  "reasoning": "Structural drivers are strong: connected and EV vehicles making embedded navigation standard, enterprise location intelligence (quick commerce, BFSI geo-verification), government digital twins and land records (NAKSHA), and an 'Owned in India' preference for indigenous geospatial data. Government funding is slow and lumpy, and global map and AI platforms are a long-run competitive risk."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "grew. But please also look at our technology infusion is happening in the vehicles which are",
+   "the Map-led and IoT-led business both did, seeing strong growth across both of the segments.",
+   "Despite temporary moderation in certain geospatial and",
+   "Rishabh Rathi: And just the second question, Auto production in third quarter Y-o-Y increased at around 18%,"
+  ],
+  "reasoning": "Mappls was built into 3.5 million new vehicles in FY26 (+16%), and there are notable enterprise wins (quick commerce, BFSI, telecom) and 35% IoT growth. But automotive revenue trailed auto production growth in Q3 FY26, Map-led revenue declined in FY26, and enterprise grew only 6% in Q1 FY27, so evidence of share gains is mixed."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Trade Receivables 176.4 133.0 32.63%",
+   "Rakesh Kumar Verma: Okay. First, let me tell you, it is a onetime write-off of a government client. Now has it -- because",
+   "Because that write-off that happened has gone into the other expense and that -- the payback,",
+   "a debt-free and highly liquid balance sheet."
+  ],
+  "reasoning": "The balance sheet is clean, debt-free and holds about Rs685cr of cash and investments. Concerns: receivables rose 33% on 2% revenue growth (about 120-130 days), a government receivable was written off with a back-to-back payable reversed into other income (net impact Rs0.8cr against a 4-point EBITDA hit), and the company is run by the founder and his son. The documents do not cover auditor remarks, pledging or related-party transactions."
+ },
+ "summary": "C.E. Info Systems (MapmyIndia/Mappls) is India's leading proprietary digital-map and geospatial platform, selling map data, APIs, navigation and IoT telematics to auto OEMs, enterprises and government, with Map-led EBITDA margins around 47%. FY26 was a stall year: operating revenue grew just 2.3% to Rs474cr as government projects were delayed and Map-led revenue fell, though IoT grew 35% and the open order book rose 17% to Rs1,754cr. H1 FY27 growth recovered to about 18%, but the Rs1,000cr FY28 revenue target looks very stretched and rising receivables need watching.",
+ "red_flags": [
+  "FY26 revenue growth of 2.3% far below the ~20% growth implied earlier; Map-led revenue declined ~9%",
+  "Management continues to reiterate a Rs1,000cr FY28 revenue target requiring ~45% CAGR",
+  "Trade receivables up 33% to Rs176cr against 2% revenue growth; receivable days ~120-130, worse on government",
+  "Rs4cr government receivable write-off with offsetting payable reversal booked in other income, inflating the reported EBITDA impact versus the net P&L impact",
+  "Order book (Rs1,754cr) converting to revenue slowly; government projects subject to state funding and election delays",
+  "Leadership transition in IoT business and reliance on promoter-family management"
+ ]
+}

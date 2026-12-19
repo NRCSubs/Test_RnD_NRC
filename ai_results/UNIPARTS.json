@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "EBITDA margins for Q2 were 23.4%, which was comfortably above the 20% margin we target ",
+   "to 37%. We have seen a price increase in steel. There's been a rapid increase of prices across the ",
+   "world in steel.  Our contracts with customers are that we pass on the raw material increase ",
+   "has a leading market share in the "
+  ],
+  "reasoning": "Material cost has stayed in a 34-37% band and EBITDA margin rose to 23.4% despite a sharp 2026 steel and freight spike, because OEM contracts pass raw material and freight through (with a lag). This is contractual pass-through plus niche leadership in 3-point linkage and precision machined parts rather than discretionary price-setting power, and FX gains are netted against inflation in negotiations."
+ },
+ "management_execution": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "year FY26, the revenue grew by 21% over FY25. This was higher against the guidance of mid-",
+   "Q2 FY27 stood at INR379 crores, representing 37% year-over-year growth and broadly in line ",
+   "at Ludhiana facility is on track to be up and running by the end of this calendar year; and two, ",
+   "opportunities that we've walked away from. At this particular point in time, also we are "
+  ],
+  "reasoning": "FY26 revenue growth of 21% beat the mid-teens guide, Q2 FY27 landed in line with guidance at a record ₹379 crore, the Ludhiana fire was managed without customer disruption, and the Mexico facility began dispatches as promised. Capex is held to 2.5-3.5% of revenue and management has walked away from acquisitions rather than overpaying; the main open item is still-unproven inorganic expansion."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "power generation and AI-related infrastructure continue to drive growth. ",
+   "decline, the small agriculture cycle has started to turn, and we are now seeing year-on-year ",
+   "As we are mentioning, this actually gives a real resurrection to the China Plus One strategy ",
+   "tractors are down roughly 17% this year. However, yet our revenue in this segment grew 10% "
+  ],
+  "reasoning": "Construction equipment demand in the US (data centres, power, manufacturing) and Europe (infrastructure, energy transition) is strong, small-ag has turned after three down years, and lower US reciprocal tariffs versus China support China-plus-one sourcing. The business remains cyclical: large ag is still in a trough, 50% Section 232 duties on steel content persist, and management cites a typical 4-6 year cycle."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "When market down 17%, we have grown. That growth has come entirely from new business ",
+   "New business wins, in fact, have been very good, and they continue to exceed INR225 crores, ",
+   "on-year. Our traction is gaining new business awards and this segment remains very robust, and ",
+   "we haven't lost any market share. We continue to maintain our SOBs, and we continue to grow "
+  ],
+  "reasoning": "Large-ag revenue grew 10% while the >100hp tractor market fell ~17%, construction sales rose 49% against OEM construction sales growth of ~18%, and new business wins exceed ₹225 crore, pointing to genuine share gains. Share in small-ag/3PL is described as maintained rather than rising, and evidence is mostly management-reported."
+ },
+ "governance": {
+  "score": 8,
+  "confidence": "low",
+  "quotes": [
+   "There were no materially significant related party ",
+   "into any contract / arrangement / transaction with ",
+   "accounting for dividend of INR41 crores, which was paid in Q2."
+  ],
+  "reasoning": "The board report states all related-party transactions are in the ordinary course, at arm's length and none material; the company runs net cash (₹172 crore) and pays large dividends with no dilution visible. The documents say nothing on auditor remarks or pledging, so confidence is low; the fire-related insurance claim (including loss-of-profit) is a pending item to watch."
+ },
+ "summary": "Uniparts India makes engineered systems for off-highway vehicles, chiefly 3-point linkage systems and precision machined parts for global agriculture and construction equipment OEMs, plus aftermarket and a growing fabrication line, with nearshoring warehouses and a new Mexico facility. After a multi-year ag downturn, FY26 revenue rose 21% and H1 FY27 a further 32% (Q2 a record ₹379 crore, EBITDA margin 23.4%), driven by construction demand, new large-ag awards and an aftermarket rebound, with a net-cash balance sheet. The outlook is for continued but slower H2 growth as the construction upcycle and small-ag recovery run on, with risk from cycle timing, steel tariffs and lagged cost pass-through.",
+ "red_flags": [
+  "Fire at the Ludhiana finishing shop (late FY26); restoration and insurance/loss-of-profit claim still pending",
+  "Highly cyclical end markets (ag and construction equipment); large ag still in a trough and 3PL revenue fell ~30% over prior years",
+  "Net working capital high at ~137 days of revenue due to the overseas warehouse model",
+  "Cost pass-through (steel, freight) occurs with a lag of about a quarter, creating margin timing risk",
+  "US Section 232 50% tariff on steel/aluminium content remains; customer concentration among a few global OEMs"
+ ]
+}

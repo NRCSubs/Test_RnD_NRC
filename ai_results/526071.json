@@ -1,0 +1,60 @@
+{
+ "pricing_power": {
+  "score": 2,
+  "confidence": "low",
+  "quotes": [
+   "The  revenue generated  from  Securities  Market  Trading  and  advisory  was  Rs.  4,727.88  lacs  and  from Bullion  Trading  was  Rs.  322.09  lacs.",
+   "Market volatility plays a major role in the variation in margins.",
+   "competition  from  local  and  multinational  players"
+  ],
+  "reasoning": "Income comes mainly from proprietary securities/bullion trading and advisory with no brand, franchise or pricing lever; margins depend on market volatility. Documents give no evidence of any pricing ability."
+ },
+ "management_execution": {
+  "score": 3,
+  "confidence": "low",
+  "quotes": [
+   "the total revenue of the Company from operation stood at   Rs. 5,049.97 lacs as compared to Rs. 181.40 lacs in the previous year.",
+   "During the financial year 2025‐26, the Company has apart from continuing the same line of business activity, commenced new business of Bullion Trading.",
+   "The Company aims to strengthen its research capabilities, diversify its investment portfolio, and enhance its risk‐adjusted return profile."
+  ],
+  "reasoning": "Revenue jumped ~28x to Rs50.5cr and PAT to Rs21.3cr, but this is trading income from a tiny base with no guidance, track record or disclosed strategy to judge delivery against; the business keeps shifting (bullion trading, proposed NBFC objects). Such trading gains are inherently non-repeatable, so execution quality cannot be credited."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Strong  retail  participation  through  direct  equity  and  SIP routes,  alongside  expanding  institutional  and  Alternative  Investment  Fund  (AIF) platforms, deepened domestic capital markets.",
+   "FY 2026–27 is expected to offer sustained investment opportunities in both public and private markets."
+  ],
+  "reasoning": "Indian capital-market deepening is a genuine sector tailwind, but the MD&A is generic boilerplate and the company's trading income depends on market direction rather than structural demand."
+ },
+ "market_share_gain": {
+  "score": 2,
+  "confidence": "low",
+  "quotes": [
+   "The opportunities still continue to lie in rendering value added services ancillary to stock broking.",
+   "Your company is scouting for such opportunities."
+  ],
+  "reasoning": "A micro-cap trading/advisory entity with no client, share or franchise data; nothing indicates it is taking share from anyone."
+ },
+ "governance": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "Auditor’s remarks pertaining to delay in the payment of TDS and non‐ deduction and non‐payment of profession tax",
+   "XBRL filing was not done due to over sight and the Company has done required XBRL filings subsequently.",
+   "allotted 3,00,000 Fully Convertible Warrants, each convertible into 1 (One) Equity Share of face value of Rs. 10/‐ (Rupees Ten Only) each, to the Promoters on preferential",
+   "allotted 18,33,595 equity shares of Rs. 10 /‐ at an issue price of Rs. 290/‐ (including premium of Rs. 280/‐)"
+  ],
+  "reasoning": "In one year the company did a 4:1 bonus, raised authorised capital, issued promoter warrants and a large preferential allotment to non-promoters (equity count up from ~3.7 lakh to ~55 lakh shares), changed business lines and sought to add NBFC objects alongside a sudden profit surge - a pattern typical of micro-cap stock promotion. Auditor flagged statutory dues delays and the secretarial auditor flagged filing lapses; promoter holding is ~40.6%."
+ },
+ "summary": "Stellant Securities (India) is a Mumbai micro-cap whose income comes from securities market trading, advisory and, from FY26, bullion trading, with a four-member board and minimal operations. FY26 revenue jumped to Rs50.5cr from Rs1.8cr and PAT to Rs21.3cr from Rs1.3cr, alongside a 4:1 bonus, promoter warrants and a large preferential issue at Rs290 per share. The MD&A is generic boilerplate with no operational detail, so the durability of earnings is unverifiable and the outlook depends on market-driven trading gains.",
+ "red_flags": [
+  "Sudden ~28x jump in revenue and ~16x in profit from trading income with no disclosed operational basis",
+  "Heavy equity actions in one year: 4:1 bonus, increase in authorised capital, promoter convertible warrants at Rs340 and an 18.3 lakh share preferential allotment at Rs290 to non-promoters",
+  "Frequent change in business: commenced bullion trading and amended objects clause to add NBFC/investment-company activities",
+  "Statutory auditor remarks on delayed TDS payment and non-deduction/non-payment of profession tax",
+  "Secretarial auditor remarks on missed XBRL filings and preferential-issue certificate obtained from the wrong professional",
+  "Boilerplate MD&A with no segment, client or risk disclosure; promoter holding only ~40.6%"
+ ]
+}

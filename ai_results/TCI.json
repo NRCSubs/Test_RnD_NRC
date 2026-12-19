@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "on the demand side from that perspective. But the pass-on has happened and acceptance of the pass-on",
+   "freight rates by not almost necessarily the same amount, but about 10-15% whatever the market can ",
+   "In the LTL business, the pass-on is not immediate. ",
+   "And net result for the whole year has been that we have a 14% decline in EBIT. And of course, the ROCE"
+  ],
+  "reasoning": "Contracted fuel-escalation clauses and a niche coastal shipping position let TCI pass on most diesel and bunker increases (Seaways rates up 10-15% against ~20% fuel rise) without losing volume, and management claims supply chain margins 300-400bp above peers. But the freight division, the largest by revenue, saw a 14% EBIT decline in FY26 from competitive pressure, LTL pass-through lags, and Q2 FY27 growth was two-thirds price with flat margins."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "has compressed a little bit. Excuse me. So on the financial highlights, we missed our guidance by slightly ",
+   "of a spillover from past years because we had a plan of 450 crores last year, and then it was just 300",
+   "bottom line, growth has only been about 10.5%.",
+   "despite these pressures. On an overall basis, our ROCE are the 24%. Five years, six years, we've given a"
+  ],
+  "reasoning": "Long record of ~20%+ consolidated profit compounding and ~24% ROCE, the two new ships are arriving within the FY27 window guided, and the buyback was executed. However FY26 revenue (9.5%) and profit growth (10.5%) missed the 10-12%/12-15% guidance, FY26 capex ran well below plan, supply chain margin expansion has been promised for years without showing, and the freight division needed a CEO change after years of stagnation."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Cost Efficiency: India’s logistics cost has reached ~7.97% of GDP, a landmark shift reflecting ",
+   "PM GatiShakti (2021) GIS-integrated infrastructure planning - 57 ministries, 36 states, 1,700+ data layers Eastern & Western DFCs 96% operational",
+   "have a lot of room to grow and move towards organized logistics. So let's go ahead, please. ",
+   "But Quick Commerce continues to have a very strong footprint as well as growth trajectory. As I said, "
+  ],
+  "reasoning": "National Logistics Policy, PM GatiShakti, dedicated freight corridors, the road-to-rail shift and formalisation of logistics are durable structural drivers for an integrated multimodal player, with quick commerce and auto adding demand. Offsets include fuel-price volatility from the 2026 Gulf conflict, MSME/labour stress and a softer auto sector flagged by management."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "and we are also gathering more market share from our competitors because we have this holistic solution ",
+   "But the other competitors in this division have been growing at a quite ",
+   "For example, Delhivery is growing at 24% CAGR from last five years. But our guidance is always 10 to 12%. ",
+   "50% on the back of new contracts, especially on the quick commerce side. Profitability has also jumped "
+  ],
+  "reasoning": "Supply chain solutions and the cold chain JV are winning contracts and management claims share gains through its road-plus-rail offering, but consolidated growth of 10-12% trails several listed logistics peers and analysts repeatedly pressed on the freight division lagging LTL competitors. Net evidence points to share roughly held rather than gained."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "As you're aware, the buyback happened earlier this month. Essentially, we had about 150 cores, about ",
+   "Apart from that, the overall buyback was oversubscribed by 2x. And we have the promoter holding has ",
+   "quantum of payout still remains in that 15-20% range. We did 17.3%, as you can see in 22 and 23 was "
+  ],
+  "reasoning": "Capital returns via a ₹150 crore buyback and consistent dividends, no equity dilution, modest net debt and a low effective tax rate explained by the tonnage-tax regime. The documents do not cover auditor remarks, pledging or related-party detail; the JV structure (Concor, Transystem, cold chain) makes reported profit partly dependent on JV dividends, and the buyback lifted promoter holding to about 70%, reducing free float."
+ },
+ "summary": "Transport Corporation of India is a diversified, asset-right logistics company spanning road freight (FTL/LTL), supply chain solutions (auto, warehousing, rail), coastal shipping (Seaways) and JVs with Concor, Toyota-linked Transystem and a cold chain venture. FY26 consolidated revenue grew ~11.5% to ₹4,539 crore with EBITDA up 12%, slightly below guidance, as freight margins stayed compressed while Seaways benefited from higher realisations. Management guides 10-12% growth in FY27 with heavy capex (~₹500-600 crore, including two new ships) that should lift Seaways capacity ~17-18% in FY28, against risks from fuel volatility and slower freight-division recovery.",
+ "red_flags": [
+  "Freight division EBIT fell 14% in FY26 with ROCE at a six-to-seven-year low; business CEO replaced",
+  "Missed FY26 revenue and profit guidance; FY26 capex of ~₹300 crore well below the ₹450 crore plan",
+  "Shift from net cash to net debt (~₹150-200 crore expected by FY27-end) as capex rises after the buyback",
+  "Revenue growth in Q2 FY27 was about two-thirds price-led (fuel pass-through) with flat freight margins and flat PAT",
+  "Seaways profitability exposed to volatile bunker prices and new-ship depreciation; management guides margin moderation from historical highs",
+  "Promoter holding rose to ~70% after buyback, reducing free float"
+ ]
+}

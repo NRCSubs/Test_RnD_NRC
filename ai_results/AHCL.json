@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "Majorly, we have passed on the cost to the customer. Because raw material prices are not normalized yet.",
+   "Our EBITDA margin for Q2 FY27 recovered to 23.9%, an improvement of over 600 basis points sequentially.",
+   "So, you cannot go to your customer every day and ask them to change the prices depend on the prices of crude.",
+   "A new entrant must build the chemistry file with the DMF and clear customer audits in each jurisdiction before it can even quote."
+  ],
+  "reasoning": "Niche NSAID APIs (loxoprofen, ketoprofen, dexketoprofen) with few global suppliers and DMF-based switching costs allowed price hikes after the 2026 solvent shock, lifting margin from 17.8% to 23.9% in a quarter. But pass-through lagged by a quarter, margins fell well below the 35% once called sustainable, and consolidated margin guidance has been steadily lowered as lower-margin chemical businesses were added."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "generally for the domestic market, we are working at least with the minimum 35 percent EBITDA",
+   "So I think by end of this financial year result, our working capital days, should be somewhere around 180 to 185 days from whatever currently 290 days.",
+   "Net cash used in operating activities in H1 FY27 was INR7.94 crores against INR79.44 crores for the full year",
+   "We have not started yet because see the commercial quantity and the details we already received from the customer, I think it is still delayed by 1 or 2 months."
+  ],
+  "reasoning": "FY26 revenue of Rs172cr met the Rs170-180cr guide and H1 FY27 revenue (Rs193cr) is tracking the Rs380-400cr target, largely via acquisitions. Against that, margin guidance slid from 35%+ to 30-33%, then 25-30%, then 23-25%; operating cash flow worsened to -Rs79cr in FY26 despite working-capital promises; CDMO commercialisation, Medicos revenue and one DMF have slipped; and frequent, aggressive targets (Rs650-800cr FY28) alongside rapid diversification raise credibility questions."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "India remains the principal beneficiary of the China Plus One strategy supported by domestic policy on API manufacturing.",
+   "73% of novel drugs approval in 2025 involving outsourced API manufacturing",
+   "PLI scheme, 10000 crore for the biosimilar products"
+  ],
+  "reasoning": "API/CDMO outsourcing and China+1 supply-chain diversification are real, durable industry tailwinds for Indian API makers. Offsetting this, the core portfolio is a few mature generic NSAIDs, and the 2026 petrochemical input-cost shock shows the business is exposed to raw-material cycles."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "there are hardly two or three players for the Ketoprofen and Dexketoprofen in India and mostly globally five to six player",
+   "We hold DMF approval from PMDA in Japan, NMPA in China and ANVISA in Brazil for Loxoprofen and CEP from EDQM in Europe for Ketoprofen.",
+   "Anlon Healthcare on a stand-alone basis accounted for 44.6% of consolidated revenue, Apiqo Organics for 43.7% and Bizotic Lifescience for 11.7%."
+  ],
+  "reasoning": "Regulatory approvals in Japan, China, Brazil and Europe and innovator CDMO engagements suggest a widening customer base, but over half of recent consolidated revenue comes from acquired subsidiaries rather than organic share gains. There are no market-share figures, and standalone capacity is maxed out until the FY28 greenfield expansion."
+ },
+ "governance": {
+  "score": 3,
+  "confidence": "medium",
+  "quotes": [
+   "Minority share, see we have acquired totally the remaining share apart from the Anlon, that is with the promoter and their relatives only.",
+   "CARE was doing the literally blackmailing to get the money and doing all that activity and finally we have not given them a single penny for withdrawing that rating",
+   "we have just finalized it up to INR250 crores. That is what we have intimated to exchange.",
+   "we are not going for any further dilution as of now"
+  ],
+  "reasoning": "Recent IPO followed by a rapid string of acquisitions where minority holders are promoter relatives, share swaps to buy them out, a split/bonus to boost liquidity, and a proposed Rs250cr fund raise soon after repeated 'no dilution' statements. Also: a credit rating marked issuer-not-cooperating and dismissed as 'blackmail', heavily negative operating cash flow with a Rs20-30cr distributor receivable problem, a CFO change, and analyst questions over auditor review of subsidiary numbers. The auditor's report itself carried no qualification."
+ },
+ "summary": "Anlon Healthcare is a Rajkot-based maker of pharmaceutical intermediates and APIs, centred on NSAIDs such as loxoprofen, ketoprofen and dexketoprofen, that has quickly expanded through acquisitions into fine chemicals (Apiqo), extra API capacity (Bizotic), formulations, biologics and medical devices. FY26 revenue grew 43% to Rs172cr and H1 FY27 revenue more than doubled to Rs193cr, mainly from consolidating acquisitions, while EBITDA margin fell from ~35% to the low-20s on input-cost inflation and lower-margin subsidiaries. Management targets Rs380-400cr in FY27 and Rs650-700cr in FY28 from a Rs130cr greenfield due in Q1 FY28, but execution depends on working-capital control, funding and delivering on many new initiatives at once.",
+ "red_flags": [
+  "Operating cash flow deeply negative (about -Rs79cr in FY26) with receivables near 60% of annual sales; working-capital targets repeatedly missed",
+  "Acquisitions where minority stakes are held by promoters and their relatives, to be bought out via share swap (related-party dilution)",
+  "Proposed fund raise of up to Rs250cr soon after repeatedly saying no equity dilution was planned; split and bonus done to boost liquidity",
+  "EBITDA margin guidance cut repeatedly (35%+ to 30-33% to 25-30% to 23-25%) and Q1 FY27 margin fell to 17.8%",
+  "CARE rating shows issuer not cooperating, and the MD called the agency's conduct 'blackmailing'; Brickwork rating was BB-",
+  "Rs20-30cr stuck with a distributor (about Rs17cr still outstanding)",
+  "Rapid diversification (formulations, peptides/biologics, medical devices, AI health app) at a small company raises risk of overstretch; CDMO and DMF timelines have slipped",
+  "CFO changed in February 2026; analysts queried whether subsidiary results were auditor-reviewed"
+ ]
+}

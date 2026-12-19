@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "years that ended March 2026. The operating margins in the Ratings business, which was at",
+   "20.8% in FY21, grew to 37.6% in FY26. That's an expansion of almost about 17% over a 5-",
+   "are not particularly high yielding. So our focus essentially is on profitable segments and",
+   "client on an ongoing basis. So we approach them, we have a conversation with them. In some"
+  ],
+  "reasoning": "Ratings operating margin nearly doubled over five years (20.8% to 37.6%). Management attributes this partly to a tighter pricing framework and to walking away from low-yield mandates, which is typical of a regulated oligopoly with reputational switching costs. Surveillance-fee increases still have to be negotiated client by client, and margins in the Risk & Analytics segment are falling as the mix shifts, so this is not a 9."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "revenues were at INR 301 crores in FY21, and this expanded to INR 646.9 crores at the end of",
+   "now roughly at about 49%, compared with 80% of our KnowTech business 5 years ago.",
+   "It has been at roughly the same run rate of around INR80 crores. So just wanted to understand",
+   "a loss at the net profit level at the like PAT level of about INR 25 odd crores, right? I understand,"
+  ],
+  "reasoning": "Management met its January 2022 five-year priorities: group revenue more than doubled, ratings margins expanded sharply, the non-ratings share reached 50% and anchor-client dependence fell. The acquisitions are weaker so far: D2K has lost money for three years, Fintellix is PAT-negative, together they lost about Rs25cr in FY26, and R&A revenue has been stuck at about Rs80cr a quarter. The company gives no guidance, so delivery cannot be checked against stated targets."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "See, in the first half of this year, Balaji, the bank credit has seen growth of about 21.4%. So I do",
+   "banks transition to an expected credit loss framework effective 1st April 2027, along with the",
+   "So we feel that if RBI goes ahead with this, we, as a rating agency, are likely to gain from this",
+   "of automation which keeps happening within Moody's ecosystem."
+  ],
+  "reasoning": "Strong bank-credit growth, infrastructure and BFSI borrowing, the April 2027 ECL transition and Basel III risk-weight changes support demand for ratings and risk analytics. On the other side, bond issuance (higher-fee work) has been subdued as yields rose, macro risks from the West Asia conflict are rising, and automation at Moody's is eroding the KnowTech outsourcing work."
+ },
+ "market_share_gain": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "business has grown slower than peers, and we have lost market share. So if you can just help us",
+   "The second question would be on your own rating revenue growth. While 14.4% for the full year",
+   "is pretty impressive, it's still a little below the 16-odd % that we saw for the industry. So any",
+   "with their parent, the global parent, has been increasing at a pretty"
+  ],
+  "reasoning": "Analysts on several calls said ratings growth trailed peers (FY25 14.4% vs about 16% for the industry; Q4 FY26 materially lower). Management declined to disclose share and instead pointed to selective focus segments. Revenue from Moody's has been roughly flat while a peer's parent-linked revenue grows about 20% a year. Share gains in R&A have come mainly from acquisitions."
+ },
+ "governance": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "divided into 96,51,231 equity shares of C 10/- each.",
+   "recommended a dividend of INR 105 per share that includes INR 35 per share of special",
+   "No material changes and commitments that would affect",
+   "the absolute numbers, if I'm not wrong, based on your related party transaction disclosures in"
+  ],
+  "reasoning": "ICRA is a Moody's-controlled company with an independent board. There has been no equity dilution, dividends are rising (Rs105 including a special dividend) and the excerpts show no auditor qualifications. Deductions: a large share of KnowTech revenue (about 49%) is a related-party relationship with the parent Moody's, more than Rs700cr of cash sits idle, and acquisition amortisation and losses obscure reported profitability."
+ },
+ "summary": "ICRA is India's Moody's-affiliated credit rating agency, with a growing Risk & Analytics arm (KnowTech outsourcing for Moody's, BankTech and CapTech software including the acquired D2K and Fintellix). FY26 group revenue was about Rs647cr, up 20.4%. Ratings revenue grew 14% with operating margins near 38%, and R&A rose to about half of revenue, though mostly through the Fintellix acquisition. Bank credit growth and the coming ECL and Basel regulations support the outlook, but ratings growth trails peers, KnowTech is stagnating under Moody's automation, and the acquired businesses still lose money at the PAT level.",
+ "red_flags": [
+  "Ratings growth trailing industry and peers per multiple analyst questions; management declines to disclose market share",
+  "Acquired subsidiaries D2K and Fintellix lost about Rs25cr at PAT level in FY26; D2K loss-making for three years with no turnaround timeline given",
+  "Risk & Analytics quarterly revenue stuck around Rs80cr since the Fintellix acquisition; segment profit share falling",
+  "Heavy related-party dependence on parent Moody's (about 49% of KnowTech revenue) with flat revenue and automation risk",
+  "Large idle cash pile (Rs700cr+) and amortisation of a ~Rs250cr acquisition will weigh on EPS for 2-3 years",
+  "Management provides no guidance, limiting accountability"
+ ]
+}

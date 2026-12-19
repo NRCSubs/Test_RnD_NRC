@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "results. EBITDA margins recovered meaningfully from 14.4% in",
+   "quarter 1 to 23% in quarter 2. While we are encouraged by this recovery,",
+   "Utkarsh J Patel: Sure. So, in May month, market leader and we also has the taken the",
+   "Utkarsh J Patel: See, it is almost we are at par with the industry and the market leader."
+  ],
+  "reasoning": "Gross margins of about 63% and EBITDA margins of 23-27% are high for the category, and a 6-7% price rise in May 2026 held with roughly 15% volume growth in Q2 FY27, which shows brand pull among carpenters. But the company follows the market leader's pricing, could not protect Q1 FY27 margins (14.4%) when VAM spiked, and supports volumes with long dealer credit and promotions, so pricing power is real but derivative."
+ },
+ "management_execution": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "But you are very right, we had a growth plan of 20%. But anyhow,",
+   "because of so many circumstances, we were not able to deliver.",
+   "Utkarsh J Patel: Volume growth for Q3 is almost y-o-y flattish around and 9 months is",
+   "supported by approximately 15% volume growth and improved"
+  ],
+  "reasoning": "Management repeatedly guided 20% growth while revenue and EBITDA stayed roughly flat from FY24 through 9M FY26 (9M volume growth about 4%), and admitted the miss. Since Q4 FY26 it has delivered better numbers (Q4 +18%, Q2 FY27 about 30% sales growth), the cheap brownfield expansion from 2,000 to 3,500 tpm is complete, and margins recovered as guided. Receivable days have nevertheless risen to about 160 against a stated 120-day goal, and growth targets keep being reset."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "crores - INR 8,000 crore of the revenue, total revenue entire year and",
+   "Maybe if we can see into the quarter one, we observe that there are so",
+   "VAM is the key raw"
+  ],
+  "reasoning": "Wood adhesives serve a Rs7,500-8,000cr category that benefits from housing, furniture, modular interiors and a shift to branded products, which gives a long runway for a Rs400cr player. Near-term demand has been uneven: real-estate activity slowed, monsoons extended, and VAM (crude-linked) volatility from the West Asia conflict hurt. There is no specific policy support."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "if we talk about Gujarat, then 35% market share. So, if you get any",
+   "See earlier, if we talk about the last year, our base was 10,000 dealers.",
+   "Right now, it is 14,000 dealers, what we have mentioned into our",
+   "flattish revenue and volume growth, y-o-y after 20% volume growth in"
+  ],
+  "reasoning": "The company holds a strong share in its home market of Gujarat (about 35%), is expanding into 16 states with dealers up 40% to 14,000, and grew volume about 15% in Q2 FY27, likely ahead of the category. However about 85% of revenue still comes from five mature states, growth was flat for roughly two years before Q4 FY26, and new-state gains are being bought with long credit, so sustained share gains are unproven."
+ },
+ "governance": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "discuss your stock; nobody believes your numbers.",
+   "So, sir -- and you are not open to getting some reputed auditor also. So",
+   "Amount spent on CSR Projects (both Ongoing Project and other then Ongoing Project):",
+   "And that's why the reason that that goes up to the 160 days around the"
+  ],
+  "reasoning": "Long-time shareholders openly question the credibility of the numbers. The auditor is a small single-partner firm, and management backed away from earlier talk of a Big Four auditor and a buyback. Receivables have stretched to about 160 days with dealer-held carpenter incentives. Three promoter-family members are executive directors (CMD pay at 62x the median employee), only Rs0.07cr of a Rs2.07cr CSR obligation was spent in FY26, and shareholders complain of poor IR communication. Offsets: the company is debt-free, cash-generating, with no dilution and reported bad debts under 0.5%."
+ },
+ "summary": "Jyoti Resins & Adhesives sells 'Euro 7000' white wood adhesives through a carpenter- and dealer-driven network, mainly in five western and southern states, and is now expanding to 16 states and the OEM furniture segment. After roughly two years of flat revenue around Rs280-320cr despite 20% growth guidance, growth resumed in Q4 FY26 (+18%) and H1 FY27 (Q2 sales about +30%, volume about +15%), with EBITDA margins back at about 23% after a VAM-driven dip, and capacity has been raised to 3,500 tpm (Rs600-700cr revenue potential). Management targets Rs450-500cr by FY28, but rising receivables (~160 days), auditor-quality concerns and an unused cash pile weigh on credibility.",
+ "red_flags": [
+  "Investors on calls state 'nobody believes your numbers'; company uses a small single-partner audit firm and has declined to commit to a larger auditor",
+  "Receivables rose from about Rs125cr to Rs160cr (~160 days) versus a 120-day target; dealers withhold payments against carpenter loyalty reimbursements",
+  "Repeated 20% growth guidance missed; revenue and EBITDA flat from FY24 to 9M FY26",
+  "CSR spend of only Rs0.07cr against a Rs2.07cr obligation in FY26",
+  "Promoter-family dominated management (three executive directors from the family) with CMD remuneration at 62x median",
+  "Large and growing cash and current investments (Rs65cr+) retained despite shareholder requests for a buyback",
+  "Margins highly sensitive to VAM (crude-linked) prices; Q1 FY27 EBITDA margin fell to 14.4%"
+ ]
+}

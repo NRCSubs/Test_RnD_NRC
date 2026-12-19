@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "high",
+  "quotes": [
+   "a catch-22 situation that the industry has got into and I'm largely reflecting from an industry",
+   "Yes, so if you look at it, and different category-wise it'll range from about 80% on, let's say, a",
+   "drop of about 250 basis point, but that's not because we've not passed as much as our competitive",
+   "ASP index of the industry of BLDC, we are at about 1.11. And over the last six quarters, we've"
+  ],
+  "reasoning": "Despite repeated price hikes (roughly 15-18% in fans over nine months), the company has recovered only about 80-90% of input inflation in most categories and gross margin fell ~250bp to 29% in Q2 FY27; the MD himself says industry pricing is forced action rather than pricing power. Premiumisation (BLDC ASP index rising from 1.04 to 1.11 vs industry) gives some differentiation, but in a competitive fan/lighting market."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "had guided for double-digit margins over the next 6 to 8 quarters, but we have been unable to",
+   "Madhur Rathi: Sir, but what I am trying to understand, sir, this is always a four to six quarters down the line",
+   "Our cost optimization program, Project Sanchay, continued to deliver results, generating savings",
+   "Despite this, EBITDA grew 49.7% year-on-year to INR57 crores, with EBITDA margin"
+  ],
+  "reasoning": "Operational delivery has improved: Project Sanchay saved ~Rs68cr in FY26, the Hyderabad plant was completed, H1 FY27 revenue grew 24% (above the 15% CAGR guide) with EBITDA up 47%. But the repeatedly promised double-digit EBITDA margin keeps slipping ('four to six quarters' again), gross-margin guidance of 32-34% was missed, and working capital rose from ~16-23 days to 34 days."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "the implementation of the ratcheting of new BEE star label",
+   "I guess, with the another rating change and again next rating change in Jan 2029, there will be",
+   "shifting toward BLDC motor-based ",
+   "During the quarter, we continue to face persistent commodity inflation, particularly in copper"
+  ],
+  "reasoning": "BEE star-label tightening pushes consumers towards BLDC/premium fans, and quick-commerce, housing and electrification support the FMEG category. Offsetting this, FY26 had a weak summer and the industry faces unprecedented copper/aluminium and wage inflation that it cannot fully pass on, so tailwinds are moderate rather than strong."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "In terms of market share gain, we've gained about 30-40 basis points, and this is all a third-party",
+   "fans, industry by and large, if we take some of the larger BLDC out, would be in the range of",
+   "Fans delivered a high-double-digit growth, outperforming the industry and resulting in market",
+   "We also are encouraged by the momentum across our other categories. Wires more than doubled"
+  ],
+  "reasoning": "Third-party data shows a 30-40bp fan share gain in FY26, BLDC is ~30% of Orient's ceiling fans versus ~17-18% for the industry, and wires/switchgear are scaling from a small base. FY26 revenue growth was only 7.5%, so the share gains are incremental and partly reliant on aggressive DTM expansion with longer receivables."
+ },
+ "governance": {
+  "score": 8,
+  "confidence": "low",
+  "quotes": [
+   "Exceptional item 10.16 NIL",
+   "Dividend 32.00 32.00",
+   "Orient Electric Limited - a CKA Birla Group Company CIN No.: L31100OR2016PLC025892 "
+  ],
+  "reasoning": "Part of the CK Birla group, with a steady dividend, professional MD/CEO, and no auditor qualifications, pledging or dilution visible in the documents. Exceptional items appeared in FY24 (Rs18.7cr) and FY26 (Rs10.2cr) and related-party detail is not covered, so confidence is low."
+ },
+ "summary": "Orient Electric is a CK Birla group consumer electricals company selling fans, appliances, lighting, switchgear, switches and wires, with fans (especially BLDC and premium models) its core franchise. FY26 revenue rose 7.5% to Rs3,326cr with EBITDA of about 6.9%, and H1 FY27 accelerated to 24% growth with EBITDA margin up ~100bp to 6.7%, driven by price hikes, premiumisation, direct-to-market distribution and Project Sanchay cost savings. The long-promised double-digit EBITDA margin remains elusive as commodity and wage inflation outpace price increases, and gross margin has fallen to about 29%.",
+ "red_flags": [
+  "Double-digit EBITDA margin guidance has been repeatedly deferred ('four to six quarters'), and 32-34% gross-margin guidance missed",
+  "Gross margin down ~250bp over two quarters to 29% despite cumulative price hikes; only ~80-90% of inflation recovered",
+  "Working capital days rose from ~16-23 days to 34 days as DTM transition stretched receivables",
+  "Exceptional items in FY24 and FY26",
+  "Hyderabad plant running at only ~40% single-shift utilisation"
+ ]
+}
