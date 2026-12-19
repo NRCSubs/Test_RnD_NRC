@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 8,
+  "confidence": "high",
+  "quotes": [
+   "In Q4, we took a 2% price increase. Our data suggests that our peers have",
+   "Notably, this market share gain was achieved despite our",
+   "machines commanding a price premium over competing products, reflecting the strength of",
+   "Despite the increase in raw material cost, the gross margins for Q2 FY27 improved marginally"
+  ],
+  "reasoning": "Ajax took 2% (Q4 FY26), 1% (Sep) and 1% (Nov) price increases ahead of competitors who had not raised prices, while its SLCM market share rose to ~75.5% at a premium price and gross margins held despite steel inflation. However, the CEV5 emission-norm cost increase could not be fully passed through in FY26 (EBITDA margin fell from 15.3% to 12.6%), and management calls pricing 'calibrated', with a lag on deals already struck."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "EBITDA margin for the year came in at 12.6% versus 15.3% in the previous year. This performance is",
+   "Our EBITDA to operating cash flow stood at a robust 142% in FY26.",
+   "types, is scheduled to be completed in H2 2025-26, significantly augmenting flexibility and future capacity.",
+   "In line with that, we believe it is prudent to commission our fifth manufacturing facility in Q1"
+  ],
+  "reasoning": "FY26 margin compression landed within the guided 200-250bp, operating cash flow was 142% of EBITDA, working capital fell to ~21-22 days, and UDAAN and non-SLCM products are scaling (UDAAN H1 units 49 to 216; non-SLCM +31.5%). Offsets: growth has been flat to mid-single digit for two years, spares revenue is weak, the fifth plant slipped modestly from H2 FY26 to Q1 FY27, and the CFO role turned over (interim CFO in May 2026)."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "India's significant infrastructure development requirements coupled with the continuing transition",
+   "towards mechanized construction and concreting equipment is expected to drive steady demand,",
+   "Government spending on infrastructure projects, more particularly by some state governments, has been below budgeted allocations,",
+   "estimated construction equipment industry decline at about 11%."
+  ],
+  "reasoning": "Long-run drivers are strong: infrastructure build-out and the shift from manual mixing to mechanised concreting (e.g. UP mandating SLCMs and batching plants for CC roads). Near term, state capex shortfalls, delayed contractor payments in Maharashtra and MP, an ~11% decline in construction equipment industry volumes and rising steel costs make the tailwind cyclical rather than steady."
+ },
+ "market_share_gain": {
+  "score": 8,
+  "confidence": "high",
+  "quotes": [
+   "Our SLCM retail market share increased to 75.5% in H1 FY27, representing an expansion of",
+   "Our SLCM volume degrowth for the year remained limited to about 4% compared to an",
+   "bit is that nine out of top 10 states have grown in share for us, market share. But the better part",
+   "Export revenue grew by 47% on a year-over-year basis in H1 FY27."
+  ],
+  "reasoning": "Quantified share data show SLCM share rising from ~70% in Q1 FY26 to 75.5% in H1 FY27, with nine of the top 10 states gaining share, volumes falling only 4% against an ~11% industry decline, and exports (+47%) and non-SLCM pumps/batching plants growing. With share already at ~75%, there is limited room left in the core SLCM category."
+ },
+ "governance": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "has not made any preferential allotment or qualified",
+   "let us say, you know, indifferent promoters or accounting practices that do not match our ethics",
+   "Ganesh, our Interim CFO, and SGA, our investor relations partner. We have uploaded our",
+   "We continue to maintain a strong cash position of nearly"
+  ],
+  "reasoning": "The IPO was a pure offer for sale with no equity dilution, the company holds ~Rs1,150cr cash with no debt, cash conversion is strong and disclosures are detailed (state-wise share, one-off SAP cost). No auditor remarks or related-party concerns surfaced in the excerpts. Minor points: CFO turnover with an interim CFO in FY26, and post-IPO selling by promoters/PE is possible but not covered in the documents."
+ },
+ "summary": "Ajax Engineering is India's dominant maker of self-loading concrete mixers (~75% share), expanding into batching plants, concrete and boom pumps, pavers, exports and the lower-priced UDAAN SLCM range. FY26 revenue was flat at ~Rs2,103cr and EBITDA margin fell to 12.6% on CEV5 emission-norm costs and an industry downturn driven by slow state infrastructure spending, but share gains and price increases restored gross margins by Q4 FY26, and H1 FY27 revenue grew 5.5%. With ~Rs1,150cr net cash, a fifth plant commissioned and management guiding to early double-digit growth weighted to H2, the outlook depends on a recovery in state capex and steel costs.",
+ "red_flags": [
+  "Revenue growth stalled (FY26 +1%, H1 FY27 +5.5%) as state infrastructure spending and contractor payments lag",
+  "EBITDA margin compressed from 15.3% to 12.6% in FY26; rising steel and commodity costs threaten H2 FY27 margins",
+  "Spares and services revenue falling as machine running hours dropped ~25%",
+  "CFO turnover: interim CFO in place in May 2026 after earlier CFO",
+  "Large idle cash pile (~Rs1,150cr) with management flagging possible inorganic moves"
+ ]
+}

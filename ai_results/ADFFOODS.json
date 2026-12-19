@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "It translates to a 25% price increase. And secondly, we did not",
+   "Q3 business as well, even with the price increase happening, the consumer demand continued",
+   "Typically, frozen food for our Ashoka brand operates at about a 60% to 65% margin. Truly",
+   "EBITDA increased 32.8% to INR130.7 crores, while EBITDA margins improved"
+  ],
+  "reasoning": "ADF passed the US tariffs fully through to distributors and consumers (about a 25% shelf-price rise) with demand holding up, frozen Ashoka products earn 60-65% gross margins, and FY26 consolidated EBITDA margin expanded 240bp to 19.1%. Offsets: part of the margin comes from PLI (about Rs16cr, ending this year), a one-off tariff refund helped Q2 FY27 COGS, and freight costs are now being shared with distributors."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Over the last two and a half years, we have invested more than INR145 crores in capacity expansion, fully funded through internal accruals.",
+   "Phase 1 of the Surat greenfield facility commenced its commercial",
+   "So the guidance on the revenue, we've said INR925 crores to INR1,000 crores. That's the kind",
+   "and get to the INR900 crores, realistically, I think we would like to look at about INR850 crores,"
+  ],
+  "reasoning": "Capex of ~Rs145cr was self-funded, the Surat greenfield started production in Q4 FY26, and margin guidance ('high teens') has been met while the balance sheet stays net cash with a CRISIL upgrade. However, the long-standing Rs1,000cr FY27 revenue target has been cut in stages to ~Rs850cr (blamed on West Asia shipping), and Surat ran at only ~15% utilisation in Q2 FY27."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "The ethnic Indian food category within the mainstream American consumers is getting more and",
+   "Demand remained resilient across our international markets, supported by growing preference",
+   "So I would say the GCC business has been impacted by at least about 80%, 85% for us.",
+   "Right now, the tariff we are paying, additional tariff we are paying is about 10% on our products."
+  ],
+  "reasoning": "Structural demand for convenient Indian food from the growing diaspora and increasingly mainstream Western consumers is a durable tailwind, and the PLI scheme supported brand spend. But PLI ends this year, and US tariffs, West Asia shipping disruption (GCC ~15% of revenue) and higher freight are live headwinds."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Ashoka has delivered a revenue CAGR of over 20% during the last five years, reflecting the strength of the brand",
+   "The brand is now present across more than 3,500 stores in the United",
+   "States, with new listings secured in marquee retail chains including Kroger, Meijer and Sprouts.",
+   "So I would say the growth is more 60%, 65% towards the volume growth. There has been some"
+  ],
+  "reasoning": "Ashoka has compounded over 20% for five years, and Truly Indian is winning mainstream US listings (Costco, Whole Foods, Kroger, ~3,500 stores) with repeat rotations, while volume drives 60-65% of growth. There are no explicit market-share figures, and Truly Indian is still small (~$4-4.5m)."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "The Auditors’ Report for the Financial Year 2024-25, does not contain any qualification, reservation or adverse remarks",
+   "Mr. Shardul Doshi, holding the position of Chief Financial Officer, resigned from the Company w.e.f. 10th December, 2025.",
+   "• Mr. Bimal R. Thakkar, Chairman, Managing Director & CEO, whose remuneration is drawn from the Company’s U.S. subsidiary;",
+   "The Board has declared an interim dividend of 30% of the face value, reinforcing our"
+  ],
+  "reasoning": "Auditor reports are clean, there is no dilution, the company is net cash and pays steady dividends, and transcripts are consistent with results. Points of caution: a family-run company (several Thakkars in executive roles, the CMD paid from the US subsidiary), a CFO change in FY26, recurring exceptional items, and shareholder approval taken for related-party transactions expected to be material."
+ },
+ "summary": "ADF Foods exports Indian ethnic foods (frozen, ready-to-eat, pickles and pastes) under the Ashoka and Truly Indian brands to the diaspora and mainstream retailers in North America, the UK/Europe, the GCC and Australia, and also runs a US distribution business. FY26 consolidated revenue grew 15.9% to Rs683cr with EBITDA margin up to 19.1%, and H1 FY27 grew ~25% as the Surat frozen-food greenfield ramps up. FY27 revenue guidance has been cut from Rs925-1,000cr to ~Rs850cr because of West Asia shipping disruption, freight and US tariffs, though margins are guided to stay in the high teens.",
+ "red_flags": [
+  "FY27 revenue guidance cut repeatedly (Rs925-1,000cr to Rs900cr to ~Rs850cr)",
+  "PLI incentive (~Rs16cr in FY26) ends after this year; Q2 FY27 margins helped by ~Rs3cr tariff refund through COGS",
+  "GCC (~15% of revenue) severely disrupted; freight costs up 3-4% of revenue and inventory days up about two weeks",
+  "Surat plant only ~15% utilised in Q2 FY27, weighing on operating leverage",
+  "CFO changed in Dec 2025/Feb 2026; CMD remunerated through the US subsidiary and several family members hold executive roles"
+ ]
+}

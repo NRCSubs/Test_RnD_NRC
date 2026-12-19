@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Gaurav Sekhri: Sure. I think we have, as a company, done quite well in passing on the extra cost to us to our",
+   "continue to see a lot of merit in using more of our products and paying our desired price.",
+   "EBITDA grew by 37% to INR29 crores and PAT grew by 45% to INR17 crores. EBITDA",
+   "Consumer segment revenue rose to INR21 crores from INR19 crores on price"
+  ],
+  "reasoning": "Recycled rubber is a cheaper substitute for virgin natural/synthetic rubber and bitumen, so when energy and rubber prices spiked in 2026 Tinna passed on freight and input costs and held ~18-20% EBITDA margins. However the products are largely commodity-like (crumb rubber, reclaim, steel scrap), margins swing with raw material and inventory effects, and EPR credit income props up reported profitability."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Our 3,500 tonne per annum micronized rubber powder expansion is on track for commissioning",
+   "I don't think we are getting to 235,000 without setting up a new plant. We",
+   "operational efficiencies. Tinna Rubber continues to progress steadily towards Vision 2028,",
+   "supply chain disruption and some of our equipment getting stuck in the Middle East and was not"
+  ],
+  "reasoning": "Solid delivery on growth (FY23-FY26 revenue ~2x, EBITDA 2.5x; H1 FY27 revenue +25%, EBITDA +50%), the PCMB 8-10% revenue target is on track and the QIP proceeds were deployed. But targets slip quietly: the Rs1,000cr goal moved from Vision 2028 to Vision 2029, the 235,000 TPA FY27 capacity target will be missed, South Africa phase 2 and Saudi are delayed, and PCMB contribution was 'slow' through FY26."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "The Extended Producer Responsibility (EPR) policy, now",
+   "There are various mandates now in place on mandatory use of recycled plastics that is giving a",
+   "So in that case, the rubberized bitumen came as a boon and people have started using more of",
+   "to the effectiveness of this product. It is already mentioned in the IRC guidelines on where and"
+  ],
+  "reasoning": "Tyre EPR rules (worth ~Rs29cr a year to Tinna), recycled-plastic mandates, IRC-backed crumb-rubber-modified bitumen for road building and high virgin rubber/bitumen prices give durable policy and cost-driven tailwinds. Road-construction demand is seasonal and EPR economics depend on regulatory pricing of credits."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "There is no other company in the country which is operating on a pan-India basis. There is no",
+   "In H1 FY27, tyre crushing volumes grew 30% on a year-on-year basis to 86,000",
+   "tonnes. Production of MRP, micronized rubber powder and reclaimed rubber rise by 19%,",
+   "Despite global economic headwinds, export volume increased by 20% on year-on-year basis."
+  ],
+  "reasoning": "Tinna is one of India's largest ELT recyclers with the only pan-India and overseas footprint, is becoming the world's largest MRP producer, and grew crushing volumes 30% and industrial revenue 37% in H1 FY27 while saying peers saw margin hits. New businesses (PCMB tripled revenue, TPO/rCB) and an IOCL work order add share, though no industry share data is given."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "with EPR credit revenue contributing",
+   "Gaurav Sekhri: And this INR21 crores is related to the EPR credits of previous financial year. I hope you are",
+   "During Q1 FY26, the company successfully raised approximately INR78 crores through a QIP,",
+   "Mrs. Shobha Sekhri, wife of Mr. Bhupinder Kumar Sekhri,"
+  ],
+  "reasoning": "Positives include a credit-rating upgrade to CARE BBB, falling debt and transparent capex updates. Concerns: EPR credit income (~Rs29cr/yr) is accrued and a large, hard-to-verify share of profit, with confused disclosure on the call about whether prior-year EPR monetisation flowed through current PAT; a Rs78cr QIP diluted equity; promoter-family members hold places of profit; and a Haryana government land acquisition is pending on the Panipat plant."
+ },
+ "summary": "Tinna Rubber & Infrastructure is India's largest end-of-life tyre recycler, converting tyres into crumb rubber modifier for roads, micronized rubber powder and reclaim for the tyre industry, steel by-products, and newer polymer composites, pyrolysis oil and recovered carbon black, with plants across India and in Oman, South Africa and planned Saudi Arabia. Growth has been strong (FY23-FY26 revenue ~2x, H1 FY27 revenue +25% and EBITDA +50% to Rs63cr) with ~18-20% EBITDA margins helped by EPR credits and expensive virgin rubber and bitumen. Management targets ~Rs700cr revenue and Rs70cr PAT in FY27 and Rs1,000cr by FY29, funded by ~Rs100cr capex plus a Rs250cr Andhra Pradesh complex, though overseas and capacity timelines have slipped.",
+ "red_flags": [
+  "EPR credit income (~Rs29cr in FY26, Rs29.6cr in FY25) is a large accrued component of profit, and the July 2026 call gave confusing answers on how prior-year EPR monetisation was accounted",
+  "Long-term revenue target quietly moved from Vision 2028 to Vision 2029; FY27 capacity target of 235,000 TPA will not be met",
+  "Equity dilution via ~Rs78cr QIP in Q1 FY26",
+  "Promoter-family members appointed to offices of profit (related-party appointments requiring shareholder approval)",
+  "Haryana government may acquire the Panipat plant land; South Africa phase 2 and Saudi plant delayed by Middle East conflict",
+  "Overseas subsidiaries in South Africa and Saudi Arabia still loss-making"
+ ]
+}

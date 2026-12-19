@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "our portfolio and distribution channels, averaging around 8%-9% from 1st April 2026. On the non-",
+   "So the price reception has been quite normal. I mean, we didn't find any resistance in the",
+   "Sir, we have seen meaningful expansion from 48% in FY23 to 60% approximately in FY26. So how",
+   "quarter stood at INR19.6 crores with a margin, EBITDA margin of 11.5%. PAT for the quarter"
+  ],
+  "reasoning": "An 8-9% price hike passed through the trade channel without resistance, gross margin rose from ~48% to ~60% over three years, and premium SMK earns ~10 points higher EBITDA margin than the core brand. But a 65% styrene spike crushed Q1 FY27 EBITDA margin to 11.5% because export and OEM contracts reprice with a lag, so pricing power is real but slow to act."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "has been deferred by one quarter due to temporary pollution-related construction restrictions.",
+   "expected revenue growth of around 17%-18% while maintaining EBITDA margins at broadly similar",
+   "we expect EBITDA margins to improve to between 14% to 15% in Q2 FY27 and reach the",
+   "Consolidated revenue stood at INR 634.2 crores which grew by"
+  ],
+  "reasoning": "FY26 delivered 8.6% revenue and 16% EBITDA growth, and Q1 FY27 revenue grew 13.7%. However, the May 2026 promise of broadly stable margins was missed badly within one quarter (EBITDA margin 11.5%), the 1.5m-unit capacity addition slipped from Q1 to about October 2026, and the European hub switched from Spain to Italy."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "below global levels. Globally, the average number of helmets per two-wheeler is 1.52, whereas",
+   "in India it stands at 0.6, indicating substantial long-term headroom for growth. Growing",
+   "At the same time, stronger regulatory enforcement and premiumization are accelerating the shift",
+   "India-EU free trade agreement is expected to act as a meaningful long-term tailwind, supporting"
+  ],
+  "reasoning": "Low helmet penetration, stricter enforcement, premiumisation and a shift from unorganised to branded players are durable structural drivers, and India-EU/UK FTAs help exports. The core commuter market is mature (Studds brand volume CAGR ~3%), and input costs are crude-linked."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "volumes have grown at an exceptional CAGR of around 52%. ",
+   "So, I think in the last five years and also in 10 years, this number has been continuously",
+   "Sidhartha Khurana: No, we are not the leaders. I think we are number two. ",
+   "the brand has continued to grow steadily at around  3% CAGR to 72.6 lakh units in "
+  ],
+  "reasoning": "The top-three branded players are consolidating the commuter market at the expense of unorganised makers. SMK volumes grew at a ~52% CAGR, private label ~22%, and export share rose from 16.75% to ~21% of revenue, with new customers such as Decathlon. The core Studds brand grows only ~3% a year, and Studds is number two in OEM supply at ~23% share."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "of INR455 crores via offer for sale. This marks our first earnings call post-listing. I would like",
+   "Option Plan, ESOP, for eligible employees of Studds Accessories Limited and its subsidiary ",
+   "That translates into a payout of 60%.",
+   "as the Chief Financial Officer of the company with effect from 1st July 2026."
+  ],
+  "reasoning": "A high 60% dividend payout and no auditor or pledging concerns appear in the documents. However, the November 2025 IPO was entirely an offer for sale (promoter/shareholder selling, no money into the company), a new ESOP will dilute shareholders, the company is promoter-managed, and a new CFO was appointed in 2026. The annual report excerpt is boilerplate, so confidence is low."
+ },
+ "summary": "Studds Accessories is India's largest two-wheeler helmet maker by volume (Studds mass brand and SMK premium brand), with growing exports, private-label and OEM supply. FY26 revenue rose 8.6% to Rs634cr with EBITDA up 16% at a 19.3% margin, but a sharp styrene price spike cut Q1 FY27 EBITDA margin to 11.5% even as revenue grew 13.7%. Management guides high-teens revenue growth and a return to 18-20% margins by Q4 FY27, helped by the 1.5m-unit capacity addition, the Italian distribution subsidiary, Decathlon and new riding-accessory categories.",
+ "red_flags": [
+  "Q1 FY27 EBITDA margin fell to 11.5% (from ~19%) weeks after management guided broadly stable margins for FY27",
+  "Capacity expansion deferred from Q1 to about October 2026; European hub plan switched from Spain to Italy",
+  "IPO in November 2025 was entirely an offer for sale (Rs455cr), with no fresh capital to the company",
+  "New ESOP scheme approved soon after listing (dilution)",
+  "High sensitivity to crude-linked styrene raw materials; export and OEM contracts reprice with a lag",
+  "Italian subsidiary expected to be loss-making for at least two years"
+ ]
+}

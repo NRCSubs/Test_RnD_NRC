@@ -1,0 +1,55 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Management Discussion and Analysis which ",
+   "The particulars of Loans, Guarantees and Investments covered under the provisions of Section 186 of the Act are disclosed in note 38 "
+  ],
+  "reasoning": "The documents provided are only boilerplate Board's Report extracts with no operating, pricing or margin information, so a neutral score is given."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Management Discussion and Analysis which ",
+   "In accordance with Section 92 and Section 134 of the Companies Act, 2013, read with Rule 12 of the Companies (Management and "
+  ],
+  "reasoning": "No guidance, capacity or capital-allocation track record appears in the documents; neutral score."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Management Discussion and Analysis which ",
+   "     40th Annual Report 2025-26                                                                          Sika Interplant Systems Limited "
+  ],
+  "reasoning": "The extracts contain no discussion of industry or policy drivers (e.g. aerospace/defence demand), so no evidence either way."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Management Discussion and Analysis which ",
+   "     40th Annual Report 2025-26                                                                          Sika Interplant Systems Limited "
+  ],
+  "reasoning": "No customer, order or share data in the documents; neutral score."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "During the year, the Company provided loans to M/s. Aerotek Sika Aviosystems Private Limited as approved at the 32nd AGM and to its ",
+   "wholly owned subsidy M/s. Sika Tourism Private Limited for meeting statutory dues which is at arm length basis. ",
+   "All related party transactions that were entered into during the financial year were on arm’s length basis and were in the ordinary course ",
+   "nature for professional and consultancy services, pursuant to section 134 (3)(h) of the Companies (Accounts) Rules, 2014 are annexed "
+  ],
+  "reasoning": "Standard arm's-length related-party language, but the company lends to an associate (Aerotek Sika Aviosystems) and to a subsidiary, Sika Tourism, that apparently needs funds for statutory dues, and has related-party professional/consultancy arrangements. Without auditor remarks or amounts, the score is neutral with low confidence."
+ },
+ "summary": "Sika Interplant Systems is a small Indian aerospace and defence engineering company; the documents provided contain only boilerplate Board's Report extracts for FY2025 and FY2026 and no operating discussion or concall commentary. No assessment of business momentum, pricing or outlook can be made from them. All scores are neutral with low confidence pending substantive MD&A or transcript material.",
+ "red_flags": [
+  "Loans to associate Aerotek Sika Aviosystems and to subsidiary Sika Tourism (a non-core business) to meet its statutory dues",
+  "Related-party transactions for professional and consultancy services disclosed via AOC-2",
+  "Source documents are boilerplate only; no MD&A or concall evidence available"
+ ]
+}

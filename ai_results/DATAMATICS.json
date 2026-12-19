@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "EBITDA increased 30% to INR 115.5 crores, which is an expansion of 301 basis points to 21.1%.",
+   "it's a mix of deals, operational efficiencies, and the cost optimization that we were driving.",
+   "So, actually, our deal sizes are going up. It's just that they're not the annuity types.",
+   "we see more competition coming from internal teams, from GCCs and not so much from the other tech players."
+  ],
+  "reasoning": "EBITDA margin rose from roughly 12% to about 21% over two years, but management puts this down to cost cuts, operating leverage and deal mix rather than higher prices. Customers moving work to in-house captives (GCCs) and AI-led deflation of headcount-based work point to limited pricing leverage in mid-tier IT/BPM services."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "We had talked about being in the vicinity of about 20%. So that's really where we are.",
+   "As of now, for H1, we've done a 10.7% growth. So in that sense, beaten our expectations.",
+   "We will be closing around mid-teens kind of growth",
+   "TNQ has also had a healthy growth. So I think that, that acquisition has panned out extremely well for us."
+  ],
+  "reasoning": "Guidance has been met or beaten: FY26 mid-teens growth including acquisitions, FY27 high-single-digit growth guide running ahead at 10.7% in H1, and the 100-150bp margin improvement target is on track at around 20-21%. The TNQTech and Dextara acquisitions have been integrated and are growing. Organic growth is modest, though, and the large net-cash pile (INR 557-710cr) remains mostly undeployed."
+ },
+ "tailwinds": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "about 60% of the deals we won have been AI-led or largely AI-driven.",
+   "There is still a degree of softness in the market because of the war and the uncertainties.",
+   "One is automation by themselves and the second is the captives.",
+   "The projects are becoming smaller tenure projects versus the large annuity deals"
+  ],
+  "reasoning": "AI-led modernisation and agentic automation are creating demand, but management itself cites soft Western markets, political headwinds, a shift to GCC captives and shorter non-annuity AI projects. Overall the industry backdrop for Indian mid-tier IT/BPM is mixed rather than a strong structural tailwind."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "Digital Experiences had a softer quarter as 2 of our clients transitioned work to their captive centers.",
+   "H1, we probably added 6, 7-odd clients.",
+   "We are focusing on farming and mining existing accounts and those relationships are panning out quite well.",
+   "From an organic perspective, it will be mid-single-digit kind of growth that we will see."
+  ],
+  "reasoning": "Organic growth has been mid- to high-single-digit, roughly in line with mid-tier peers. Headline growth of around 20% in FY26 was largely inorganic (TNQTech), and two Digital Experiences clients were lost to captives. AI-led wins and account mining show some wallet-share gains, but there is no clear evidence that the company is taking share."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "During the year, the Company did not enter into any transaction, contract or arrangement with related parties that could be considered material",
+   "We don't capitalize these expenses.",
+   "Changes in the new labour codes resulted in a one-time increase of Rs. 40.3 crores in gratuity",
+   "We don't separately carve out and share the information about the AI product specific revenue."
+  ],
+  "reasoning": "Accounting is conservative: INR 40-50cr a year of R&D is expensed rather than capitalised, the business is net cash and no material related-party transactions are reported. The annual report excerpts are boilerplate and say nothing on pledging or auditor remarks. Disclosure is limited (no AI revenue split, no segment sub-splits), and the company is promoter-family run."
+ },
+ "summary": "Datamatics Global Services is a Mumbai-based mid-tier IT and BPM services company (Digital Operations, Digital Technologies, Digital Experiences), with 57% of revenue from the US and 24% from UK/Europe, and holds about INR 557cr of net cash. Cost optimisation and the TNQTech content acquisition lifted EBITDA margin from about 12% to about 21% and drove roughly 20% growth in FY26, while organic growth stays in high single digits and FY27 is guided at high single digits (H1 +10.7%). Management targets INR 3,000cr revenue in about 3 years through AI-led deals, account mining and acquisitions, against risks from captives/GCCs, AI deflation and soft Western demand.",
+ "red_flags": [
+  "Clients moving work to in-house captive centres (two Digital Experiences clients in FY26); management names captives and client self-automation as key risks",
+  "Much of the recent growth was inorganic (TNQTech); organic growth guided only mid- to high-single-digit",
+  "Large net-cash pile (INR 557-710cr) with no acquisition or buyback yet; capital allocation still open",
+  "Annual report MD&A excerpts are governance boilerplate with little business disclosure; no AI or product revenue split disclosed",
+  "One-time INR 40.3cr labour-code charge in Q3 FY26; acquisition intangible amortisation adds an 'adjusted EBIT' metric"
+ ]
+}

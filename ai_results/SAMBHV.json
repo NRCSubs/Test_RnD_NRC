@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "level. Rest actually we either passed on through our credit note or we are giving certain discounts",
+   "We are able to get the same price or 1% to 2% lower than the big brands of India in",
+   "pipe today is decided on the HR coil price, as many big manufacturing companies today that",
+   "per ton stood at 9,500 excluding sponge iron sales. PAT more than doubled to INR56 crores."
+  ],
+  "reasoning": "Sambhv sells commodity MS/GP pipes and stainless CR coils whose prices follow HR coil and steel cycles. Only 50-60% of recent price gains reached EBITDA, and it prices at par with or 1-2% below the big brands. EBITDA per ton swings with raw-material timing (about 7,500 for FY26, 9,500-10,000 in strong quarters). Its edge is low cost from integration (captive iron ore, coal and sponge iron), not the ability to raise prices."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "reflects the strength of our integrated business model, disciplined execution capabilities and the",
+   "So if you remember in the last quarter call, we have given a guidance of INR7,000 to INR8,000",
+   "capacity from 58,000 tons per annum to 1,16,000 tons per annum. With the consent to operate",
+   "Over the past three years, we have grown our"
+  ],
+  "reasoning": "FY26 delivered 37% volume, 60% revenue and 79% EBITDA growth. Q1 FY27 EBITDA per ton of over 10,000 beat the 7,000-8,000 guide, the stainless CR coil debottlenecking (doubling capacity) was completed, and the Kesda greenfield is reported on schedule for Q4 FY27. The Kesda plant is not yet proven, peak debt will reach about INR1,000-1,150cr, and management admits segment-level profitability cannot be tracked because of its transfer-pricing setup."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "But now HR coil will go back to those prices, no such effect is seen going forward because we",
+   "have a backup of safeguard duty for 1 or 2 years, let's say what the government does if there is",
+   "So I think the pricing competition is not there. Since India is very much import-dependent for",
+   "have signed MOU with the Ministry of Steel under the PLI scheme 1.2 for stainless steel CR"
+  ],
+  "reasoning": "Infrastructure, water (Jal Jeevan), solar, warehousing, metro and railway build-outs support steel pipe demand, while the safeguard duty, QCO and PLI 1.2 support domestic stainless steel against imports. MS pipe prices are softening, the industry expects a weak Q2, and steel is cyclical, so the tailwind is real but not risk-free."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Sales volume reached all-time high of 3,96,000 ton, registering growth of 37%. Value-added",
+   "including Engineers India Limited and Chennai Metro Rail Limited. We also signed 18 new",
+   "Vikas Kumar Goyal: We will have 10% to 12% of MS coil & pipe market share and 10% to 12% of stainless steel",
+   "Sales volume grew by 16% year-"
+  ],
+  "reasoning": "Volume growth (37% in FY26, 16% in Q1 FY27, with value-added products up 27-51%) is well ahead of the steel pipe industry. Sambhv is adding approvals (EIL, Chennai Metro) and has grown co-branding partners from 10 to 28 in one quarter. The 10-12% share targets are aspirations, and the gains come mainly from new capacity in a fragmented market rather than demonstrated share data."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "of renewable energy. The board has also approved a preferential issue of fully convertible",
+   "No, it is not an enabling provision. Promoter family is serious about putting INR100 crores",
+   "Management: So, currently, see, our system doesn't allow us to calculate because we are fully integrated and",
+   "all the departments and all the plants are interlinked. So currently, the transfer pricing and all"
+  ],
+  "reasoning": "The documents contain no auditor remarks, related-party detail or pledging data, so confidence is low. Promoters are putting in INR100cr through warrants (a show of commitment, though it dilutes holders soon after the IPO). The business is family-run with the third generation being inducted, and management concedes that internal transfer pricing and segment profitability are not properly tracked."
+ },
+ "summary": "Sambhv Steel Tubes is an integrated Chhattisgarh producer running from iron ore and coal through sponge iron and HR coil to ERW/GP pipes and tubes, and has recently added stainless steel CR coils sold through a co-branding network. FY26 revenue grew 60% to INR2,413cr and PAT more than doubled to INR143cr; Q1 FY27 set new records at a 13% EBITDA margin. Management guides only 10-15% EBITDA growth for FY27 while it builds the debt-funded 3.6 lakh tpa Kesda stainless plant (Q4 FY27) on the way to over 2 million tpa by 2030, so returns will depend on steel price cycles and on ramping up a new product line.",
+ "red_flags": [
+  "A debt-funded capex cycle (INR930cr for Kesda plus about INR200cr more) takes peak debt to about INR800-850cr term and INR200-300cr working capital",
+  "Commodity exposure: EBITDA per ton swings with HR coil and raw-material timing, and only 50-60% of price gains were retained",
+  "Equity dilution through a INR100cr promoter warrant issue shortly after the IPO",
+  "Management says its systems cannot allocate transfer prices or segment-level profitability across the integrated plants",
+  "Family-run business with no formal succession planning yet"
+ ]
+}

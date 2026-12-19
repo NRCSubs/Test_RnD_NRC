@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "EBITDA %  11.35  11.24  12.06  12.79  13.09  16.36",
+   "RM Consumption (Including Products Traded)  157.70  192.21  209.54  229.55  277.22  358.34",
+   "Revenue from Operations (Net of Discounts / Rebates)  70,182.91  59,787.00  50,771.82  46,988.20  43,180.54  38,145.65",
+   "to consumers by reducing MRPs proportionately across the 15 products affected by "
+  ],
+  "reasoning": "Standalone EBITDA margin fell from 16.4% in FY21 to about 11.3% in FY25-26, and raw material cost rose from about 36% to 39% of gross sales in FY26, so cost inflation was not fully passed on. Gross-to-net discounts and rebates run near a quarter of gross revenue, which points to a dealer-push, scheme-driven market rather than premium pricing, despite the chelated micronutrient brand."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Trade Receivables Turnover (in days) - On NET Sales  45  69  77  84  89  104",
+   "expected to achieve gross revenue of around Rs.950 crores in FY ",
+   "revenue registering a robust growth of 17.87%, increasing from ",
+   "Loan Funds  134.53  103.93  93.76  61.72  35.23  38.74"
+  ],
+  "reasoning": "FY26 standalone gross revenue of Rs917.6cr came in about 3-4% short of the Rs950cr guided from dealer bookings, though consolidated reached Rs957cr. Over five years it has steadily cut debt (standalone loans Rs135cr to Rs39cr), improved receivable days from 104 to 45 and inventory days from 135 to 67, and commissioned new plants (Saykha, Lucknow, JAFZA). Capacity utilisation has stayed in the low-to-mid 70s, and the documents are heavy on awards and PR with little candid discussion of misses."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "imports from China. The HD range has continued to demonstrate ",
+   "Fertilizer Control Order, especially with the reduction in GST rates that directly ",
+   "potential El Niño conditions, China’s fertilizer export restrictions, ",
+   "subdued farm-gate prices and the projected 94% monsoon relative "
+  ],
+  "reasoning": "Micronutrients, water-soluble fertilizers and biologicals gain from soil-health awareness, the GST 2.0 rate cut and substitution of Chinese water-soluble NPK imports, where China's export curbs help domestic makers. Demand stays tied to the monsoon and farm incomes, and management itself calls FY27 challenging (El Niño risk, 94% LPA monsoon), so these tailwinds are real but cyclical."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "recording growth of 48.98% and 91.81% respectively, strengthening ",
+   "secured orders worth ₹1,084.40 crore from 1,788 dealers across ",
+   "temporarily impacted by the relocation of M/s. Amarak Chemicals "
+  ],
+  "reasoning": "Revenue has compounded about 14% a year since FY21 and dealer bookings rose about 31% to Rs1,084cr for FY27, with domestic subsidiaries (Mirabelle +49%, Equipments +92%) growing fast. The documents give no industry growth or market-share figures to benchmark against, and international sales slipped in FY26 during the Amarak relocation."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "Equity Dividend %  25.00  12.00  10.00  10.00  8.00  8.00",
+   "Debt-Equity  0.14  0.14  0.26  0.43  0.53  0.75",
+   "the signing of a Brand Champion MoU with Mr. Sourav Ganguly ",
+   "by Dr. Rahul Mirchandani. The Company strengthened its digital "
+  ],
+  "reasoning": "There is no equity dilution, leverage has fallen sharply and dividends have doubled, which are positives. The excerpts include no auditor remarks, related-party, pledging or remuneration detail, and the reports read as promoter-centric (CMD books, personal awards), while key business sits in an associate (Amarak) and in subsidiaries, which reduces transparency. Score kept neutral."
+ },
+ "summary": "Aries Agro is a Mumbai-based maker of chelated micronutrients, water-soluble 'HD' NPKs, sulphur bentonite, biologicals and farm equipment, sold through about 1,800 dealers across India with a UAE sulphur operation through its associate Amarak. Standalone gross revenue grew 17.9% to Rs918cr in FY26 with improving ROCE (19%), lower debt and much better working capital, although EBITDA margins have compressed from 16% in FY21 to about 11%. Management guides about Rs1,010cr gross revenue for FY27, backed by Rs1,084cr of dealer bookings, but flags a difficult monsoon and geopolitical backdrop.",
+ "red_flags": [
+  "Standalone EBITDA margin has compressed from 16.4% (FY21) to about 11.3% (FY26) and raw-material cost share rose in FY26",
+  "Headline 'gross revenue' is about 30% above net revenue because of large discounts and rebates; net revenue is the relevant figure",
+  "FY26 standalone revenue (Rs917.6cr) fell short of the Rs950cr guidance, and dealer bookings have historically exceeded realised revenue",
+  "Part of the international business sits in an associate (Amarak Chemicals FZC) whose plant relocation disrupted FY26 export sales",
+  "Annual report communication is dominated by awards, PR and promoter publicity with little quantified disclosure on market share or segment margins"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "pricing_power": {
+  "score": 8,
+  "confidence": "high",
+  "quotes": [
+   "Gross Margin % 65.7% 67.2%",
+   "During the period, continued to report industry-leading gross margin of around 65.3%. The profit",
+   "the last 2 years, our ASPs have not moved as quickly as they've typically moved in the past. So",
+   "of the categories we operate. So we will not be taking any price hikes in existing products, but"
+  ],
+  "reasoning": "Gross margins of ~65-67% and EBITDA margins of ~44-47% held through a multi-year demand slump with almost no end-of-season discounting, showing strong brand and category pricing power. However, management concedes ASPs have lagged for two years and it relies on collection upgrades rather than price hikes, and FY26 gross margin slipped 150bp."
+ },
+ "management_execution": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "2024-25 (FY 24-25) recording a growth of 3.5%. The",
+   "reflecting a growth of about 0.6% over the same quarter two of last year. The quarter's",
+   "Thank you for this question. While I agree on us having to do better overall as a company, I feel",
+   "us opening it, because it was a pure mistake from a new store opening perspective. So, these are"
+  ],
+  "reasoning": "Revenue has been near-flat for three years (FY24 Rs1,368cr to FY26 Rs1,435cr) with PAT declining, net store closures, and repeated promises of a recovery that keep being pushed to the next season while blaming wedding dates and festive shifts. Positives are cash conversion above 90%, no debt-funded expansion, candour about mistakes, and strong growth in Twamev."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "from unbranded to Ready-Made Garments (RMG) is",
+   "increasing trend of multi-day wedding functions in",
+   "subdued consumer sentiment and severely impacted",
+   "a few years before, 80% of our market is unorganized player. And of course, in last 3, 4 years, a"
+  ],
+  "reasoning": "Long-run drivers (shift from unbranded to branded ethnic wear, big-ticket multi-day weddings, premiumisation) are real, and the market is ~80% unorganised. Near-term, wedding-date volatility, weak discretionary sentiment and GST changes have held the category back for three years, so the tailwind is durable but currently muted."
+ },
+ "market_share_gain": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "of that peer set, it seems that we are losing market share. So how would you frame your relative",
+   "SSG during FY26 grew by 2.7% over FY25.",
+   "growth of 40% in Q3 and YTD along with SSSG growth of 12% in Q3 and around 16% in the",
+   "There, we are under 1% of the market share right now, and we are still one of the largest players."
+  ],
+  "reasoning": "Low single-digit SSG, net store closures and sub-5% sales growth while newer organised peers (e.g. Tasva, regional chains) grow fast suggest the flagship Manyavar brand is ceding share, as analysts pointed out. Twamev's 40% growth and Mohey's tiny share give some offset but are small relative to the base."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "Borrowings involving interest coverage.",
+   "Moreover, during FY26, the Company reported strong cash conversion ratio of approx. 98%,",
+   "Debtors’ turnover 2.26 2.34 (3.42)%"
+  ],
+  "reasoning": "Debt-free with high cash conversion and consistent, transparent disclosure of customer sales and SSG; no auditor qualifications or related-party issues surface in the excerpts. The franchise model leaves receivables high (debtor turnover ~2.3x), and the provided MD&A and calls say little about promoter actions or related parties, so confidence is low."
+ },
+ "summary": "Vedant Fashions owns Manyavar, India's leading men's wedding and celebration-wear brand, plus Mohey (women's), Twamev (premium) and Diwas (value), sold mainly through ~1.8 million sq ft of franchised exclusive outlets with industry-leading 65%+ gross and ~44% EBITDA margins. Growth has stalled for three years (FY26 revenue +3.5%, PAT down, SSG ~2.7%, H1 FY27 customer sales +2%) amid weak sentiment, wedding-date swings and rising competition, with net store closures and ASP stagnation. Management expects an H2 FY27 recovery from new collections, marketing, a loyalty programme, faster premium-brand expansion and competitor consolidation, but delivery has repeatedly lagged its optimism.",
+ "red_flags": [
+  "Three years of near-flat revenue with declining PAT and EBITDA margin compression (46.6% to 44.3% in FY26)",
+  "Low single-digit same-store growth and net store closures, while analysts point to market share loss versus newer organised peers",
+  "Recovery repeatedly promised for the next season and attributed to calendar/wedding-date shifts",
+  "High receivables from the franchise model (debtor turnover ~2.3x)",
+  "Gap between primary (company) and secondary (customer) sales growth attributed to GST changes"
+ ]
+}

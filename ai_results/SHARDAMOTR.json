@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "Now for direct by parts like catalyst, it's a complete pass-through that is clear.",
+   "Mostly direct materials are also indexed. Now in this particular quarter, there is also onetime",
+   "premium freight or premium price RM procurement, which has been absorbed by us to ensure a",
+   "was some impact of non-indexed commodities also, which has impacted that. Therefore, gross"
+  ],
+  "reasoning": "Catalysts are fully passed through and most direct materials are indexed with a lag, which protects absolute gross profit, but the company absorbs non-indexed costs and one-off premium freight. EBITDA margin has drifted from ~12% to ~10.3-10.4% in FY27 and management declines to disclose catalyst-adjusted numbers, so there is no evidence of real pricing power beyond cost-plus recovery."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Gross profit for the period was INR586.7 crores, up 7% Y-o-Y, again, largely in line with",
+   "have not explicitly guided, but you have mentioned that we will be doing higher than industry",
+   "of quarters delay in the launch. We are following customer schedules, and we'll start the sample",
+   "Our Chakan-3 lightweighting facility is ramping up in line with customer schedules. We have"
+  ],
+  "reasoning": "Steady order wins (premium 2W emissions, Donghee-backed control arms, export tubes worth $61.5m lifetime in H1 FY27) and capex tied to confirmed programmes, but underlying gross profit growth has only matched the industry despite hints of 400-500bp outperformance, North American export SOPs slipped by a couple of quarters, and the large cash pile is still waiting for an acquisition."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "CAFE 3, notified in September 2026 and applicable from",
+   "proposes an initial phase for passenger vehicles from April 2029, with further requirements",
+   "Directionally, BS7 could increase emission system content per",
+   "LPG, hybrids, and EVs together accounted for 41.9% of passenger vehicle retail sales, exceeding"
+  ],
+  "reasoning": "Tightening emission and efficiency norms (WLTP from April 2027, CAFE 3, draft BS7) and healthy PV/CV demand raise exhaust content per vehicle, and lightweighting is powertrain-agnostic. The long-term EV shift erodes the core exhaust business, and BS7 is still only a draft."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "and so is the value market share. As we said, the value market share has further gone up from",
+   "12.5% to 14% on a full year basis.",
+   "So broadly, this is the reason. There is nothing as such in terms of losing market share, etc. And",
+   "share. Now while the opportunity with that company is very attractive and that they represent a"
+  ],
+  "reasoning": "Lightweighting share rose from 12.5% to 14% and the company entered premium two-wheelers and new export customers, but the core emissions business has grown roughly in line with (sometimes below) the industry, analysts repeatedly asked about share loss, and Sharda remains absent from India's largest PV maker."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "we have said previously also, due to the customer confidentiality, we cannot share the numbers",
+   "numbers, we will get back on that in due course of time. We are still working on it. As of now, ",
+   "allows us to reward the shareholders. Accordingly, the Board is taking decisions.",
+   "During the year under review, no material orders were passed by the Regulators, Courts or Tribunals that"
+  ],
+  "reasoning": "The documents show no auditor qualifications, pledging or dilution, and the company has a dividend policy and a past buyback. Disclosure is limited, though: catalyst pass-through and value-added sales figures are withheld, and the annual report excerpt is boilerplate, so confidence is low."
+ },
+ "summary": "Sharda Motor Industries makes exhaust/emission systems for Indian passenger and commercial vehicles and is building lightweighting (control arms, links, subframes via a Donghee licence) and export businesses. FY26 revenue rose 20% to Rs3,397cr and H1 FY27 revenue rose 44%, but much of that is catalyst pass-through; gross profit grew 14% and EBITDA margins slipped to ~10.3%. Growth should come from WLTP/BS7 content gains, lightweighting order ramp-ups and North American export programmes, while the EV transition is a long-term threat to the core business.",
+ "red_flags": [
+  "Reported revenue inflated by catalyst pass-through; management refuses to disclose catalyst or value-added sales figures",
+  "EBITDA margin compression from ~12% to ~10.3% in FY27 despite strong top-line growth; one-off premium freight and non-indexed costs absorbed",
+  "Core emissions growth only in line with or below industry; repeated analyst questions about market share loss",
+  "Delays of a couple of quarters in North American export SOPs",
+  "Large cash balance with an unspecified acquisition search and no timeline",
+  "Core exhaust business exposed to long-term EV adoption"
+ ]
+}

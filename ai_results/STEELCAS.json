@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "We have not given any price reduction to any customer in the U.S.",
+   "And as far as the U.S. tariffs are concerned, their additional impact is 50%.",
+   "principally a timing mismatch between input cost movements and customer price revisions",
+   "EBIDTA margin was at 30.64%, an increase of 104 bps from 29.60% in FY25."
+  ],
+  "reasoning": "A raw-material pass-through mechanism and refusal to give U.S. customers tariff discounts point to real pricing power, and FY26 EBITDA margins were ~30%. Margins dipped to ~24.5% in Q2 FY27 on pass-through lag, new-product and manpower costs, and management itself guides only 25-27% as sustainable."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "The company has remained debt free for the third consecutive",
+   "Yes, this was guidance in the first quarter investor call. But as we speak, and with improved",
+   "Management is",
+   "currently targeting commissioning of the new foundry around 1 April 2028, while making"
+  ],
+  "reasoning": "Debt-free, ~29% ROCE, a consistent 20% payout and capacity expansion (29,000 to 40,750 TPA, Rs151cr) funded from internal accruals. FY27 revenue guidance was raised from 20%+ to ~30% and H1 grew 23%. FY26 growth was only 13% amid U.S. tariff disruption, H1 FY27 PAT grew just 10%, and the new foundry is not due until April 2028."
+ },
+ "tailwinds": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "So the higher commodity prices are leading to an increase in demand in these 4 industries.",
+   "Second, there are also some tailwinds of China Plus One strategy, which is also helping us.",
+   "While we are seeing some moderation in the U.S. due to tariff-related and",
+   "to study the fine print. But at the moment, the duty levels are around 6%, "
+  ],
+  "reasoning": "Mining, earthmoving and construction capex supported by high commodity prices, China-plus-one sourcing and India-EU trade access are real demand drivers. Offsets are 50% U.S. tariffs, which slowed FY26, and ~90% dependence on cyclical mining, earthmoving and construction."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Fourth is the existing customers are willing",
+   "to make us develop more parts compared to the competition.",
+   "product categories supplied to the U.S., our pricing remains approximately",
+   "32 new parts have been developed and 15 out of them have been"
+  ],
+  "reasoning": "Customers are giving Steelcast more parts (111-part development programme, 15 commercialised in FY27), it is entering railroad/defence/GET and new export countries, and sales volume rose 28% YoY in Q2 FY27. There are no industry share figures, and much of the share-of-wallet claim comes from management."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "low",
+  "quotes": [
+   "I think you have really, been very minority shareholder friendly. The kind of disclosures that",
+   "maintaining a consistent annual payout of 20%.",
+   "Mr. Rushil C. Tamboli",
+   "Chairman & Managing Director"
+  ],
+  "reasoning": "Debt-free balance sheet, regular dividend payout, detailed disclosure of volumes, order book and margins, and no auditor or pledging issues visible in the excerpts. The board is promoter-family led (Chairman & MD plus his son as whole-time director), and the documents say little about related-party transactions."
+ },
+ "summary": "Steelcast is a Bhavnagar-based maker of steel and alloy-steel castings, largely machined, for global mining, earthmoving and construction OEMs, with ~57% export revenue. FY26 revenue grew 13% to Rs423cr at ~30% EBITDA margin, and H1 FY27 revenue rose 23% with guidance raised to ~30% growth for FY27, though margins slipped to ~25% on pass-through lag and pre-expansion costs. A debt-free, internally funded expansion to 40,750 TPA by ~April 2028 and diversification into rail, defence and Europe underpin growth, with U.S. tariffs and sector cyclicality the main risks.",
+ "red_flags": [
+  "EBITDA margin fell from ~30% (FY26) to ~24.5% in Q2 FY27, and management guides sustainable margins of only 25-27%",
+  "~90% revenue concentration in cyclical mining, earthmoving and construction end markets",
+  "U.S. tariff exposure (additional 50% duty) slowed FY26 growth",
+  "Physical order book covers only ~3 months of sales; a large capex is committed on customer forecasts rather than firm orders",
+  "Promoter-family dominated executive board"
+ ]
+}

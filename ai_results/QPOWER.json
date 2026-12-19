@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "Power the coil product factory is 34%. At Endoks level it's about 30% and at Mehru level it's",
+   "Importantly, every executable order currently in our order book has been booked above the",
+   "are signed at higher prices. So, if the prices of these raw materials or oil falls after a few months,",
+   "yes, every product what we are, I think we are the bottleneck."
+  ],
+  "reasoning": "The niche HVDC/FACTS coil and reactor business earns about 34% EBITDA margin, with few global rivals (Trench, now owned by GE), and new orders are said to be booked above margin guidance. But about 99% of contracts are fixed-price, so input spikes cannot be passed through mid-contract: standalone material cost rose from 35% to 45% of sales in Q2 FY27. The Mehru (16-18%) and PCS/BESS (10-12%) businesses earn much thinner margins."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "We had originally guided the market to approximately INR 800 crores of consolidated revenue,",
+   "of INR 1,007 crores, a growth of nearly 157% YoY, with a full-year EBITDA margin of 23.5%,",
+   "and we are now targeting completion by June 2026 ahead of our earlier",
+   "our global coil factory commenced manufacturing operations on 20th of October."
+  ],
+  "reasoning": "FY26 beat guidance: revenue was INR1,007cr against an initial INR800cr guide and a revised INR900cr, and EBITDA margin was 23.5% against about 22%. Mehru's margin target was also met. However, much of the growth came from consolidating acquisitions (Endoks, Mehru), and the Sangli coil factory, which management said would be ready ahead of schedule by June 2026, started only on 20 October, after regulatory delays, with about 60 customer audits still to follow."
+ },
+ "tailwinds": {
+  "score": 9,
+  "confidence": "medium",
+  "quotes": [
+   "Investments in transmission infrastructure, HVDC, FACTS, renewable integration, grid",
+   "two more HVDCs coming up in the next year. But apart from the Indian HVDCs we have",
+   "Demand has been particularly robust from the Middle East, Europe, United States and",
+   "In domestic market, we are the only option, so which means that anything that is Make in India"
+  ],
+  "reasoning": "Grid build-out for renewables, HVDC and FACTS projects in India and abroad, BESS, and US data-centre demand together are strong, multi-year, global drivers. The GE-Trench deal also shows the strategic value of these products. Execution bottlenecks and supply-chain constraints are the main brakes, not demand."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "we see global opportunity as much larger than India even though in India we are the dominant",
+   "Coming to the demand environment and our order book, our consolidated order book for the",
+   "Win-Win has also secured orders for 800 kV HVDC porcelain insulators and also 765 kV",
+   "I believe the sourcing volume from Quality Power can go up drastically over the next 2, 3 years,"
+  ],
+  "reasoning": "QPOWER is the only Indian maker of HVDC reactors and is winning global HVDC projects (Korea, Abu Dhabi, Australia), and its order book of over INR2,000cr is about twice revenue. The newly acquired insulator business is winning 765-800kV orders. Much of the headline growth is inorganic, and the company is capacity-constrained until the new plants clear customer audits, so organic share gains are harder to measure."
+ },
+ "governance": {
+  "score": 5,
+  "confidence": "medium",
+  "quotes": [
+   "nature of relationship Wife of Director Mr. Bharanidharan Pandyan",
+   "approved the limit for Salary / Remuneration upto Rs 5 Cr per ",
+   "on the preferential issue, preparations for the QIP, due diligence relating to the Winwin ",
+   "Mehru, we have a put and call option after 7 years. With Endoks, we can do it, but I"
+  ],
+  "reasoning": "Related-party transactions are disclosed as at arm's length, but they include rent paid to promoter family members and an unusual 25-year approval of up to Rs5cr a year in salary for the Joint MD's wife. A preferential issue and an INR700cr QIP came soon after the IPO, and the acquisitions (Sukrut, Winwin) were funded partly by share swaps. Two-thirds of profit comes from 51%-owned subsidiaries, so a large share goes to minority holders. The only secretarial observation was a minor three-hour delay in filing results."
+ },
+ "summary": "Quality Power Electrical Equipments makes HVDC/FACTS reactors and coils (standalone), instrument transformers (Mehru, 51%), power electronics and BESS converters (Endoks, Turkey, 51%) and, after the Winwin/WS acquisition, high-voltage insulators. FY26 consolidated revenue rose about 157% to INR1,007cr at a 23.5% EBITDA margin, beating guidance, and the order book has passed INR2,000cr. New capacity at Sangli and Turkey points to strong growth (management targets about 50% in FY28), but this depends on clearing about 60 customer audits, absorbing new fixed costs and funding much larger working capital through the planned QIP.",
+ "red_flags": [
+  "Equity is being raised often (IPO, then a preferential issue, then a planned INR700cr QIP, with about INR300cr earmarked for working capital) and the acquisitions involve share swaps",
+  "About 99% of the order book is fixed-price, exposing margins to copper, aluminium and resin spikes; standalone material cost rose from 35% to 45% of sales in Q2 FY27",
+  "Working capital and inventory are swelling (OCF/EBITDA fell from about 0.5 in FY25 to about 0.1 in H1 FY26), and the in-house CTC cable adds about four months of working capital",
+  "Related-party payments to promoter family, including a 25-year approval of salary up to Rs5cr a year for the Joint MD's wife",
+  "Growth relies heavily on acquisitions and 51%-owned subsidiaries, with large minority interest leakage",
+  "The Sangli factory was delayed from its June 2026 target to October 2026, and roughly six months of customer audits still stand between it and full revenue"
+ ]
+}

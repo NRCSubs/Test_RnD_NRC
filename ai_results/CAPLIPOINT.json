@@ -1,0 +1,66 @@
+{
+ "pricing_power": {
+  "score": 8,
+  "confidence": "medium",
+  "quotes": [
+   "jumping 160 basis points from 36.5% to 38.1% and the PAT margin going ",
+   "D. Muralidharan: The only important point is the contribution margins have remained either same or it has ",
+   "improved only. That means there is no price erosion, there is cost control. Capex will vary from ",
+   "biggest export market, USA, has resulted in deflationary pressure on "
+  ],
+  "reasoning": "Consolidated EBITDA margin of about 38% (up 160bp in FY26) and stable contribution margins point to real pricing strength in its core Central American and Latin American private-market niche, where it owns distribution and warehouses and faces few Indian or Chinese rivals. US generics remain a deflationary, volume-based market ('U.S. will continue to be a volume-based sales'), and Caplin Steriles margins dipped in Q2 FY27, so not higher."
+ },
+ "management_execution": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "previous highest consolidated revenue from operations to touch a new ",
+   "while tripling both its free cash reserves and liquid assets over the last ",
+   "Garvit Goyal: Good evening, sir. First question is on Oncology's API facility. It is getting further delayed, sir. ",
+   "latest PPT, the number has been reduced to 10. I just wanted to understand what were the reasons "
+  ],
+  "reasoning": "There is a long record of steady 13-20% growth with rising margins, about Rs900cr of capex funded internally, and a US front-end (CSU) that turned profitable in its first year and roughly doubled daily sales. Against that, project timelines keep slipping (oncology API from Q1 to Q3 FY27 and beyond, COL-II to August 2027), FY28 US launch guidance was cut from 14+ to 10, and receivable days keep running above the promised 120."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "at a Compounded Annual Growth Rate (CAGR) of 8.6%. Generics make ",
+   "Pricing Pressures: The Drug Price Control Order (DPCO) framework ",
+   "biggest export market, USA, has resulted in deflationary pressure on ",
+   "because we get a 16% advantage over price when you participate in the tenders in Mexico. "
+  ],
+  "reasoning": "Latin American generics markets are growing at high single digits, with rising generic penetration and tender opportunities in Mexico and Chile, and US sterile injectables offer niche opportunities. These are moderate, steady tailwinds rather than strong structural ones: US generic pricing is deflationary and LatAm growth depends on currency and government payment cycles."
+ },
+ "market_share_gain": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "daily average sales has nearly doubled from 33,000 USD last year to 61,000 USD on a daily ",
+   " Against the whole year of Rs. 92 crores last year turnover, first half has already given us a ",
+   "We participated in eight different products for a two-year tender, which we won ",
+   "slowing down, and LATAM has grown a bit softly against your balanced revenue. Your "
+  ],
+  "reasoning": "There is clear share gain in new arenas: CSU's US own-label sales in H1 FY27 (Rs103cr) exceeded all of FY26 (Rs92cr), the company won all eight products bid in a two-year Mexican tender, and regulated-market share of revenue rose from 18% to 21%. The core LatAm business, now about two-thirds of revenue, is growing more slowly, and US B2B contract-manufacturing share is being deliberately de-emphasised."
+ },
+ "governance": {
+  "score": 7,
+  "confidence": "medium",
+  "quotes": [
+   "11-days is attributable to this FCTR, which is non-interest receivable, but it is not shown to me in the ",
+   "D. Muralidharan: We have had about INR 20 - 21 crores of realized gain over the year. The remaining about INR 40- ",
+   "and it stands at about 67%, including the transit goods. 55% are there in our warehouses and ",
+   "keep the liquidity, which will help us on the contrary, instead of we rewarding the shareholder. "
+  ],
+  "reasoning": "The company is debt-free with no equity dilution or auditor issues visible, and cash of about Rs1,500cr is self-generated. Points that need watching: receivables have stretched to 121-136 days (government tenders, El Salvador), a sizeable part of other income is unrealised forex gain, the group is founder-family run (Chairman and Vice Chairman are father and son), and a large cash pile is retained rather than returned, with acquisitions and Mexico funded through a Hong Kong subsidiary."
+ },
+ "summary": "Caplin Point is a debt-free, vertically integrated generics maker that earns most of its revenue by owning distribution to private pharmacies in Central and Latin America, while building a US sterile-injectables business (Caplin Steriles, plus an own-label front end) along with API, oncology and CRO capabilities. FY26 revenue grew about 13% to Rs2,187cr with a 38% EBITDA margin and about Rs1,470cr of cash, and H1 FY27 revenue grew about 19% as US own-label sales scaled sharply. Management guides to sustained 25-26% PAT margins while a heavy capex cycle (COL-II, oncology API, Pondicherry OSD, a Mexico plant) is funded internally, and says meaningful returns will come only around 2028-2030 ('delayed gratification').",
+ "red_flags": [
+  "Receivable days have risen to ~121-136 days (versus a 120-day benchmark) on government tender supplies, and inventory was deliberately built up, so operating cash flow lagged profit in H1 FY27",
+  "A significant part of other income is forex gain, with about Rs40-50cr unrealised and sitting in receivables",
+  "Repeated project delays (oncology API, COL-II injectable facility) and a cut in FY28 US launch guidance from 14+ to 10 products",
+  "Caplin Steriles growth and margin slowed in Q2 FY27 because of line upgrades and the B2B-to-B2C transition",
+  "Large cash pile (~Rs1,500cr) is held for unspecified acquisitions rather than returned to shareholders; Mexico and other expansions run through a Hong Kong subsidiary",
+  "Concentration in Latin America (~two-thirds of revenue) with currency and government-payment risk"
+ ]
+}

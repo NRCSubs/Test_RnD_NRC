@@ -1,0 +1,65 @@
+{
+ "pricing_power": {
+  "score": 4,
+  "confidence": "medium",
+  "quotes": [
+   "level, we have a margin of 10%-11%.",
+   "in the market, then we reduce certain percent of margin to have our clients and overall portfolio",
+   "gross margins arising from favorable gold price movements",
+   "roof. Retail carries higher making charges and more"
+  ],
+  "reasoning": "The business is ~86-90% B2B gold wholesale with 5-6% EBITDA margins, where management admits cutting margins to hold clients against competing products. The FY26 margin jump to 6.2% was partly attributed to favourable gold price movements on inventory rather than pricing; retail and Vajraa diamonds offer some premium but are still small."
+ },
+ "management_execution": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "Particulars FY22 FY23 FY24 FY25 FY26 CAGR",
+   "are going to achieve much better than that, but we are defining a growth of 30%.",
+   "INR513 crores, steady compared to INR517 crores in Q2 FY26. Just as importantly, our long-",
+   "crores in revenue since it opened on 7th February 2026, and our B2B network reached new"
+  ],
+  "reasoning": "Strong multi-year compounding (total income Rs258cr in FY22 to Rs2,051cr in FY26, PAT Rs3cr to Rs89cr) and the flagship showroom and main-board migration were delivered roughly as promised. But FY26 total income grew only ~16% and Q2 FY27 revenue ~10% against a repeated 25-30% growth guide, B2B was flat, the flagship's ~Rs200cr in nine months trails the Rs450-500cr annual store target, and retail-mix targets keep shifting."
+ },
+ "tailwinds": {
+  "score": 6,
+  "confidence": "medium",
+  "quotes": [
+   "at a little over a third, with the unorganised sector",
+   "accounting for the rest. Mandatory BIS hallmarking",
+   "Studded and diamond jewellery’s is gaining share in",
+   "• National jewellery chains are expanding aggressively"
+  ],
+  "reasoning": "Formalisation of Indian jewellery (organised share ~1/3, mandatory hallmarking) and wedding demand are durable drivers, and rising gold prices have inflated rupee revenue. Record gold prices also dampen volumes, and national chains expanding into South India pressure both wholesale clients and Khazanchi's own retail push."
+ },
+ "market_share_gain": {
+  "score": 5,
+  "confidence": "low",
+  "quotes": [
+   "B2C revenue grew to INR87 crores from INR30 crores in Q2 FY26, and now makes up 14%",
+   "Tamil Nadu share of revenue 84% 71% 75%",
+   "share of their business. Jewelry houses, wholesalers, and organized retailers keep returning to"
+  ],
+  "reasoning": "Retail revenue nearly tripled in Q2 FY27 off a single new flagship store and out-of-state revenue has risen since FY24, but B2B volumes were flat year-on-year and much of reported growth tracks gold prices. No share data is given, so evidence of outgrowing the industry is mixed."
+ },
+ "governance": {
+  "score": 6,
+  "confidence": "low",
+  "quotes": [
+   "The Statutory Auditors have issued an unmodified opinion",
+   "cleanly into per share value since the share count has not changed.",
+   "Rajesh Mehta: Till now, we have been managing our inventory as a refilling system. On a later stage, when we",
+   "required and for the other further expansion plan, QIP may be considered based on the"
+  ],
+  "reasoning": "Unmodified audit opinion, no dilution since the 2023 SME IPO and modest promoter remuneration are positives. Offsets: a family-run board, evasive answers on hedging of a ~Rs500cr gold inventory that appears largely unhedged, inconsistent and promotional guidance in calls, and a possible QIP flagged; documents give little detail on related-party transactions."
+ },
+ "summary": "Khazanchi Jewellers is a Chennai-based gold and diamond jewellery company that earns ~86-90% of revenue from asset-light B2B wholesale to over 1,000 jewellers, and is building retail through a flagship Chennai showroom and the Vajraa Diamonds brand; it migrated from the BSE SME platform to the BSE/NSE main board in October 2026. FY26 total income rose to Rs2,051cr with PAT doubling to Rs89cr on margin expansion helped by gold-price gains, and H1 FY27 revenue grew 25% with retail rising to 14% of sales. Management targets Rs5,000cr revenue by 2030, 8-10 stores and 35-40% retail mix, but recent growth has run below guidance and earnings remain exposed to gold prices and thin wholesale margins.",
+ "red_flags": [
+  "Large gold inventory (~Rs500cr+) with no clear hedging policy; management said hedging would come 'on a later stage'",
+  "FY26 margin expansion partly attributed to favourable gold price movements, which can reverse",
+  "Repeated 25-30% growth guidance versus ~16% FY26 total income growth and ~10% Q2 FY27 revenue growth; B2B revenue flat year-on-year",
+  "Shifting retail targets across calls (10% to 25%, then 35-40%) and an implausible-sounding PAT margin comment in the Feb 2026 call",
+  "Inventory days rose from 49 to 63 and short-term borrowings nearly doubled to Rs110cr; possible QIP to fund store expansion",
+  "Heavy geographic concentration in Tamil Nadu (~75% of revenue) and a single flagship store driving retail"
+ ]
+}
