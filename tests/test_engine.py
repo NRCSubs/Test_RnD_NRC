@@ -143,3 +143,15 @@ def test_purge_rejected_deletes_heavy_data_and_readmits():
         assert c.execute(select(db.companies.c.excluded).where(db.companies.c.symbol == "PENNY")).scalar()
     db.upsert(e, db.top_ratios, [{"symbol": "PENNY", "key": "Current Price", "value": 25.0}])
     assert pipeline.purge_rejected(e) == "0 excluded, 1 readmitted, 2 kept"
+
+
+def test_rsi_extremes_and_screen():
+    import pandas as pd
+    from screener.engine import technicals, rules
+    from screener.engine.screens import all_screens
+    up = pd.Series(range(1, 101), dtype=float)
+    assert technicals.rsi(up) == 100.0
+    assert technicals.rsi(up[::-1].reset_index(drop=True)) < 1
+    assert technicals.rsi(up[:20]) is None
+    frame = pd.DataFrame({"rsi_14": [20.0, 30.0, None]}, index=["A", "B", "C"])
+    assert list(rules.run(frame, {"screen": "rsi_deep_oversold"}, all_screens()).index) == ["A"]

@@ -56,6 +56,19 @@ def ema_cross(close: pd.Series, fast: int = 50, slow: int = 200) -> dict:
     return out
 
 
+def rsi(close: pd.Series, period: int = 14) -> float | None:
+    """Wilder's RSI on daily closes (the standard 14-day RSI shown by Kite and TradingView)."""
+    if len(close) <= period * 3:
+        return None
+    delta = close.diff().dropna()
+    gain = delta.clip(lower=0).ewm(alpha=1 / period, adjust=False, min_periods=period).mean()
+    loss = (-delta.clip(upper=0)).ewm(alpha=1 / period, adjust=False, min_periods=period).mean()
+    g, l = gain.iloc[-1], loss.iloc[-1]
+    if l == 0:
+        return 100.0
+    return float(100 - 100 / (1 + g / l))
+
+
 def weekly_volume(daily: pd.DataFrame, weeks: int = 20) -> dict:
     """Latest completed week's volume versus the average of the previous `weeks` weeks."""
     w = to_weekly(daily)
@@ -80,6 +93,7 @@ def compute(daily: pd.DataFrame, bench_close: pd.Series) -> dict:
     out["avg_traded_value_1m_lakh"] = float((recent["close"] * recent["volume"]).mean() / 1e5)
     out["zero_volume_days_10"] = float((daily["volume"].iloc[-10:] <= 0).sum())
     out["days_since_last_bar"] = float((pd.Timestamp.today().normalize() - daily.index[-1].normalize()).days)
+    out["rsi_14"] = rsi(close)
     out["from_52w_high_pct"] = float((close.iloc[-1] / close.iloc[-252:].max() - 1) * 100)
     out.update(relative_strength(close, bench_close))
     out.update(ema_cross(close))

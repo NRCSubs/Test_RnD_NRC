@@ -24,6 +24,11 @@ SCREENS: dict[str, dict] = {
         "description": "50 EMA crossed above 200 EMA in the last 10 trading days",
         "condition": {"field": "days_since_golden_cross", "op": "<=", "value": 10},
     },
+    "rsi_deep_oversold": {
+        "group": "technical",
+        "description": "Daily 14-day RSI between 18 and 23 (deeply oversold)",
+        "condition": {"field": "rsi_14", "op": "between", "value": [18, 23]},
+    },
     "weekly_volume_surge": {
         "group": "technical",
         "description": "Last week's volume at least 3x the 20-week average",
