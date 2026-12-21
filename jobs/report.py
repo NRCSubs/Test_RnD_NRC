@@ -11,6 +11,7 @@ def main() -> None:
         q = lambda s: conn.execute(s).scalar()
         print("REPORT companies in universe:", q(select(func.count()).where(c.in_universe)))
         print("REPORT with fundamentals:", q(select(func.count()).where(c.fundamentals_updated_at.is_not(None))))
+        print("REPORT Kite token saved at:", q(select(db.settings.c.updated_at).where(db.settings.c.key == "kite_access_token")))
         print("REPORT mapped to Kite:", q(select(func.count()).where(c.kite_token.is_not(None))))
         print("REPORT financial rows:", q(select(func.count()).select_from(db.financials)))
         print("REPORT price bars:", q(select(func.count()).select_from(db.prices_daily)),
