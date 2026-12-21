@@ -16,7 +16,24 @@ import plotly.graph_objects as go
 import streamlit as st
 from sqlalchemy import select
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+
+def _drop_stale_screener_modules() -> None:
+    """Streamlit only reloads this file when new code is pushed, not the screener package it
+    imports. When any screener/*.py file has changed since it was imported, forget the old
+    modules so the imports below load the new code, with no manual app reboot."""
+    stamp = max(p.stat().st_mtime for p in (ROOT / "screener").rglob("*.py"))
+    loaded = sys.modules.get("screener")
+    if loaded is not None and getattr(loaded, "_code_stamp", None) != stamp:
+        for name in [m for m in sys.modules if m == "screener" or m.startswith("screener.")]:
+            del sys.modules[name]
+    import screener
+    screener._code_stamp = stamp
+
+
+_drop_stale_screener_modules()
 from screener import db  # noqa: E402
 from screener.engine import cleanup, rules  # noqa: E402
 from screener.engine.screens import all_screens  # noqa: E402
