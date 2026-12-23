@@ -178,3 +178,36 @@ def test_map_instruments_falls_back_to_screener_symbol():
     comps = [{"symbol": "SIMCA", "nse_symbol": None, "bse_code": None},
              {"symbol": "544971", "nse_symbol": None, "bse_code": None}]
     assert kite_src.map_instruments(comps, nse, bse) == {"SIMCA": ("NSE", 41), "544971": ("BSE", 42)}
+
+
+def test_market_refresh_runs_once_at_a_time(monkeypatch, tmp_path):
+    import threading
+    from types import SimpleNamespace
+    from screener import runner
+
+    e = db.get_engine(f"sqlite:///{tmp_path / 'db.sqlite'}")  # shared across threads
+    gate, ran = threading.Event(), []
+
+    def fake_step(engine_, step, cfg, *a, **k):
+        with engine_.begin() as conn:
+            conn.execute(db.job_runs.insert().values(job=step, started_at=db.now(), status="running", detail=""))
+        gate.wait(5)
+        ran.append(step)
+        with engine_.begin() as conn:
+            conn.execute(db.job_runs.update().where(db.job_runs.c.job == step).values(status="ok", finished_at=db.now()))
+        return True
+
+    monkeypatch.setattr(runner, "run_step", fake_step)
+    cfg = SimpleNamespace(kite_api_key="k", kite_access_token="")
+    assert runner.start_market_refresh(e, cfg) is True
+    for _ in range(50):
+        if runner.refresh_running(e):
+            break
+        threading.Event().wait(0.02)
+    assert runner.start_market_refresh(e, cfg) is False  # second click while running does nothing
+    gate.set()
+    for _ in range(100):
+        if len(ran) == 3:
+            break
+        threading.Event().wait(0.02)
+    assert ran == ["prices", "metrics", "alerts"] and not runner.refresh_running(e)

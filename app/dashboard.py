@@ -84,18 +84,13 @@ def frame(version: str) -> pd.DataFrame:
     return rules.load_frame(engine())
 
 
-def start_market_refresh() -> str | None:
-    """Start the GitHub 'Market data refresh' workflow (prices, technicals, cleanup, alerts).
-    Returns an error message, or None when it started."""
-    import requests
-    token = secret("GH_TOKEN")
-    if not token:
-        return "Add a GH_TOKEN secret to the dashboard so it can start the refresh."
-    repo = secret("GH_REPO", "NRCSubs/Test_RnD_NRC")
-    r = requests.post(f"https://api.github.com/repos/{repo}/actions/workflows/market.yml/dispatches",
-                      headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"},
-                      json={"ref": "main"}, timeout=20)
-    return None if r.status_code == 204 else f"GitHub refused the refresh ({r.status_code}): {r.text[:200]}"
+def start_market_refresh(kite_token: str = "") -> bool:
+    """Refresh prices, technicals and alerts right here in the app, in the background.
+    False when a refresh is already running."""
+    from types import SimpleNamespace
+    from screener import runner
+    cfg = SimpleNamespace(kite_api_key=secret("KITE_API_KEY"), kite_access_token=kite_token)
+    return runner.start_market_refresh(engine(), cfg)
 
 
 def freshness() -> dict:
@@ -134,12 +129,9 @@ if "request_token" in params and params.get("status") == "success":
     try:
         token = exchange_access_token(secret("KITE_API_KEY"), secret("KITE_API_SECRET"), params["request_token"])
         db.upsert(engine(), db.settings, [{"key": "kite_access_token", "value": token, "updated_at": db.now()}])
-        err = start_market_refresh()
-        if err:
-            st.warning(f"Kite connected, but the price refresh did not start: {err}")
-        else:
-            st.success("Kite connected. Prices and technicals are refreshing now and will appear here in "
-                       "about 10 minutes. This page updates by itself once they land.")
+        start_market_refresh(token)
+        st.success("Kite connected. Prices and technicals are refreshing now and will appear here in "
+                   "about 10 minutes. This page updates by itself once they land.")
     except Exception as e:
         st.error(f"Kite login failed: {e}")
     st.query_params.clear()
@@ -246,12 +238,9 @@ with st.sidebar:
             st.caption(f"Technicals last updated {ist(last.finished_at)}")
         if fresh["prices"] is not None and fresh["prices"].status == "error":
             st.error("The last price refresh failed: " + fresh["prices"].detail.strip().splitlines()[-1][:200])
-    if st.button("Refresh prices now"):
-        err = start_market_refresh()
-        if err:
-            st.error(err)
-        else:
-            st.success("Started. New prices and technicals in about 10 minutes.")
+    if not running and st.button("Refresh prices now"):
+        start_market_refresh()
+        st.rerun()
 
 # ------------------------------------------------------------------ results
 tab_results, tab_stock, tab_bt, tab_rejects = st.tabs(["Results", "Stock card", "Backtests", "Cleanup report"])
