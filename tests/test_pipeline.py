@@ -80,7 +80,28 @@ def test_refresh_prices_incremental(monkeypatch):
     assert {t for t, _, _ in fk.calls} == {11, 99}
     fk.calls.clear()
     pipeline.refresh_prices(src, e, today=date(2026, 12, 18))
-    assert all(a == date(2026, 12, 18) for _, a, _ in fk.calls) and len(fk.calls) == 2 < first
+    # The last stored day (17th) is fetched again so a part-day bar gets its final close.
+    assert all(a == date(2026, 12, 17) for _, a, _ in fk.calls) and len(fk.calls) == 2 < first
+
+
+def test_refresh_prices_stops_on_expired_login(monkeypatch):
+    import pytest
+    monkeypatch.setattr(kite_src, "CALL_GAP_S", 0)
+
+    class TokenException(Exception):
+        pass
+
+    class ExpiredKite(FakeKite):
+        def historical_data(self, token, a, b, interval):
+            self.calls.append((token, a, b))
+            raise TokenException("Incorrect `api_key` or `access_token`.")
+
+    e = engine()
+    db.upsert(e, db.companies, [{"symbol": "ACMEPUMP", "nse_symbol": "ACMEPUMP", "in_universe": True}])
+    fk = ExpiredKite()
+    with pytest.raises(RuntimeError, match="Connect Kite"):
+        pipeline.refresh_prices(kite_src.KiteSource("", "", kite=fk), e, today=date(2026, 12, 18))
+    assert len(fk.calls) == 1  # no retries, no hammering every symbol
 
 
 class FakeScreener:

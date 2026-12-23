@@ -72,9 +72,57 @@ def engine():
     return db.get_engine(secret("DATABASE_URL", "sqlite:///data/screener.db"))
 
 
+def data_version() -> str:
+    """Changes whenever a data job finishes, so the cached frame reloads right after a refresh."""
+    from sqlalchemy import func
+    with engine().connect() as conn:
+        return str(conn.execute(select(func.max(db.job_runs.c.finished_at))).scalar())
+
+
 @st.cache_data(ttl=3600, show_spinner="Loading data…")
-def frame() -> pd.DataFrame:
+def frame(version: str) -> pd.DataFrame:
     return rules.load_frame(engine())
+
+
+def start_market_refresh() -> str | None:
+    """Start the GitHub 'Market data refresh' workflow (prices, technicals, cleanup, alerts).
+    Returns an error message, or None when it started."""
+    import requests
+    token = secret("GH_TOKEN")
+    if not token:
+        return "Add a GH_TOKEN secret to the dashboard so it can start the refresh."
+    repo = secret("GH_REPO", "NRCSubs/Test_RnD_NRC")
+    r = requests.post(f"https://api.github.com/repos/{repo}/actions/workflows/market.yml/dispatches",
+                      headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"},
+                      json={"ref": "main"}, timeout=20)
+    return None if r.status_code == 204 else f"GitHub refused the refresh ({r.status_code}): {r.text[:200]}"
+
+
+def freshness() -> dict:
+    """Latest price date and the state of the most recent price and technicals runs."""
+    from sqlalchemy import func
+    j = db.job_runs.c
+    out = {}
+    with engine().connect() as conn:
+        out["prices_to"] = conn.execute(select(func.max(db.prices_daily.c.date))
+                                        .where(db.prices_daily.c.symbol != db.BENCHMARK_SYMBOL)).scalar()
+        for job in ("prices", "metrics"):
+            out[job] = conn.execute(select(j.status, j.started_at, j.finished_at, j.detail).where(j.job == job)
+                                    .order_by(j.started_at.desc()).limit(1)).first()
+    return out
+
+
+@st.fragment(run_every="30s")
+def watch_refresh(version_at_start: str) -> None:
+    """While a refresh runs, check every 30 seconds and reload the page once new data lands."""
+    if data_version() != version_at_start:
+        st.rerun(scope="app")
+
+
+def ist(ts) -> str:
+    if ts is None:
+        return "never"
+    return pd.Timestamp(ts).tz_convert("Asia/Kolkata").strftime("%d %b, %I:%M %p")
 
 
 SCREENS = all_screens()
@@ -86,7 +134,12 @@ if "request_token" in params and params.get("status") == "success":
     try:
         token = exchange_access_token(secret("KITE_API_KEY"), secret("KITE_API_SECRET"), params["request_token"])
         db.upsert(engine(), db.settings, [{"key": "kite_access_token", "value": token, "updated_at": db.now()}])
-        st.success("Kite connected for today. Tonight's refresh will use this login.")
+        err = start_market_refresh()
+        if err:
+            st.warning(f"Kite connected, but the price refresh did not start: {err}")
+        else:
+            st.success("Kite connected. Prices and technicals are refreshing now and will appear here in "
+                       "about 10 minutes. This page updates by itself once they land.")
     except Exception as e:
         st.error(f"Kite login failed: {e}")
     st.query_params.clear()
@@ -124,7 +177,7 @@ def build_condition(cfg: dict) -> dict:
 
 
 # ------------------------------------------------------------------ sidebar: screen builder
-data = frame()
+data = frame(data_version())
 fields = sorted(c for c in data.columns if pd.api.types.is_numeric_dtype(data[c]))
 presets = load_presets()
 
@@ -180,6 +233,25 @@ with st.sidebar:
     api_key = secret("KITE_API_KEY")
     if api_key:
         st.link_button("Connect Kite (daily)", f"https://kite.zerodha.com/connect/login?v=3&api_key={api_key}")
+    fresh = freshness()
+    st.caption(f"Prices up to **{fresh['prices_to'] or 'none'}**")
+    running = [job for job in ("prices", "metrics") if fresh[job] is not None and fresh[job].status == "running"]
+    if running:
+        st.info(f"Refreshing {' and '.join(running)} (started {ist(fresh[running[0]].started_at)}). "
+                "This page reloads when it finishes.")
+        watch_refresh(data_version())
+    else:
+        last = fresh["metrics"]
+        if last is not None:
+            st.caption(f"Technicals last updated {ist(last.finished_at)}")
+        if fresh["prices"] is not None and fresh["prices"].status == "error":
+            st.error("The last price refresh failed: " + fresh["prices"].detail.strip().splitlines()[-1][:200])
+    if st.button("Refresh prices now"):
+        err = start_market_refresh()
+        if err:
+            st.error(err)
+        else:
+            st.success("Started. New prices and technicals in about 10 minutes.")
 
 # ------------------------------------------------------------------ results
 tab_results, tab_stock, tab_bt, tab_rejects = st.tabs(["Results", "Stock card", "Backtests", "Cleanup report"])

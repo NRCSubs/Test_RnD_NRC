@@ -155,13 +155,16 @@ def refresh_prices(kite: kite_src.KiteSource, engine, today: date | None = None)
         (s, tok) for s, (_, tok) in mapping.items() if s not in excluded]
     written = 0
     for sym, tok in targets:
-        start = (last[sym] + timedelta(days=1)) if sym in last else today - timedelta(days=365 * HISTORY_YEARS)
-        if start > today:
-            continue
+        # Re-fetch the last stored day too: a refresh during market hours stores a part-day bar,
+        # which the next refresh must overwrite with the final close.
+        start = last[sym] if sym in last else today - timedelta(days=365 * HISTORY_YEARS)
         try:
             bars = kite.history(tok, start, today)
             written += db.upsert(engine, db.prices_daily, [{"symbol": sym, **b} for b in bars])
-        except Exception:
+        except Exception as e:
+            if type(e).__name__ == "TokenException":
+                raise RuntimeError("Kite login has expired. Click 'Connect Kite' on the dashboard, "
+                                   "which also starts a price refresh.") from e
             log.exception("prices failed for %s", sym)
     log.info("prices: %d instruments, %d bars written, %d companies unmapped",
              len(targets), written, len(comps) - len(mapping))

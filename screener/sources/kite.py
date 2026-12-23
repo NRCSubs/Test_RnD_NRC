@@ -83,6 +83,8 @@ class KiteSource:
                     bars.extend(self.kite.historical_data(token, a, b, "day"))
                     break
                 except Exception as e:  # network blips and rate limits
+                    if type(e).__name__ == "TokenException":
+                        raise  # expired login: retrying cannot help
                     if "Too many requests" in str(e) or attempt < 2:
                         time.sleep(2 * (attempt + 1))
                         continue

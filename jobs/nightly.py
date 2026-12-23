@@ -31,7 +31,10 @@ def main(argv=None) -> int:
         screener.login()
 
     for step in steps:
-        run = {"job": step, "started_at": db.now(), "status": "ok", "detail": ""}
+        run = {"job": step, "started_at": db.now(), "status": "running", "detail": ""}
+        with engine.begin() as conn:
+            run_id = conn.execute(db.job_runs.insert().values(**run)).inserted_primary_key[0]
+        run["status"] = "ok"
         try:
             if step == "universe":
                 run["detail"] = f"{pipeline.refresh_universe(screener, engine, cfg.max_mcap_cr)} companies"
@@ -68,7 +71,7 @@ def main(argv=None) -> int:
             logging.exception("step %s failed", step)
         run["finished_at"] = db.now()
         with engine.begin() as conn:
-            conn.execute(db.job_runs.insert().values(**run))
+            conn.execute(db.job_runs.update().where(db.job_runs.c.id == run_id).values(**run))
     return 1 if failed else 0
 
 
